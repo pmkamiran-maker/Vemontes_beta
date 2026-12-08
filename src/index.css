@@ -163,3 +163,14 @@
     input:not([type=checkbox]):not([type=radio]), select, textarea { font-size: 16px !important; }
   }
 }
+
+/* Brand and product-type filters are independent. */
+.catalog-brand-filters { display:flex; align-items:center; justify-content:center; flex-wrap:wrap; gap:.7rem 1.2rem; margin:0 auto 1.4rem; padding:0 .25rem; font-size:.87rem; }
+.catalog-brand-filters > span { font-weight:600; }
+.catalog-brand-options { display:flex; flex-wrap:wrap; justify-content:center; gap:.4rem; }
+.catalog-brand-options button { padding:.55rem .8rem; border:1px solid #d7d7d7; background:white; color:#151515; }
+.catalog-brand-options button[aria-pressed=true] { background:#181818; color:white; border-color:#181818; }
+.catalog-brand-options button:hover:not([aria-pressed=true]) { border-color:#181818; }
+.catalog-brand-options small { margin-left:.25rem; font-size:.74rem; opacity:.78; }
+.catalog-empty { padding:3rem 0; text-align:center; color:#666; }
+@media(max-width:650px){ .catalog-brand-filters{gap:.45rem; flex-direction:column; margin-bottom:1rem} .catalog-brand-options button{padding:.5rem .65rem} }

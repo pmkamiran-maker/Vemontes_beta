@@ -6,6 +6,8 @@ import { useCart } from "@/context/CartContext";
 import { useLanguage, type Language } from "@/i18n";
 import { productTypes } from "@/data/productTypes";
 import { brandCollections } from "@/data/brandCollections";
+import { brandShopUrl, getCatalogBrands } from "@/data/catalogBrands";
+import { useCatalog } from "@/context/CatalogContext";
 import "./Header.css";
 
 const words = {
@@ -17,6 +19,8 @@ export default function Header() {
   const { language, setLanguage, t } = useLanguage();
   const { user } = useAuth();
   const { totalItems } = useCart();
+  const { products } = useCatalog();
+  const brands = getCatalogBrands(products);
   const location = useLocation();
   const navigate = useNavigate();
   const [mobile, setMobile] = useState(false);
@@ -29,7 +33,9 @@ export default function Header() {
   const groups = [
     [{ to: "/shop", label: t("allProducts") }, ...brandCollections.map(x => ({ to: "/shop?collection=" + x.key, label: x.name }))],
     productTypes.map(x => ({ to: "/shop?category=" + x.key, label: x[language] })),
+    [{ to: "/shop", label: { ru: "Все бренды", en: "All brands", tm: "Ähli brendler" }[language] }, ...brands.map(brand => ({ to: brandShopUrl(brand.key), label: brand.name }))],
   ];
+  const groupLabels = [labels[0], labels[1], { ru: "По бренду", en: "By brand", tm: "Brend boýunça" }[language]];
   const close = () => { setPanel(""); setMobile(false); };
   useEffect(() => { close(); }, [location.key]);
   useEffect(() => {
@@ -44,10 +50,10 @@ export default function Header() {
   const toggle = (key: string) => setPanel(current => current === key ? "" : key);
   return <header ref={root} className={"vm-header" + (location.pathname === "/" && !scrolled && !mobile && !panel ? " over-film" : "")}>
     <div className="vm-bar">
-      <Link className="vm-logo" to="/" onClick={close} aria-label="Vemontes">VEMONTES</Link>
+      <Link className="vm-logo" to="/" onClick={close} aria-label="Vemontes"><span className="vm-logo-initial">V</span>EMONTES</Link>
       <nav aria-label={t("shop")} className={mobile ? "open" : ""}>
         {groups.map((links, i) => <div className="vm-group" key={i}>
-          <button aria-expanded={panel === String(i)} onClick={() => toggle(String(i))}>{labels[i]}</button>
+          <button aria-expanded={panel === String(i)} onClick={() => toggle(String(i))}>{groupLabels[i]}</button>
           {panel === String(i) && <div className="vm-sub">{links.map(x => <Link key={x.to} to={x.to} onClick={close}>{x.label}</Link>)}</div>}
         </div>)}
         {["/shop#beauty-recommender", "/promotion", "/reviews", "/contact", "/events"].map((to, i) => <Link key={to} to={to} onClick={close}>{labels[i+2]}</Link>)}

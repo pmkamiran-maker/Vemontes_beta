@@ -1,11 +1,11 @@
-import { money, priceLabel, textFor } from "@/lib/commerce";
+import { priceLabel, textFor } from "@/lib/commerce";
 import { useEffect, useRef, useState } from "react";
 import { Link } from "react-router-dom";
-import { ChevronLeft, ChevronRight, Pause, Play, Volume2, VolumeX } from "lucide-react";
+import { ChevronLeft, ChevronRight, Pause, Play } from "lucide-react";
 import { useCatalog } from "@/context/CatalogContext";
 import { getProductName, type Product } from "@/data/products";
 import { useLanguage } from "@/i18n";
-import { brandCollections } from "@/data/brandCollections";
+import { brandShopUrl, getBrandPhotos, getCatalogBrands } from "@/data/catalogBrands";
 import "./home.css";
 
 const film = "/media/home-film-kling-20261127.mp4";
@@ -15,41 +15,38 @@ const lines = [
   { name: "EXODUO", photo: cdn + "2023/05/30/8b38867903752055be722e9656c45c79.jpg", ids: [5, 100, 101] },
 ];
 const copy = {
-  ru: ["Подборки", "Уход за кожей", "Наборы", "Выбор редакции", "Коллекция VEMONTES", "Весь каталог", "Пауза", "Смотреть видео", "Назад", "Далее"],
-  en: ["Collections", "Skincare", "Discovery sets", "Editor's selection", "The VEMONTES collection", "Shop all", "Pause", "Play film", "Previous", "Next"],
-  tm: ["Toplumlar", "Deri idegi", "Önüm toplumlary", "Saýlanan önümler", "VEMONTES toplumy", "Ähli önümler", "Sakla", "Wideony gör", "Yza", "Öňe"],
+  ru: ["Бренды", "Уход за кожей", "Наборы", "Выбор редакции", "Коллекция VEMONTES", "Весь каталог", "Пауза", "Смотреть видео", "Назад", "Далее"],
+  en: ["Brands", "Skincare", "Discovery sets", "Editor's selection", "The VEMONTES collection", "Shop all", "Pause", "Play film", "Previous", "Next"],
+  tm: ["Brendler", "Deri idegi", "Önüm toplumlary", "Saýlanan önümler", "VEMONTES toplumy", "Ähli önümler", "Sakla", "Wideony gör", "Yza", "Öňe"],
 };
 
-function Film({ labels }: { labels: string[] }) {
+function Film() {
   const video = useRef<HTMLVideoElement>(null);
   const { language } = useLanguage();
-  const [playing, setPlaying] = useState(false);
-  const [muted, setMuted] = useState(true);
-  const [failed, setFailed] = useState(false);
   const [autoplay] = useState(() => !matchMedia("(prefers-reduced-motion: reduce)").matches);
-  const togglePlayback = async () => {
-    if (!video.current) return;
-    if (!video.current.paused) video.current.pause();
-    else { try { await video.current.play(); } catch { setPlaying(false); } }
-  };
+  useEffect(() => {
+    const element = video.current;
+    if (!element || !autoplay) return;
+    element.muted = true;
+    element.defaultMuted = true;
+    const resume = () => {
+      if (!document.hidden && element.paused) void element.play().catch(() => { /* Browser autoplay policy: keep poster visible. */ });
+    };
+    resume();
+    document.addEventListener("visibilitychange", resume);
+    return () => document.removeEventListener("visibilitychange", resume);
+  }, [autoplay]);
   return <section className="film" aria-label={textFor(language, "Видео магазина", "Store film", "Dükanyň wideosy")}>
     <video ref={video} className="home-film" src={film} poster="/media/home-film-kling-poster.jpg"
-      autoPlay={autoplay} muted={muted} loop playsInline preload="metadata"
-      aria-label={textFor(language, "Уход за кожей", "Skincare", "Deri idegi")}
-      onPlay={() => setPlaying(true)} onPause={() => setPlaying(false)} onError={() => { setFailed(true); setPlaying(false); }} />
-    <div className="film-tools">
-      {!failed && <>
-        <button type="button" aria-label={labels[playing ? 6 : 7]} onClick={() => void togglePlayback()}>{playing ? <Pause size={18}/> : <Play size={18}/>}</button>
-        <button type="button" aria-label={muted ? textFor(language,"Включить звук","Unmute","Sesi aç") : textFor(language,"Выключить звук","Mute","Sesi öçür")} aria-pressed={!muted} onClick={() => setMuted(value => !value)}>{muted ? <VolumeX size={18}/> : <Volume2 size={18}/>}</button>
-      </>}
-      {failed && <a href={film} target="_blank" rel="noreferrer">{textFor(language,"Открыть видео","Open video","Wideony aç")}</a>}
-    </div>
+      autoPlay={autoplay} muted loop playsInline preload={autoplay ? "auto" : "none"}
+      aria-label={textFor(language, "Уход за кожей", "Skincare", "Deri idegi")} />
   </section>;
 }
 
 export default function Index() {
   const { language } = useLanguage();
-  const { products } = useCatalog();
+  const { products, isLoading, error } = useCatalog();
+  const brands = getCatalogBrands(products);
   const labels = copy[language];
   const rail = useRef<HTMLDivElement>(null);
   const [paused, setPaused] = useState(() => matchMedia("(prefers-reduced-motion: reduce)").matches);
@@ -81,15 +78,27 @@ export default function Index() {
     <img src={p.image} loading="lazy" alt={getProductName(p, language)}/><strong>{getProductName(p, language)}</strong><span>{priceLabel(p, language)}</span>
   </Link>;
   return <div className="vem-home">
-    <Film labels={labels}/>
-    <section id="collections" className="home-wrap scroll-mt-20"><h1>{labels[0]}</h1><div className="home-promos">
-      {brandCollections.map(collection => (
-        <Link to={"/shop?collection=" + collection.key} key={collection.key}>
-          <img src={collection.banner} alt="" loading="lazy"/>
-          <strong>{collection.name}</strong>
-        </Link>
-      ))}
-    </div></section>
+    <Film/>
+    <section id="collections" className="home-wrap scroll-mt-20">
+      <h1 id="brands">{labels[0]}</h1>
+      <div className="home-promos home-brands" aria-busy={isLoading}>
+        {brands.map(brand => {
+          const photos = getBrandPhotos(brand.products, brand.key);
+          return <Link className="home-brand" to={brandShopUrl(brand.key)} key={brand.key}>
+            <div className="home-brand-banner" data-brand={brand.key}>
+              <span className="home-brand-mark">{brand.name}</span>
+              <div className="home-brand-photos" data-count={photos.length}>
+                {photos.map(product => <img key={product.slug} src={product.image} alt="" loading="lazy"
+                  onError={event => { event.currentTarget.hidden = true; }} />)}
+              </div>
+            </div>
+            <strong>{brand.name}</strong>
+            <span className="home-brand-count">{brand.count} {textFor(language, "товаров", "products", "önüm")}</span>
+          </Link>;
+        })}
+      </div>
+      {!isLoading && !brands.length && <p>{error ? textFor(language, "Не удалось загрузить бренды.", "Could not load brands.", "Brendleri ýükläp bolmady.") : textFor(language, "Бренды пока не указаны.", "No brands yet.", "Brendler entek görkezilmedi.")}</p>}
+    </section>
     <section className="home-wrap"><div className="home-heading">
       <button aria-label={labels[8]} onClick={() => { lastInteraction.current = Date.now(); moveSelection(-1); }}><ChevronLeft/></button>
       <div><h2>{labels[3]}</h2><p>{labels[4]}</p></div>
