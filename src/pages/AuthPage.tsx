@@ -10,7 +10,8 @@ import { useLanguage } from "@/i18n";
 
 export default function AuthPage({ mode }: { mode: AuthMode }) {
   const { user, isLoading } = useAuth();
-  const { t } = useLanguage();
+  const { t, language } = useLanguage();
+  const tr = (ru: string, en: string, tm: string) => language === "ru" ? ru : language === "en" ? en : tm;
   const location = useLocation();
   const navigate = useNavigate();
   const [fullName, setFullName] = useState("");
@@ -62,7 +63,9 @@ export default function AuthPage({ mode }: { mode: AuthMode }) {
         },
       });
       if (signUpError) {
-        setError(signUpError.message.includes("not allowed")
+        if (/already registered|already exists/i.test(signUpError.message)) {
+          setError(tr("Аккаунт уже существует. Войдите или восстановите пароль.", "An account already exists. Sign in or reset your password.", "Hasap eýýäm bar. Giriň ýa-da açar sözüňizi dikeldiň."));
+        } else setError(signUpError.message.includes("not allowed")
           ? "Bu e-poçta salgysyny ulanyp bolmaýar. Dogry işleýän salgyňyzy giriziň."
           : "Hasap döretmek başartmady. Maglumatlary barlap, gaýtadan synanyşyň.");
       }
@@ -130,6 +133,7 @@ export default function AuthPage({ mode }: { mode: AuthMode }) {
                   <>
                     <div><label htmlFor="confirmPassword" className={labelClass}>{t("confirmPassword")}</label><input id="confirmPassword" name="confirmPassword" type="password" autoComplete="new-password" value={confirmPassword} onChange={event => setConfirmPassword(event.target.value)} className={inputClass} /></div>
                     <label className="flex cursor-pointer items-start gap-3 text-xs leading-5 text-muted-foreground"><Checkbox checked={emailNotifications} onCheckedChange={checked => setEmailNotifications(checked === true)} className="mt-0.5" />{t("emailUpdates")}</label>
+                    <p className="text-xs leading-5 text-muted-foreground">{tr("Укажите действующий email: на него поступит уведомление о заказе, независимо от подписки на новости.", "Enter a working email for order notifications, regardless of marketing preferences.", "Sargyt habarlary üçin işleýän e-poçta salgyňyzy giriziň. Täzeliklere ýazylmak hökmany däl.")}</p>
                   </>
                 )}
                 {notice && <p role="status" className="border-l-2 border-accent pl-4 text-sm leading-6 text-muted-foreground">{notice}</p>}

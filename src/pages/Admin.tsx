@@ -15,7 +15,7 @@ export default function Admin() {
   const { products, isLoading: catalogLoading, error: catalogError, saveProduct } = useCatalog();
   const { language } = useLanguage();
   const location = useLocation();
-  const [isAdmin, setIsAdmin] = useState(false);
+  const [adminId, setAdminId] = useState<string | null>(null);
   const [roleLoading, setRoleLoading] = useState(true);
   const [drafts, setDrafts] = useState<Product[]>([]);
   const [savingSlug, setSavingSlug] = useState<string | null>(null);
@@ -23,6 +23,8 @@ export default function Admin() {
   const [error, setError] = useState("");
 
   useEffect(() => {
+    setAdminId(null);
+    setRoleLoading(true);
     if (!user) {
       setRoleLoading(false);
       return;
@@ -30,7 +32,7 @@ export default function Admin() {
     let active = true;
     void supabase.from("profiles").select("role").eq("id", user.id).single().then(({ data }) => {
       if (!active) return;
-      setIsAdmin(data?.role === "admin");
+      setAdminId(data?.role === "admin" ? user.id : null);
       setRoleLoading(false);
     });
     return () => { active = false; };
@@ -50,7 +52,7 @@ export default function Admin() {
 
   if (authLoading || roleLoading) return <div className="flex min-h-[60vh] items-center justify-center text-sm text-muted-foreground">Проверяем доступ...</div>;
   if (!user) return <Navigate to="/login" replace state={{ from: location.pathname }} />;
-  if (!isAdmin) {
+  if (adminId !== user.id) {
     return (
       <section className="flex min-h-[60vh] items-center justify-center px-6 py-20 text-center">
         <div><ShieldCheck className="mx-auto mb-5 h-10 w-10 text-accent" /><h1 className="font-display text-3xl">Доступ закрыт.</h1><p className="mt-4 text-sm text-muted-foreground">Эта страница доступна только администраторам.</p><Link to="/" className="mt-8 inline-flex items-center gap-3 border-b border-foreground pb-1 text-xs uppercase tracking-[0.15em]">На главную <ArrowRight className="h-4 w-4" /></Link></div>

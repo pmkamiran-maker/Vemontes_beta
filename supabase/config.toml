@@ -1,1 +1,10 @@
 project_id = "asauigcrqgwixrjaebqc"
+
+# Local development / CLI-managed Auth; hosted settings must be changed separately.
+[auth.email]
+enable_signup = true
+enable_confirmations = false
+
+[functions.order-email-worker]
+# Worker authenticates a dedicated server-only random secret before accessing the queue.
+verify_jwt = false

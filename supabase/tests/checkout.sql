@@ -56,5 +56,19 @@ begin
  exception when raise_exception then if sqlerrm<>'AUTH_REQUIRED' then raise; end if; end;
 end $$;
 reset role;
--- All test users and orders are rolled back.
+-- The idempotent checkout created exactly two jobs. No mail worker runs in this transaction.
+do $
+declare n integer;
+begin
+  select count(*) into n from public.order_email_outbox q join public.orders o on o.id=q.order_id
+    where o.user_id=current_setting('test.user_a')::uuid;
+  if n<>2 then raise exception 'Expected two queued notifications, got %',n; end if;
+  if has_table_privilege('authenticated','public.order_email_outbox','SELECT')
+     or has_table_privilege('anon','public.order_email_outbox','SELECT')
+     or has_function_privilege('authenticated','public.claim_order_email_jobs(integer)','EXECUTE')
+     or has_function_privilege('anon','public.claim_order_email_jobs(integer)','EXECUTE') then
+    raise exception 'Order email queue is exposed to an ordinary client';
+  end if;
+end $;
+-- All test users, orders and outbox entries are rolled back.
 rollback;

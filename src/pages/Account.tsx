@@ -34,18 +34,21 @@ export default function Account() {
   const [isSaving, setIsSaving] = useState(false);
   const [error, setError] = useState("");
   const [saved, setSaved] = useState(false);
+  const [adminId, setAdminId] = useState<string | null>(null);
 
   useEffect(() => {
+    setAdminId(null);
     if (!user) {
       setIsProfileLoading(false);
       return;
     }
     let active = true;
     setIsProfileLoading(true);
-    void supabase.from("profiles").select("full_name, email_notifications, skin_type, favorite_categories").eq("id", user.id).single().then(({ data, error: profileError }) => {
+    void supabase.from("profiles").select("full_name, email_notifications, skin_type, favorite_categories, role").eq("id", user.id).single().then(({ data, error: profileError }) => {
       if (!active) return;
       if (profileError) setError("Profil maglumatlaryny ýükläp bolmady. Sahypany täzeläň.");
       if (data) {
+        setAdminId(data.role === "admin" ? user.id : null);
         setFullName(data.full_name);
         setEmailNotifications(data.email_notifications);
         setSkinType(data.skin_type ?? "");
@@ -138,6 +141,7 @@ export default function Account() {
           </form>
 
           <aside>
+            {adminId === user.id && <Link to="/admin" className="mb-6 block bg-primary px-5 py-4 text-primary-foreground">{language === "ru" ? "Панель администратора" : language === "en" ? "Admin panel" : "Dolandyryjy paneli"}</Link>}
             <Link to="/orders" className="mb-8 block border-b border-border pb-6 text-2xl">{language === "ru" ? "Мои заказы" : language === "en" ? "My orders" : "Sargytlarym"}</Link>
             <p className="text-[10px] uppercase tracking-[0.2em] text-muted-foreground">{t("madeForYou")}</p>
             <h2 className="mt-4 font-display text-3xl leading-[1.02]">{t("refreshRoutine")}</h2>
