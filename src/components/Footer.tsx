@@ -25,7 +25,7 @@ export default function Footer() {
               <Link to="/contact">{t("contact")}</Link>
             </nav>
             <h2>{l.info}</h2>
-            <p><b>{l.brand}</b> Lumière Cosmetics</p>
+            <p><b>{l.brand}</b> Vemontes</p>
             <p><b>{l.catalog}</b> <Link to="/shop?category=skincare">{t("skincare")}</Link> · <Link to="/shop?category=makeup">{t("makeup")}</Link> · <Link to="/collections/sets-and-pairs">{t("sets")}</Link></p>
           </section>
           <section>
@@ -40,7 +40,7 @@ export default function Footer() {
           </section>
         </div>
         <div className="store-footer-bottom">
-          <p>© {new Date().getFullYear()} Lumière Cosmetics. {t("rights")}</p>
+          <p>© {new Date().getFullYear()} Vemontes. {t("rights")}</p>
           <div><b>{l.links}</b><Link to="/contact" aria-label={l.write} title={l.write}><Mail/></Link><a href="https://youtu.be/HoV4vUBeDN0" target="_blank" rel="noreferrer" aria-label={l.film} title={l.film}><Youtube/></a></div>
         </div>
       </div>

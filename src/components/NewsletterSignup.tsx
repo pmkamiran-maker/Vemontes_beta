@@ -23,7 +23,7 @@ export default function NewsletterSignup() {
   return (
     <section className="grid bg-primary text-primary-foreground lg:grid-cols-2" aria-labelledby="newsletter-title">
       <div className="min-h-[340px] lg:min-h-[520px]">
-        <img src={newsletterImage} alt="Lumière Cosmetics-iň ýumşak gözellik ritually" className="h-full w-full object-cover" loading="lazy" />
+        <img src={newsletterImage} alt="Vemontes-iň ýumşak gözellik ritually" className="h-full w-full object-cover" loading="lazy" />
       </div>
       <div className="flex items-center px-6 py-16 md:px-14 lg:px-20">
         <div className="max-w-lg">

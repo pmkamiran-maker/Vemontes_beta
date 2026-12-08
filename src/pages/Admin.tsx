@@ -82,7 +82,7 @@ export default function Admin() {
     <section className="px-6 py-16 md:px-10 md:py-24">
       <div className="mx-auto max-w-[1400px]">
         <div className="flex flex-col justify-between gap-6 border-b border-border pb-10 md:flex-row md:items-end">
-          <div><p className="text-[10px] uppercase tracking-[0.24em] text-accent">Lumière Admin</p><h1 className="mt-5 font-display text-3xl leading-tight md:text-5xl">Каталог.</h1><p className="mt-5 text-sm text-muted-foreground">Редактирование каталога для {user.email}</p></div>
+          <div><p className="text-[10px] uppercase tracking-[0.24em] text-accent">Vemontes Admin</p><h1 className="mt-5 font-display text-3xl leading-tight md:text-5xl">Каталог.</h1><p className="mt-5 text-sm text-muted-foreground">Редактирование каталога для {user.email}</p></div>
           <Link to="/shop" className="inline-flex items-center gap-3 border-b border-foreground pb-1 text-[10px] uppercase tracking-[0.15em]">Открыть магазин <ArrowRight className="h-4 w-4" /></Link>
         </div>
         <Orders admin />

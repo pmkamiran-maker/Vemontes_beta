@@ -14,7 +14,7 @@ const NotFound = () => {
   return (
     <main className="flex min-h-screen items-center justify-center bg-secondary px-6 py-20">
       <div className="text-center">
-        <p className="mb-5 text-[10px] font-medium uppercase tracking-[0.24em] text-accent">Lumière Cosmetics</p>
+        <p className="mb-5 text-[10px] font-medium uppercase tracking-[0.24em] text-accent">Vemontes</p>
         <h1 className="font-display text-[140px] leading-none tracking-[-0.05em] md:text-[200px]">404</h1>
         <h2 className="font-display text-4xl md:text-5xl">{t("pageNotFound")}</h2>
         <p className="mx-auto mb-8 mt-4 max-w-md text-sm leading-7 text-muted-foreground">{t("pageNotFoundText")}</p>

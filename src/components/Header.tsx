@@ -44,7 +44,7 @@ export default function Header() {
   const toggle = (key: string) => setPanel(current => current === key ? "" : key);
   return <header ref={root} className={"vm-header" + (location.pathname === "/" && !scrolled && !mobile && !panel ? " over-film" : "")}>
     <div className="vm-bar">
-      <Link className="vm-logo" to="/" onClick={close}>Lumière<small>COSMETICS</small></Link>
+      <Link className="vm-logo" to="/" onClick={close} aria-label="Vemontes">VEMONTES</Link>
       <nav aria-label={t("shop")} className={mobile ? "open" : ""}>
         {groups.map((links, i) => <div className="vm-group" key={i}>
           <button aria-expanded={panel === String(i)} onClick={() => toggle(String(i))}>{labels[i]}</button>

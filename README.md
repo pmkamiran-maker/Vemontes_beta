@@ -1,4 +1,4 @@
-# Lumière Cosmetics
+# Vemontes
 
 Remixed project
 

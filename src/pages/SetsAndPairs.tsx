@@ -11,7 +11,7 @@ export default function SetsAndPairs() {
   return (
     <>
       <section className="relative -mt-[76px] h-[54svh] min-h-[380px] bg-primary">
-        <img src={setsImg} alt="Lumière Cosmetics gözellik sowgat toplumlary" className="absolute inset-0 h-full w-full object-cover" />
+        <img src={setsImg} alt="Vemontes gözellik sowgat toplumlary" className="absolute inset-0 h-full w-full object-cover" />
         <div className="absolute inset-0 bg-foreground/35" />
         <div className="relative mx-auto flex h-full max-w-[1400px] items-end px-6 pb-16 pt-40 text-primary-foreground md:px-10 md:pb-20">
           <div>

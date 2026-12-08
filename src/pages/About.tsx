@@ -22,7 +22,7 @@ export default function About() {
       </section>
 
       <div className="h-[55svh] min-h-[420px] overflow-hidden">
-        <img src={aboutBg} alt="Lumière studiýasynda botaniki kosmetika bilen taýýarlyk işleri" className="h-full w-full object-cover" />
+        <img src={aboutBg} alt="Vemontes studiýasynda botaniki kosmetika bilen taýýarlyk işleri" className="h-full w-full object-cover" />
       </div>
 
       <section className="px-6 py-20 md:px-10 md:py-32">
@@ -54,7 +54,7 @@ export default function About() {
       </section>
 
       <section className="bg-primary px-6 py-24 text-center text-primary-foreground md:px-10 md:py-32">
-        <p className="mb-5 text-[10px] uppercase tracking-[0.24em] text-primary-foreground/55">Lumière Cosmetics</p>
+        <p className="mb-5 text-[10px] uppercase tracking-[0.24em] text-primary-foreground/55">Vemontes</p>
         <h2 className="mx-auto max-w-4xl font-display text-3xl leading-[0.98] md:text-5xl">{t("aboutCta")}</h2>
         <Link to="/collections/core" className="mt-10 inline-flex items-center gap-4 border border-primary-foreground/50 px-7 py-4 text-[10px] font-medium uppercase tracking-[0.16em] transition-colors hover:bg-primary-foreground hover:text-primary">{t("explore")} <ArrowRight className="h-4 w-4" /></Link>
       </section>
