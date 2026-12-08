@@ -1,29 +1,31 @@
-import { createHash, timingSafeEqual } from "node:crypto";
 import { createClient } from "npm:@supabase/supabase-js@2";
 import { orderMessage, validEmail, type OrderMessageData } from "./messages.ts";
 
 type Job = { id: string; order_id: string; audience: "customer" | "admin"; attempts: number; lease_id: string };
-const digest = (s: string) => createHash("sha256").update(s, "utf8").digest();
 const json = (body: unknown, status = 200) => new Response(JSON.stringify(body), {
   status, headers: { "Content-Type": "application/json", "Cache-Control": "no-store" },
 });
 
 Deno.serve(async req => {
   if (req.method !== "POST") return json({ error: "METHOD_NOT_ALLOWED" }, 405);
-  const secret = Deno.env.get("ORDER_EMAIL_CRON_SECRET");
   const supplied = req.headers.get("x-order-worker-secret") || "";
-  if (!secret || secret.length < 32) return json({ error: "WORKER_NOT_CONFIGURED" }, 503);
-  if (!supplied || !timingSafeEqual(digest(supplied), digest(secret))) return json({ error: "UNAUTHORIZED" }, 401);
-
+  if (!/^[0-9a-f]{64}$/.test(supplied)) return json({ error: "UNAUTHORIZED" }, 401);
   const url = Deno.env.get("SUPABASE_URL");
   const serviceKey = Deno.env.get("SUPABASE_SERVICE_ROLE_KEY");
-  const apiKey = Deno.env.get("RESEND_API_KEY");
-  const from = Deno.env.get("ORDER_EMAIL_FROM");
-  const adminEmail = Deno.env.get("ORDER_ADMIN_EMAIL");
-  // Missing configuration does not claim jobs or consume retries.
-  if (!url || !serviceKey || !apiKey || !from || !adminEmail || !validEmail(adminEmail.trim()))
-    return json({ error: "MAIL_NOT_CONFIGURED" }, 503);
+  if (!url || !serviceKey) return json({ error: "WORKER_NOT_CONFIGURED" }, 503);
   const db = createClient(url, serviceKey, { auth: { persistSession: false, autoRefreshToken: false } });
+  // Service-role-only RPC checks the independent random worker secret before
+  // returning mail configuration from encrypted Vault storage.
+  const { data: config, error: configError } = await db.rpc("get_vemontes_order_mail_config", { p_secret: supplied });
+  if (configError) return json({ error: "CONFIG_UNAVAILABLE" }, 503);
+  if (!config) return json({ error: "UNAUTHORIZED" }, 401);
+  const { api_key: apiKey, sender: from, admin_email: adminEmail } = config as {
+    api_key?: string; sender?: string; admin_email?: string;
+  };
+  // Missing configuration does not claim jobs or consume retries.
+  if (typeof apiKey !== "string" || !apiKey.trim() || typeof from !== "string" || !from.trim() ||
+      typeof adminEmail !== "string" || !validEmail(adminEmail.trim()))
+    return json({ error: "MAIL_NOT_CONFIGURED" }, 503);
   const { data, error } = await db.rpc("claim_order_email_jobs", { p_limit: 5 });
   if (error) return json({ error: "QUEUE_UNAVAILABLE" }, 503);
   const jobs = (data ?? []) as Job[];

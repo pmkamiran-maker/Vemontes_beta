@@ -1,27 +1,60 @@
 # Vemontes — registration and transactional order emails
 
-## Status and deployment order
+## Production configuration
 
-GitHub / Vercel deployment alone does not change the hosted Supabase Auth settings, apply SQL, or deploy edge functions.
+The Supabase project used by the ios-pwa storefront is asauigcrqgwixrjaebqc.
+The outbox migration (20261208051946) and Vault/cron migration (20261208052157)
+have been applied there, and order-email-worker has been deployed.
+The database generates two jobs for each newly inserted order, with no backfill of historical orders.
 
-1. First securely create or verify the intended administrator's account. Keep email confirmation enabled while establishing ownership, or use an independently verified Google sign-in / privileged account provisioning. Record the exact UUID. Never grant admin based solely on an email supplied at registration. Apply `supabase/sql/grant_admin_to_verified_account.sql` after replacing both placeholders in the SQL editor. Existing admin roles are not silently revoked.
-2. In hosted Authentication → Sign In / Providers → Email, turn off **Confirm email**. The local configuration already disables confirmations. Ordinary registration automatically signs the user in when Supabase returns a session. The fallback UI remains truthful if hosted settings still require confirmation. Consider CAPTCHA and rate limits before disabling confirmation; an unverified email is not proof of mailbox ownership. For admin accounts, use strong credentials and MFA where configured.
-3. Apply `supabase/migrations/20261208000100_order_email_outbox.sql`. Check the target project and schema first. Only newly inserted orders enqueue notifications; retries of the same checkout request do not create more jobs.
-4. Choose a verified sender domain in Resend. In Edge Function Secrets configure `RESEND_API_KEY`, `ORDER_EMAIL_FROM` (e.g. `Vemontes <orders@YOUR_VERIFIED_DOMAIN>`), `ORDER_ADMIN_EMAIL` (the owner's requested administrative recipient), and `ORDER_EMAIL_CRON_SECRET` (a unique random secret, at least 32 characters). Keep the actual recipient and credentials server-side; never use VITE_ variables or commit them. Supabase supplies SUPABASE_URL and SUPABASE_SERVICE_ROLE_KEY on hosted functions.
-5. Deploy the edge function: `supabase functions deploy order-email-worker --project-ref asauigcrqgwixrjaebqc --no-verify-jwt`. The worker authenticates every request using a separate secret and rejects other methods. If this is a Lovable-managed project, use its supported Cloud deployment interface instead.
-6. In Vault set `order_email_cron_secret` to the same worker secret and `order_email_project_url` to the exact project URL. Apply `supabase/sql/setup_order_email_cron.sql` to schedule the worker every minute.
-7. Run the checkout SQL tests in an appropriate test database and the unit tests. They perform no real mail sends. After configuration, the owner can create a real test order using their own inbox, then check both receipts and the outbox. Do not place orders on behalf of the owner without permission.
+Vault already contains the random worker secret, project URL, and verified administrator email.
+**Complete the mail provider configuration** in the Supabase Vault dashboard:
+
+| Name | Value |
+| --- | --- |
+| vemontes_order_resend_key | Resend API key, sending access only |
+| vemontes_order_from | Vemontes <orders@YOUR_VERIFIED_DOMAIN> (use an actual verified sender) |
+
+Do not put credentials into Git, VITE_ variables, frontend code or chat.
+Use a Resend account/domain controlled by the store. Confirm DNS/domain verification in Resend.
+The cron job checks every minute and makes no requests until the required Vault entries and pending jobs exist.
+The worker refuses unauthorized requests and does not claim jobs if configuration is missing.
+Keep these details separate from the hosted Supabase Auth email/password-recovery SMTP settings.
+
+## Other environments
+
+1. Apply the migrations in version order. Deploy order-email-worker with JWT verification disabled;
+   it uses an independent 64-character random worker secret checked by a restricted server-only RPC.
+   Supabase supplies SUPABASE_URL and SUPABASE_SERVICE_ROLE_KEY to the function.
+2. In Vault create vemontes_order_worker_secret (64 lowercase hex characters generated securely),
+   vemontes_order_project_url (exact HTTPS project URL), vemontes_order_admin_email (verified admin
+   email), and the two provider values above. Do not expose these values to normal clients.
+3. The migration installs the schedule automatically. If needed, restore it with
+   supabase/sql/setup_order_email_cron.sql.
+4. For admin setup, verify ownership independently, then apply
+   supabase/sql/grant_admin_to_verified_account.sql with the matching UUID and email.
+   Never grant admin just because a registration supplies a particular email.
+5. Hosted Authentication settings are separate: keep Email provider enabled and set Confirm email
+   off for direct customer registration only after securely provisioning the admin.
+   Use strong admin credentials and MFA where available.
+6. Run the SQL and unit tests in a test environment. The owner can place their own
+   test order after provider configuration. Verify both inboxes and the outbox.
 
 ## Delivery and data handling
 
-The database transaction creates two jobs (customer and admin). The worker reads only the committed order snapshot, never caller-supplied email content. Customer email contains order number and subtotal only, in RU/EN/TM; private contact details and product list stay out of the unverified inbox. The administrator email contains contact details, delivery address, products, quantities and TMT subtotal. The customer marketing opt-in is not used to block order notifications.
+The worker reads committed order snapshots. Customer receipts contain order number and subtotal
+in RU/EN/TM, with no address or private product list sent to an unverified inbox.
+Administrator notices include contact details, address, products, quantities and TMT subtotal.
+The marketing opt-in does not block transactional messages.
+Independent jobs use leases, retry limits, and provider idempotency keys.
+Sent means provider acceptance, not guaranteed inbox delivery.
 
-Independent jobs retry on transient failures. A unique order/audience constraint, claim leases and the provider idempotency key avoid ordinary duplicate notifications. Retry window is capped below 24 hours; terminal jobs require operator review, not blind replay. "Sent" means accepted by the mail provider, not guaranteed inbox delivery.
+Inspect without exposing credentials or customer data:
 
-Inspect delivery without exposing customer data:
 ```sql
-select status, audience, count(*) from public.order_email_outbox group by status, audience;
-select order_id, audience, status, attempts, last_error from public.order_email_outbox where status='failed';
+select status,audience,count(*) from public.order_email_outbox group by status,audience;
+select order_id,audience,status,attempts,last_error from public.order_email_outbox where status='failed';
+select name from vault.secrets where name like 'vemontes_order_%' order by name;
 ```
 
-No credentials, database changes, real email messages or delivery tests are performed by merely committing these files.
+Do not blindly retry terminal failures. Review provider errors and the order status first.
