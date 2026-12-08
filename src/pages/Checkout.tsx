@@ -7,7 +7,7 @@ import { useCatalog } from "@/context/CatalogContext";
 import { useLanguage } from "@/i18n";
 import { getProductName } from "@/data/products";
 import { supabase } from "@/integrations/supabase/client";
-import { money, priceLabel, reconcileCart, textFor, validCustomer, type Customer, type OrderReceipt } from "@/lib/commerce";
+import { money, priceLabel, reconcileCart, textFor, validCustomer, validPhone, type Customer, type OrderReceipt } from "@/lib/commerce";
 
 export default function Checkout() {
   const { user, isLoading: authLoading } = useAuth();
@@ -29,6 +29,7 @@ export default function Checkout() {
     event.preventDefault();
     if (locked.current || invalid || isLoading || catalogError || !user) return;
     const normalized = Object.fromEntries(Object.entries(customer).map(([key, value]) => [key, typeof value === "string" ? value.trim() : value])) as Customer;
+    if (!validPhone(normalized.phone)) return setError(tr("Укажите действующий номер телефона, например +993 65 123456.", "Enter a valid phone number, for example +993 65 123456.", "Dogry telefon belgiňizi giriziň, mysal üçin +993 65 123456."));
     if (!validCustomer(normalized)) return setError(tr("Проверьте контакты, адрес и согласие на обработку заказа.", "Check your contact details, address and consent.", "Habarlaşmak maglumatlaryny, salgyny we razylygy barlaň."));
     locked.current = true; setBusy(true); setError("");
     const submitted = lines.map(l => ({ slug: l.slug, quantity: l.quantity, unit_price: l.product!.price }));
@@ -63,7 +64,7 @@ export default function Checkout() {
     <div className="mt-10 grid gap-12 lg:grid-cols-[1.2fr_0.8fr]"><form onSubmit={submit} className="space-y-8">
       {!authLoading && !user ? <div className="border border-border p-6"><p className="mb-4">{tr("Войдите, чтобы оформить заказ и отслеживать его в кабинете.", "Sign in to place and track your order.", "Sargyt etmek we yzarlamak üçin hasabyňyza giriň.")}</p><Link to="/login" state={{from:"/checkout"}} className="underline">{tr("Войти", "Sign in", "Giriş")}</Link> · <Link to="/register" state={{from:"/checkout"}} className="underline">{tr("Создать аккаунт", "Create account", "Hasap döret")}</Link></div> : null}
       <fieldset disabled={busy || !user || authLoading} className="space-y-8 disabled:opacity-60"><legend className="mb-5 text-xl">{tr("Контакты и адрес", "Contact & address", "Habarlaşmak we salgy")}</legend>
-      <div className="grid gap-5 sm:grid-cols-2">{field("name",tr("Имя и фамилия","Full name","Ady we familiýasy"),"name",100)}{field("phone",tr("Телефон","Phone","Telefon"),"tel",24,"tel")}{field("email","Email","email",254,"email")}{field("country",tr("Страна","Country","Ýurt"),"country-name",80)}{field("city",tr("Город","City","Şäher"),"address-level2",100)}</div>
+      <div className="grid gap-5 sm:grid-cols-2">{field("name",tr("Имя и фамилия","Full name","Ady we familiýasy"),"name",100)}<label className="block text-sm" htmlFor="checkout-phone">{tr("Телефон (обязательно)","Phone (required)","Telefon (hökmany)")}<input id="checkout-phone" name="phone" required type="tel" inputMode="tel" autoComplete="tel" maxLength={24} placeholder="+993 65 123456" value={customer.phone} onChange={e => setCustomer(c => ({ ...c, phone: e.target.value }))} aria-describedby="checkout-phone-help" className="mt-2 h-12 w-full border border-border bg-white px-3 text-base focus:outline-foreground" /><span id="checkout-phone-help" className="mt-2 block text-xs leading-5 text-muted-foreground">{tr("Для связи по заказу. SMS-подтверждение не требуется.","For order contact. No SMS verification required.","Sargyt boýunça habarlaşmak üçin. SMS tassyklamasy gerek däl.")}</span></label>{field("email","Email","email",254,"email")}{field("country",tr("Страна","Country","Ýurt"),"country-name",80)}{field("city",tr("Город","City","Şäher"),"address-level2",100)}</div>
       {field("address",tr("Улица, дом, квартира","Street, building, apartment","Köçe, jaý, öý"),"street-address",300)}
       <label className="block text-sm">{tr("Комментарий к заказу (необязательно)","Order note (optional)","Sargyt belligi (hökmany däl)")}<textarea maxLength={1000} rows={3} value={customer.note} onChange={e=>setCustomer(c=>({...c,note:e.target.value}))} className="mt-2 w-full border border-border p-3 text-base" /></label>
       <div className="space-y-4 border-y border-border py-6"><p className="flex items-center gap-3"><Wallet className="h-5 w-5" />{tr("Оплата при получении","Pay on delivery","Kabul edilende töleg")}</p><p className="flex items-start gap-3 text-sm leading-6"><Truck className="mt-1 h-5 w-5 shrink-0" />{tr("Возможность, срок и стоимость доставки по вашему адресу подтвердит менеджер. Доставка не включена в сумму товаров.","Our manager will confirm availability, timing and delivery charges for your address. Delivery is not included in the product subtotal.","Siziň salgyňyza eltip bermegiň mümkinçiligini, möhletini we bahasyny dolandyryjy tassyklar. Eltip bermek önümleriň bahasyna girmeýär.")}</p></div>
