@@ -2,8 +2,11 @@ import { createContext, useContext, useEffect, useMemo, useState, type ReactNode
 import { products as fallbackProducts, type Product } from "@/data/products";
 import { isRemoteCatalogImage } from "@/data/catalogImages";
 import { supabase } from "@/integrations/supabase/client";
+import { careForSave, getStaticProductCare, parseProductCare } from "@/data/productCare";
+import type { Json } from "@/integrations/supabase/types";
 
 type CatalogRow = {
+  care_details?: Json | null;
   price_needs_review?: boolean;
   source_price_usd?: number | null;
   product_type?: string | null;
@@ -42,6 +45,7 @@ function mapRow(row: CatalogRow): Product {
   return {
     ...(fallback ?? { slug: row.slug, image: "", category: row.category }),
     slug: row.slug,
+    care: parseProductCare(row.care_details) ?? getStaticProductCare(row.slug),
     productType: row.product_type ?? undefined,
     brand: row.brand ?? undefined,
     priceNeedsReview: row.price_needs_review ?? false,
@@ -68,8 +72,10 @@ function mapRow(row: CatalogRow): Product {
 
 function toRow(product: Product): CatalogRow {
   const fallback = fallbackProducts.find(candidate => candidate.slug === product.slug);
+  const care = careForSave(product);
   return {
     slug: product.slug,
+    care_details: care ? care as Json : null,
     name_tm: product.name,
     name_ru: product.nameRu ?? fallback?.name ?? product.name,
     name_en: product.nameEn ?? fallback?.name ?? product.name,
@@ -110,9 +116,10 @@ export function CatalogProvider({ children }: { children: ReactNode }) {
 
   const saveProduct = async (product: Product) => {
     const row = toRow(product);
-    const { error: updateError } = await supabase.from("catalog_products").update(row).eq("slug", product.slug);
+    const { data, error: updateError } = await supabase.from("catalog_products").update(row).eq("slug", product.slug).select("*").single();
     if (updateError) throw updateError;
-    setProducts(current => current.map(candidate => candidate.slug === product.slug ? product : candidate));
+    const saved = mapRow(data as CatalogRow);
+    setProducts(current => current.map(candidate => candidate.slug === product.slug ? saved : candidate));
   };
 
   const value = useMemo(() => ({ products, isLoading, error, reload, saveProduct }), [products, isLoading, error]);

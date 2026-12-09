@@ -1,0 +1,2968 @@
+[
+  {
+    "slugs": [
+      "imported-axcne-booster-ampoule-2"
+    ],
+    "care": {
+      "schemaVersion": 1,
+      "skinTypes": [
+        "oily"
+      ],
+      "concerns": [
+        "blemishes",
+        "oil-control",
+        "hydration"
+      ],
+      "careType": "home",
+      "verification": "verified",
+      "locales": {
+        "ru": {
+          "description": "Лёгкая ампула для кожи с жирным блеском и несовершенствами. Дополняет уход увлажнением.",
+          "benefits": [
+            "Баланс влаги и себума",
+            "Комфорт кожи"
+          ],
+          "steps": [
+            "После очищения и тонера распределите по лицу.",
+            "Дайте впитаться и завершите кремом."
+          ],
+          "precautions": [
+            "Только наружно; избегайте глаз и повреждённой кожи."
+          ]
+        },
+        "en": {
+          "description": "A light ampoule for oily, blemish-prone skin. Adds moisture to a balancing routine.",
+          "benefits": [
+            "Moisture and sebum balance",
+            "Skin comfort"
+          ],
+          "steps": [
+            "Smooth over the face after cleansing and toner.",
+            "Let absorb, then apply cream."
+          ],
+          "precautions": [
+            "External use only; avoid eyes and damaged skin."
+          ]
+        },
+        "tm": {
+          "description": "Ýagly we kemçiliklere ýykgyn edýän deri üçin ýeňil ampula. Idege çyglylyk goşýar.",
+          "benefits": [
+            "Çyglylyk we ýag deňagramlylygy",
+            "Deriniň rahatlygy"
+          ],
+          "steps": [
+            "Arassalamadan we tonerden soň ýüzüňize paýlaň.",
+            "Siňenden soň krem çalyň."
+          ],
+          "precautions": [
+            "Diňe daşyndan; gözlere we zeperlenen derä degirmäň."
+          ]
+        }
+      },
+      "sources": [
+        {
+          "url": "https://vemontes.com/product/악신-부스터-앰플-60ml/337/",
+          "title": "VEMONTES — AXCNE Booster Ampoule"
+        },
+        {
+          "url": "https://www.vemontes.com/line/axcne.html",
+          "title": "VEMONTES — AXCNE line"
+        }
+      ]
+    }
+  },
+  {
+    "slugs": [
+      "imported-axcne-ampoule-kit-1"
+    ],
+    "care": {
+      "schemaVersion": 1,
+      "skinTypes": [
+        "oily"
+      ],
+      "concerns": [
+        "blemishes",
+        "oil-control"
+      ],
+      "careType": "professional",
+      "verification": "partial",
+      "locales": {
+        "ru": {
+          "description": "Двухэтапный набор AXCNE для профессионального ухода за проблемной кожей. Отличается от готовой бустер-ампулы.",
+          "benefits": [
+            "Уход за кожей с несовершенствами",
+            "Поэтапная салонная процедура"
+          ],
+          "steps": [
+            "Передайте набор косметологу вместе с вкладышем.",
+            "Специалист подбирает порядок и количество каждого компонента."
+          ],
+          "precautions": [
+            "Не смешивайте компоненты наугад. Не для инъекций; точный протокол уточняется."
+          ]
+        },
+        "en": {
+          "description": "A two-step AXCNE kit for professional blemish care. It differs from the ready-to-use booster ampoule.",
+          "benefits": [
+            "Blemish-prone skin care",
+            "Staged salon treatment"
+          ],
+          "steps": [
+            "Give the kit and leaflet to your skincare professional.",
+            "The professional selects the component sequence and amounts."
+          ],
+          "precautions": [
+            "Do not improvise mixing. Not injectable; exact protocol requires confirmation."
+          ]
+        },
+        "tm": {
+          "description": "Meseleli deri üçin iki tapgyrly professional AXCNE toplumy. Taýýar buşter ampulasyndan tapawutlanýar.",
+          "benefits": [
+            "Kemçiliklere ýykgyn edýän deriniň idegi",
+            "Tapgyrly salon idegi"
+          ],
+          "steps": [
+            "Toplumy we görkezmäni kosmetologa beriň.",
+            "Düzümleriň tertibini we mukdaryny hünärmen saýlaýar."
+          ],
+          "precautions": [
+            "Özbaşdak garyşdyrmaň. Sanjym üçin däl; takyk düzgün anyklanýar."
+          ]
+        }
+      },
+      "sources": [
+        {
+          "url": "https://en.vemontes.com/product/axcne-booster-ampoule-kit-1st-2nd-3ml10ea/230/category/23/display/1/",
+          "title": "VEMONTES — AXCNE Ampoule Kit"
+        },
+        {
+          "url": "https://www.vemontes.com/line/axcne.html",
+          "title": "VEMONTES — AXCNE line"
+        }
+      ]
+    }
+  },
+  {
+    "slugs": [
+      "imported-hyccine-booster-ampoule-3"
+    ],
+    "care": {
+      "schemaVersion": 1,
+      "skinTypes": [
+        "dry"
+      ],
+      "concerns": [
+        "hydration"
+      ],
+      "careType": "home",
+      "verification": "verified",
+      "locales": {
+        "ru": {
+          "description": "Увлажняющая ампула с лёгкой водянистой текстурой. Подходит для ухода при сухости и стянутости.",
+          "benefits": [
+            "Восполнение влаги",
+            "Подготовка к крему"
+          ],
+          "steps": [
+            "Нанесите после очищения и тонера.",
+            "Распределите по коже, затем нанесите крем."
+          ],
+          "precautions": [
+            "Избегайте области глаз; не вводите инъекционно."
+          ]
+        },
+        "en": {
+          "description": "A light, watery hydrating ampoule. Designed for dryness and tight-feeling skin.",
+          "benefits": [
+            "Replenishes moisture",
+            "Prepares for cream"
+          ],
+          "steps": [
+            "Apply after cleansing and toner.",
+            "Spread over skin, then follow with cream."
+          ],
+          "precautions": [
+            "Avoid the eye area; never inject."
+          ]
+        },
+        "tm": {
+          "description": "Ýeňil suwuk gurluşly çyglandyryjy ampula. Gurak we çekilýän deri üçin niýetlenýär.",
+          "benefits": [
+            "Çyglylygy doldurýar",
+            "Kreme taýýarlaýar"
+          ],
+          "steps": [
+            "Arassalamadan we tonerden soň çalyň.",
+            "Deri boýunça paýlap, soň krem ulanyň."
+          ],
+          "precautions": [
+            "Gözüň töwereginden gaça duruň; sanjym etmäň."
+          ]
+        }
+      },
+      "sources": [
+        {
+          "url": "https://vemontes.com/product/수세미-인스타툰x최대-40-할인-하이신-부스터-앰플-하이신-크림/364/",
+          "title": "VEMONTES — HyCCINE Ampoule and Cream"
+        },
+        {
+          "url": "https://www.vemontes.com/line/hyccine.html",
+          "title": "VEMONTES — HYCCINE line"
+        }
+      ]
+    }
+  },
+  {
+    "slugs": [
+      "imported-orthomin-c-lumergy-4"
+    ],
+    "care": {
+      "schemaVersion": 1,
+      "skinTypes": [],
+      "concerns": [
+        "brightening"
+      ],
+      "careType": "home",
+      "verification": "verified",
+      "locales": {
+        "ru": {
+          "description": "Концентрированная ампула с витамином C для тусклого, неровного тона. Вводите в уход постепенно, следуя инструкции на упаковке.",
+          "benefits": [
+            "Уход за сиянием",
+            "Более ровный вид тона"
+          ],
+          "steps": [
+            "После очищения и тонера дождитесь полного высыхания кожи.",
+            "Начните с малого количества по инструкции упаковки.",
+            "После впитывания нанесите крем; днём — солнцезащиту."
+          ],
+          "precautions": [
+            "При выраженном жжении или покраснении прекратите применение. Не наносите на раздражённую кожу."
+          ]
+        },
+        "en": {
+          "description": "A concentrated vitamin C ampoule for dull, uneven-looking tone. Introduce it gradually.",
+          "benefits": [
+            "Radiance care",
+            "More even-looking tone"
+          ],
+          "steps": [
+            "Let skin dry fully after cleansing and toner.",
+            "Start with a small amount following the pack directions.",
+            "Follow with cream and daytime sunscreen."
+          ],
+          "precautions": [
+            "Stop for pronounced burning or redness. Avoid irritated skin."
+          ]
+        },
+        "tm": {
+          "description": "Öçügsi we deň däl reňkli deri üçin konsentrirlenen C witaminli ampula. Kem-kemden ulanyp başlaň.",
+          "benefits": [
+            "Ýaldyrawuklyk idegi",
+            "Reňkiň deň görünmegi"
+          ],
+          "steps": [
+            "Arassalamadan we tonerden soň deri doly gurasyn.",
+            "Gaplamanyň görkezmesine görä az mukdardan başlaň.",
+            "Soň krem, gündiz bolsa gün goragyny çalyň."
+          ],
+          "precautions": [
+            "Güýçli ýanma ýa-da gyzarma bolsa bes ediň. Gyjynan derä çalmaň."
+          ]
+        }
+      },
+      "sources": [
+        {
+          "url": "https://vemontes.com/product/오쏘민-c-루머지-앰플/314/category/127/display/1/",
+          "title": "VEMONTES — Orthomin C Lumergy"
+        },
+        {
+          "url": "https://www.vemontes.com/line/orthomin.html",
+          "title": "VEMONTES — ORTHOMIN line"
+        },
+        {
+          "url": "https://vemontes.com/FAQ.html",
+          "title": "VEMONTES — official product FAQ"
+        }
+      ]
+    }
+  },
+  {
+    "slugs": [
+      "imported-exogar-senolin-ampoule-5"
+    ],
+    "care": {
+      "schemaVersion": 1,
+      "skinTypes": [],
+      "concerns": [
+        "firmness",
+        "brightening",
+        "hydration"
+      ],
+      "careType": "home",
+      "verification": "partial",
+      "locales": {
+        "ru": {
+          "description": "Пептидная ампула Senolin для ухода за упругостью и сиянием. Используется на ампульном этапе.",
+          "benefits": [
+            "Уход за упругостью",
+            "Увлажнение и сияние"
+          ],
+          "steps": [
+            "Наносите после подготовки кожи, перед кремом.",
+            "Количество и частоту сверяйте с вкладышем вашей упаковки."
+          ],
+          "precautions": [
+            "Точный способ применения этого варианта ещё уточняется. Только наружное применение."
+          ]
+        },
+        "en": {
+          "description": "A Senolin peptide ampoule for firmness and radiance care. Used at the ampoule step.",
+          "benefits": [
+            "Firmness care",
+            "Moisture and glow"
+          ],
+          "steps": [
+            "Use after preparing skin and before cream.",
+            "Check your pack leaflet for amount and frequency."
+          ],
+          "precautions": [
+            "Exact directions for this variant remain unconfirmed. External use only."
+          ]
+        },
+        "tm": {
+          "description": "Çeýelik we ýaldyrawuklyk idegi üçin Senolin peptidli ampula. Ampula tapgyrynda ulanylýar.",
+          "benefits": [
+            "Çeýelik idegi",
+            "Çyglylyk we ýaldyrawuklyk"
+          ],
+          "steps": [
+            "Derini taýýarlap, kremden öň ulanyň.",
+            "Mukdaryny we ýygylygyny gaplamadan barlaň."
+          ],
+          "precautions": [
+            "Bu görnüşiň takyk görkezmesi anyklanýar. Diňe daşyndan ulanyň."
+          ]
+        }
+      },
+      "sources": [
+        {
+          "url": "https://www.vemontes.com/line/exoduo.html",
+          "title": "VEMONTES — EXODUO line"
+        },
+        {
+          "url": "https://vemontes.com/category/앰플-세럼/127/",
+          "title": "VEMONTES — ampoules"
+        }
+      ]
+    }
+  },
+  {
+    "slugs": [
+      "imported-phyderma-17"
+    ],
+    "care": {
+      "schemaVersion": 1,
+      "skinTypes": [
+        "dry",
+        "sensitive",
+        "oily"
+      ],
+      "concerns": [
+        "cleansing",
+        "soothing"
+      ],
+      "careType": "home",
+      "verification": "verified",
+      "locales": {
+        "ru": {
+          "description": "Гель, превращающийся в пену, для мягкого очищения. Помогает убрать загрязнения без ощущения стянутости.",
+          "benefits": [
+            "Ежедневное очищение",
+            "Комфорт после умывания"
+          ],
+          "steps": [
+            "Смешайте небольшое количество с водой и вспеньте.",
+            "Мягко массируйте влажное лицо, обходя глаза.",
+            "Смойте тёплой водой."
+          ],
+          "precautions": [
+            "Для стойкого макияжа предварительно используйте средство демакияжа."
+          ]
+        },
+        "en": {
+          "description": "A gel-to-foam cleanser for gentle washing. Removes impurities while maintaining a comfortable finish.",
+          "benefits": [
+            "Daily cleansing",
+            "Post-wash comfort"
+          ],
+          "steps": [
+            "Lather a little gel with water.",
+            "Massage over a wet face, avoiding eyes.",
+            "Rinse with lukewarm water."
+          ],
+          "precautions": [
+            "Use a separate remover first for heavy makeup."
+          ]
+        },
+        "tm": {
+          "description": "Ýumşak arassalamak üçin köpürjige öwrülýän gel. Ýuwlandan soň deriniň rahatlygyny saklamaga kömek edýär.",
+          "benefits": [
+            "Gündelik arassalama",
+            "Ýuwlandan soň rahatlyk"
+          ],
+          "steps": [
+            "Azajyk geli suw bilen köpürdiň.",
+            "Çygly ýüzi ýumşak owkalaň; gözlerden gaça duruň.",
+            "Ýyly suw bilen ýuwuň."
+          ],
+          "precautions": [
+            "Galyň makiýažy öňünden aýratyn serişde bilen aýryň."
+          ]
+        }
+      },
+      "sources": [
+        {
+          "url": "https://vemontes.com/product/파이더마-겔-30ml-150ml-500ml/23/category/125/display/1/",
+          "title": "VEMONTES — Phyderma Gel"
+        },
+        {
+          "url": "https://www.vemontes.com/line/phypolvo.html",
+          "title": "VEMONTES — PHYPOLVO line"
+        }
+      ]
+    }
+  },
+  {
+    "slugs": [
+      "imported-axcne-protosan-28"
+    ],
+    "care": {
+      "schemaVersion": 1,
+      "skinTypes": [],
+      "concerns": [
+        "cleansing"
+      ],
+      "careType": "professional",
+      "verification": "verified",
+      "locales": {
+        "ru": {
+          "description": "Гигиеническое средство для подготовки к уходу. Protosan не заменяет увлажняющий тонер.",
+          "benefits": [
+            "Локальная гигиеническая подготовка",
+            "Уход за чистотой инструментов"
+          ],
+          "steps": [
+            "Для локального применения распылите на ватную палочку или диск.",
+            "Обработайте только необходимый участок по инструкции."
+          ],
+          "precautions": [
+            "Не распыляйте прямо на лицо. Не допускайте попадания в глаза и на слизистые."
+          ]
+        },
+        "en": {
+          "description": "A hygiene preparation product. Protosan is not a moisturizing toner.",
+          "benefits": [
+            "Targeted hygiene preparation",
+            "Tool hygiene"
+          ],
+          "steps": [
+            "For targeted use, spray onto a cotton swab or pad.",
+            "Treat only the required area as directed."
+          ],
+          "precautions": [
+            "Never spray directly onto the face. Keep away from eyes and mucous membranes."
+          ]
+        },
+        "tm": {
+          "description": "Idegden öň arassaçylyk üçin taýýarlyk serişdesi. Protosan çyglandyryjy toner däl.",
+          "benefits": [
+            "Ýerli arassaçylyk taýýarlygy",
+            "Gurallaryň arassaçylygy"
+          ],
+          "steps": [
+            "Ýerli ulanmak üçin pagta taýajygyna ýa-da diske sepiň.",
+            "Diňe gerekli ýeri görkezmä görä işläň."
+          ],
+          "precautions": [
+            "Göni ýüzüňize sepmäň. Gözlere we nemli bardalara degirmäň."
+          ]
+        }
+      },
+      "sources": [
+        {
+          "url": "https://vemontes.com/product/new-악신-부스터-프로토산-150ml/323/",
+          "title": "VEMONTES — Protosan"
+        },
+        {
+          "url": "https://vemontes.com/FAQ.html",
+          "title": "VEMONTES — official product FAQ"
+        }
+      ]
+    }
+  },
+  {
+    "slugs": [
+      "imported-axcne-porex-29"
+    ],
+    "care": {
+      "schemaVersion": 1,
+      "skinTypes": [
+        "oily"
+      ],
+      "concerns": [
+        "cleansing",
+        "pores",
+        "oil-control"
+      ],
+      "careType": "home",
+      "verification": "partial",
+      "locales": {
+        "ru": {
+          "description": "Очищающее средство AXCNE для жирной кожи. Помогает удалить себум и загрязнения с поверхности кожи и пор.",
+          "benefits": [
+            "Очищение пор",
+            "Уход при жирном блеске"
+          ],
+          "steps": [
+            "Используйте на этапе умывания перед тонером.",
+            "Технику вспенивания и смывания сверяйте с упаковкой Porex."
+          ],
+          "precautions": [
+            "Точная инструкция для поставляемого варианта уточняется."
+          ]
+        },
+        "en": {
+          "description": "An AXCNE cleanser for oily skin. Helps remove sebum and pore-area impurities.",
+          "benefits": [
+            "Pore cleansing",
+            "Oily-skin care"
+          ],
+          "steps": [
+            "Use at the cleansing step before toner.",
+            "Follow the Porex pack directions for lathering and rinsing."
+          ],
+          "precautions": [
+            "Exact instructions for the supplied variant are being confirmed."
+          ]
+        },
+        "tm": {
+          "description": "Ýagly deri üçin AXCNE arassalaýjysy. Deriniň we öýjükleriň üstündäki ýaglary hem hapalary aýyrmaga kömek edýär.",
+          "benefits": [
+            "Öýjükleri arassalamak",
+            "Ýagly deriniň idegi"
+          ],
+          "steps": [
+            "Toneriň öňünden ýuwunma tapgyrynda ulanyň.",
+            "Köpürtmek we ýuwmak üçin Porex gaplamasyna eýeriň."
+          ],
+          "precautions": [
+            "Getirilýän görnüşiň takyk görkezmesi anyklanýar."
+          ]
+        }
+      },
+      "sources": [
+        {
+          "url": "https://www.vemontes.com/line/axcne.html",
+          "title": "VEMONTES — AXCNE line"
+        },
+        {
+          "url": "https://vemontes.com/category/제품-유형/45/",
+          "title": "VEMONTES — AXCNE Porex catalog"
+        }
+      ]
+    }
+  },
+  {
+    "slugs": [
+      "imported-hyonic-film-pad-pouch-30",
+      "imported-hyonic-film-pad-31"
+    ],
+    "care": {
+      "schemaVersion": 1,
+      "skinTypes": [
+        "dry",
+        "sensitive"
+      ],
+      "concerns": [
+        "hydration",
+        "exfoliation"
+      ],
+      "careType": "home",
+      "verification": "verified",
+      "locales": {
+        "ru": {
+          "description": "Пропитанные тонером пэды для увлажнения и мягкого выравнивания текстуры. Подходят для сухой, чувствительной кожи.",
+          "benefits": [
+            "Мягкое отшелушивание",
+            "Равномерное увлажнение"
+          ],
+          "steps": [
+            "После умывания проведите рельефной стороной по коже без нажима.",
+            "Повторите гладкой стороной.",
+            "Продолжите уход сывороткой и кремом."
+          ],
+          "precautions": [
+            "Не трите раздражённые участки и область глаз."
+          ]
+        },
+        "en": {
+          "description": "Toner-soaked pads for moisture and gentle texture care. Intended for dry, sensitive skin.",
+          "benefits": [
+            "Gentle exfoliation",
+            "Even hydration"
+          ],
+          "steps": [
+            "After cleansing, sweep the textured side gently over skin.",
+            "Repeat with the smooth side.",
+            "Continue with serum and cream."
+          ],
+          "precautions": [
+            "Do not rub irritated areas or the eye area."
+          ]
+        },
+        "tm": {
+          "description": "Çyglandyrmak we deriniň gurluşyny ýumşak tekizlemek üçin tonerli diskler. Gurak, duýgur deri üçin.",
+          "benefits": [
+            "Ýumşak öýjük aýyrmak",
+            "Deň çyglandyrmak"
+          ],
+          "steps": [
+            "Ýuwlandan soň relýefli tarapy bilen basman süpüriň.",
+            "Soň ýylmanak tarapyny ulanyň.",
+            "Serum we krem bilen dowam ediň."
+          ],
+          "precautions": [
+            "Gyjynan ýerleri ýa-da gözüň töweregini sürtmäň."
+          ]
+        }
+      },
+      "sources": [
+        {
+          "url": "https://vemontes.com/product/하이오닉-필름-패드-용기형-20매/332/category/126/display/1/",
+          "title": "VEMONTES — Hyonic Film Pad"
+        },
+        {
+          "url": "https://www.vemontes.com/line/hyccine.html",
+          "title": "VEMONTES — HYCCINE line"
+        }
+      ]
+    }
+  },
+  {
+    "slugs": [
+      "imported-orthomin-c-vitaplant-33"
+    ],
+    "care": {
+      "schemaVersion": 1,
+      "skinTypes": [],
+      "concerns": [
+        "brightening",
+        "exfoliation"
+      ],
+      "careType": "professional",
+      "verification": "partial",
+      "locales": {
+        "ru": {
+          "description": "Профессиональная система Orthomin C Vitaplant. Предназначена для салонного витаминного ухода.",
+          "benefits": [
+            "Уход за тоном",
+            "Профессиональное обновление"
+          ],
+          "steps": [
+            "Использование подбирает косметолог по протоколу Vitaplant.",
+            "До процедуры уточните комплектность и инструкцию партии."
+          ],
+          "precautions": [
+            "Не применять как обычную сыворотку. Домашняя схема смешивания и выдержки не подтверждена."
+          ]
+        },
+        "en": {
+          "description": "The professional Orthomin C Vitaplant system. Intended for salon vitamin care.",
+          "benefits": [
+            "Tone care",
+            "Professional renewal"
+          ],
+          "steps": [
+            "A professional selects the Vitaplant protocol.",
+            "Confirm kit contents and batch instructions before treatment."
+          ],
+          "precautions": [
+            "Do not use as a regular serum. A home mixing or exposure protocol is not confirmed."
+          ]
+        },
+        "tm": {
+          "description": "Professional Orthomin C Vitaplant ulgamy. Salonda witaminli ideg üçin niýetlenýär.",
+          "benefits": [
+            "Reňk idegi",
+            "Professional täzelenme"
+          ],
+          "steps": [
+            "Vitaplant düzgünini kosmetolog saýlaýar.",
+            "Idegden öň toplumyň düzümini we görkezmesini barlaň."
+          ],
+          "precautions": [
+            "Adaty serum hökmünde ulanmaň. Öýde garyşdyrmak we saklamak düzgüni tassyklanmady."
+          ]
+        }
+      },
+      "sources": [
+        {
+          "url": "https://www.vemontes.com/line/orthomin.html",
+          "title": "VEMONTES — ORTHOMIN line"
+        }
+      ]
+    }
+  },
+  {
+    "slugs": [
+      "imported-axcne-cream-59",
+      "imported-axcne-cream-25-ml-60",
+      "imported-axcne-cream-sample-65"
+    ],
+    "care": {
+      "schemaVersion": 1,
+      "skinTypes": [
+        "oily"
+      ],
+      "concerns": [
+        "blemishes",
+        "oil-control",
+        "barrier",
+        "soothing"
+      ],
+      "careType": "home",
+      "verification": "verified",
+      "locales": {
+        "ru": {
+          "description": "Балансирующий крем AXCNE для кожи с несовершенствами. Завершает уход и помогает сохранять комфорт.",
+          "benefits": [
+            "Поддержка кожного барьера",
+            "Баланс влаги и себума"
+          ],
+          "steps": [
+            "Нанесите на этапе крема после сыворотки.",
+            "Распределите тонким слоем и дайте впитаться."
+          ],
+          "precautions": [
+            "Может ощущаться матовым: при сухости сначала нанесите увлажняющий крем."
+          ]
+        },
+        "en": {
+          "description": "An AXCNE balancing cream for blemish-prone skin. Finishes the routine with comfort care.",
+          "benefits": [
+            "Barrier support",
+            "Moisture and sebum balance"
+          ],
+          "steps": [
+            "Apply at the cream step after serum.",
+            "Spread a thin layer and let absorb."
+          ],
+          "precautions": [
+            "The finish can feel matte; apply moisturizer first if skin feels dry."
+          ]
+        },
+        "tm": {
+          "description": "Kemçiliklere ýykgyn edýän deri üçin AXCNE deňagramlylyk kremi. Idegi rahatlyk bilen tamamlaýar.",
+          "benefits": [
+            "Deri päsgelçiligini goldamak",
+            "Çyglylyk we ýag deňagramlylygy"
+          ],
+          "steps": [
+            "Serumdan soň krem tapgyrynda çalyň.",
+            "Ýuka gatlak paýlap siňdiriň."
+          ],
+          "precautions": [
+            "Mat duýulmagy mümkin; guraklykda öňünden çyglandyryjy krem çalyň."
+          ]
+        }
+      },
+      "sources": [
+        {
+          "url": "https://vemontes.com/product/악신-부스터-크림-25ml-50ml/284/",
+          "title": "VEMONTES — AXCNE Cream"
+        },
+        {
+          "url": "https://vemontes.com/FAQ.html",
+          "title": "VEMONTES — official product FAQ"
+        }
+      ]
+    }
+  },
+  {
+    "slugs": [
+      "imported-hyccine-cream-61",
+      "imported-hyccine-cream-sample-66"
+    ],
+    "care": {
+      "schemaVersion": 1,
+      "skinTypes": [
+        "dry"
+      ],
+      "concerns": [
+        "hydration",
+        "barrier"
+      ],
+      "careType": "home",
+      "verification": "verified",
+      "locales": {
+        "ru": {
+          "description": "Увлажняющий крем для сухой и стянутой кожи. Создаёт комфортный завершающий слой ухода.",
+          "benefits": [
+            "Сохранение влаги",
+            "Поддержка защитного барьера"
+          ],
+          "steps": [
+            "Нанесите после тонера и ампулы.",
+            "Равномерно распределите по лицу."
+          ],
+          "precautions": [
+            "Не наносите вокруг глаз и на повреждённые участки."
+          ]
+        },
+        "en": {
+          "description": "A moisturizer for dry, tight-feeling skin. Creates a comfortable finishing layer.",
+          "benefits": [
+            "Moisture retention",
+            "Barrier support"
+          ],
+          "steps": [
+            "Apply after toner and ampoule.",
+            "Spread evenly over the face."
+          ],
+          "precautions": [
+            "Avoid the eye area and damaged skin."
+          ]
+        },
+        "tm": {
+          "description": "Gurak we çekilýän deri üçin çyglandyryjy krem. Idegi rahat gatlak bilen tamamlaýar.",
+          "benefits": [
+            "Çyglylygy saklamak",
+            "Deri päsgelçiligini goldamak"
+          ],
+          "steps": [
+            "Tonerden we ampuladan soň çalyň.",
+            "Ýüzüňize deň paýlaň."
+          ],
+          "precautions": [
+            "Gözüň töweregine we zeperlenen derä çalmaň."
+          ]
+        }
+      },
+      "sources": [
+        {
+          "url": "https://vemontes.com/product/detail.html?product_no=72",
+          "title": "VEMONTES — HyCCINE Cream"
+        },
+        {
+          "url": "https://www.vemontes.com/line/hyccine.html",
+          "title": "VEMONTES — HYCCINE line"
+        }
+      ]
+    }
+  },
+  {
+    "slugs": [
+      "imported-orthomin-e-liporex-62"
+    ],
+    "care": {
+      "schemaVersion": 1,
+      "skinTypes": [
+        "dry"
+      ],
+      "concerns": [
+        "hydration",
+        "barrier",
+        "brightening"
+      ],
+      "careType": "home",
+      "verification": "partial",
+      "locales": {
+        "ru": {
+          "description": "Крем с витамином E для завершающего увлажняющего ухода. Дополняет витаминную линию Orthomin.",
+          "benefits": [
+            "Сохранение влаги",
+            "Уход за защитным барьером"
+          ],
+          "steps": [
+            "Используйте после ампулы или сыворотки.",
+            "Распределяйте по инструкции вашей упаковки."
+          ],
+          "precautions": [
+            "Точное количество и частота для данного формата уточняются."
+          ]
+        },
+        "en": {
+          "description": "A vitamin E cream for the finishing moisturizing step. Complements the Orthomin vitamin routine.",
+          "benefits": [
+            "Moisture retention",
+            "Barrier care"
+          ],
+          "steps": [
+            "Use after ampoule or serum.",
+            "Spread as directed on your packaging."
+          ],
+          "precautions": [
+            "Exact amount and frequency for this format remain to be confirmed."
+          ]
+        },
+        "tm": {
+          "description": "Soňky çyglandyryjy tapgyr üçin E witaminli krem. Orthomin witaminli idegini doldurýar.",
+          "benefits": [
+            "Çyglylygy saklamak",
+            "Deri päsgelçiliginiň idegi"
+          ],
+          "steps": [
+            "Ampuladan ýa-da serumdan soň ulanyň.",
+            "Gaplamanyň görkezmesine görä paýlaň."
+          ],
+          "precautions": [
+            "Bu görnüşiň takyk mukdary we ýygylygy anyklanýar."
+          ]
+        }
+      },
+      "sources": [
+        {
+          "url": "https://vemontes.com/product/new-오쏘민-e-리포렉스-크림/315/",
+          "title": "VEMONTES — Orthomin E Liporex"
+        },
+        {
+          "url": "https://www.vemontes.com/line/orthomin.html",
+          "title": "VEMONTES — ORTHOMIN line"
+        }
+      ]
+    }
+  },
+  {
+    "slugs": [
+      "imported-veloof-super-varriel-63",
+      "imported-veloof-cream-sample-64"
+    ],
+    "care": {
+      "schemaVersion": 1,
+      "skinTypes": [
+        "dry",
+        "sensitive"
+      ],
+      "concerns": [
+        "hydration",
+        "barrier",
+        "soothing"
+      ],
+      "careType": "home",
+      "verification": "verified",
+      "locales": {
+        "ru": {
+          "description": "Насыщенный крем для барьерного ухода. Помогает сухой коже удерживать влагу и ощущать комфорт.",
+          "benefits": [
+            "Защита от потери влаги",
+            "Смягчение кожи"
+          ],
+          "steps": [
+            "Нанесите на завершающем этапе ухода.",
+            "На сухих участках распределите более плотный слой."
+          ],
+          "precautions": [
+            "После косметологических процедур используйте только по рекомендации специалиста; не наносите на раны."
+          ]
+        },
+        "en": {
+          "description": "A rich cream for barrier care. Helps dry skin retain moisture and feel comfortable.",
+          "benefits": [
+            "Moisture-loss protection",
+            "Skin softening"
+          ],
+          "steps": [
+            "Apply at the final skincare step.",
+            "Use a fuller layer on dry areas."
+          ],
+          "precautions": [
+            "After procedures, follow professional advice; do not apply to wounds."
+          ]
+        },
+        "tm": {
+          "description": "Deri päsgelçiliginiň idegi üçin baý krem. Gurak deriniň çyglylygyny we rahatlygyny saklamaga kömek edýär.",
+          "benefits": [
+            "Çyg ýitgisinden goramak",
+            "Derini ýumşatmak"
+          ],
+          "steps": [
+            "Idegiň soňky tapgyrynda çalyň.",
+            "Gurak ýerlere has galyň gatlak paýlaň."
+          ],
+          "precautions": [
+            "Proseduralardan soň diňe hünärmeniň maslahaty bilen ulanyň; ýaralara çalmaň."
+          ]
+        }
+      },
+      "sources": [
+        {
+          "url": "https://vemontes.com/product/11월-프로모션-벨루프-수퍼-베리어-크림-50ml-40-할인/25/category/44/display/1/",
+          "title": "VEMONTES — Veloof Super Varriel"
+        },
+        {
+          "url": "https://www.vemontes.com/line/collagen.html",
+          "title": "VEMONTES — COLLAGEN line"
+        }
+      ]
+    }
+  },
+  {
+    "slugs": [
+      "imported-glow-pot-mirror-83",
+      "imported-glow-pot-white-84",
+      "imported-glow-pot-the-black-85",
+      "imported-glow-pot-mirror-refill-86",
+      "imported-glow-pot-white-refill-87",
+      "imported-glow-pot-the-black-refill-88",
+      "imported-glow-pot-white-sample-91",
+      "imported-glow-pot-mirror-sample-92"
+    ],
+    "care": {
+      "schemaVersion": 1,
+      "skinTypes": [
+        "all"
+      ],
+      "concerns": [
+        "makeup"
+      ],
+      "careType": "home",
+      "verification": "verified",
+      "locales": {
+        "ru": {
+          "description": "Тональный кушон Glow Pot для ровного покрытия с сиянием. Оттенок и формат указаны в названии выбранного товара.",
+          "benefits": [
+            "Визуальное выравнивание тона",
+            "Сияющий финиш"
+          ],
+          "steps": [
+            "Рефил установите в совместимый футляр до щелчка.",
+            "Откройте дозатор и наберите немного средства на чистый спонж.",
+            "Распределите похлопываниями; закройте дозатор после использования."
+          ],
+          "precautions": [
+            "Пробник наносите чистым аппликатором. Подбирайте оттенок по коже, не по цвету футляра."
+          ]
+        },
+        "en": {
+          "description": "Glow Pot cushion makeup for even, luminous coverage. The selected name identifies shade and format.",
+          "benefits": [
+            "Even-looking tone",
+            "Radiant finish"
+          ],
+          "steps": [
+            "Fit refills into a compatible case until they click.",
+            "Unlock the dispenser and take a little onto a clean puff.",
+            "Pat onto skin; lock after use."
+          ],
+          "precautions": [
+            "Apply samples with a clean applicator. Match shade to skin, not case colour."
+          ]
+        },
+        "tm": {
+          "description": "Reňki deň we ýaldyrawuk görkezýän Glow Pot kuşony. Saýlanan at kölegäni we görnüşi görkezýär.",
+          "benefits": [
+            "Deň görünýän reňk",
+            "Ýaldyrawuk örtük"
+          ],
+          "steps": [
+            "Çalşyrylýan blogy gabat gelýän gaba ýerleşdiriň.",
+            "Dozatory açyp, arassa sponga azajyk serişde alyň.",
+            "Ýeňil kakyp çalyň; soň dozatory ýapyň."
+          ],
+          "precautions": [
+            "Synag görnüşini arassa gural bilen çalyň. Kölegäni gabyň reňkine däl, deriňize görä saýlaň."
+          ]
+        }
+      },
+      "sources": [
+        {
+          "url": "https://vemontes.com/product/detail.html?product_no=79",
+          "title": "VEMONTES — Glow Pot cushion"
+        },
+        {
+          "url": "https://en.vemontes.com/product/glowpot-cushion-pact-refill-16g/217/category/23/display/1/",
+          "title": "VEMONTES — Glow Pot refill"
+        }
+      ]
+    }
+  },
+  {
+    "slugs": [
+      "imported-glow-pot-puff-89",
+      "imported-glow-pot-black-puff-90"
+    ],
+    "care": {
+      "schemaVersion": 1,
+      "skinTypes": [],
+      "concerns": [
+        "makeup"
+      ],
+      "careType": "accessory",
+      "verification": "verified",
+      "locales": {
+        "ru": {
+          "description": "Сменный спонж для нанесения кушона. Каплевидная форма удобна для больших и узких участков лица.",
+          "benefits": [
+            "Равномерное нанесение",
+            "Точность вокруг носа"
+          ],
+          "steps": [
+            "Наберите небольшое количество тонального средства.",
+            "Круглой стороной обработайте щёки, узким краем — изгибы.",
+            "Наносите лёгкими похлопываниями."
+          ],
+          "precautions": [
+            "Используйте чистый спонж; при износе замените."
+          ]
+        },
+        "en": {
+          "description": "A replacement cushion puff. Its teardrop shape reaches broad areas and facial contours.",
+          "benefits": [
+            "Even application",
+            "Precise contour work"
+          ],
+          "steps": [
+            "Pick up a little foundation.",
+            "Use the rounded side on cheeks and the tip around contours.",
+            "Apply with light pats."
+          ],
+          "precautions": [
+            "Keep the puff clean; replace when worn."
+          ]
+        },
+        "tm": {
+          "description": "Kuşon çalmak üçin çalşyrylýan spong. Damja görnüşi ýüzüň giň we dar ýerlerine ýetýär.",
+          "benefits": [
+            "Deň çalmak",
+            "Burun töwereginde takyklyk"
+          ],
+          "steps": [
+            "Azajyk tonal serişde alyň.",
+            "Ýaňaklarda tegelek, egrem ýerlerde inçe tarapyny ulanyň.",
+            "Ýeňil kakyp çalyň."
+          ],
+          "precautions": [
+            "Spongy arassa saklaň; könelse çalşyň."
+          ]
+        }
+      },
+      "sources": [
+        {
+          "url": "https://vemontes.com/product/detail.html?product_no=84",
+          "title": "VEMONTES — Glow Pot Puff"
+        }
+      ]
+    }
+  },
+  {
+    "slugs": [
+      "imported-phyball-mask-93"
+    ],
+    "care": {
+      "schemaVersion": 1,
+      "skinTypes": [],
+      "concerns": [
+        "cleansing",
+        "exfoliation",
+        "pores"
+      ],
+      "careType": "home",
+      "verification": "partial",
+      "locales": {
+        "ru": {
+          "description": "Очищающая маска Phyball для удаления загрязнений и ухода за текстурой. Существуют пузырьковая и обновлённая липкая версии.",
+          "benefits": [
+            "Очищение кожи",
+            "Уход за неровной текстурой"
+          ],
+          "steps": [
+            "Сначала проверьте, какая версия указана на упаковке.",
+            "Применяйте как смываемый этап очищения по её инструкции."
+          ],
+          "precautions": [
+            "Время выдержки и техника различаются: инструкция одной версии не заменяет другую."
+          ]
+        },
+        "en": {
+          "description": "A Phyball cleansing mask for impurities and texture care. Bubble and renewed sticky versions exist.",
+          "benefits": [
+            "Skin cleansing",
+            "Texture care"
+          ],
+          "steps": [
+            "Identify the version on your packaging first.",
+            "Use as a rinse-off cleansing step following that version’s directions."
+          ],
+          "precautions": [
+            "Exposure time and technique differ between versions; do not substitute instructions."
+          ]
+        },
+        "tm": {
+          "description": "Hapalary aýyrmak we deriniň gurluşy üçin Phyball arassalaýjy maskasy. Köpürjikli we täzelenen ýelmeşýän görnüşleri bar.",
+          "benefits": [
+            "Derini arassalamak",
+            "Gurluş idegi"
+          ],
+          "steps": [
+            "Ilki gaplamada haýsy görnüşdigini barlaň.",
+            "Şol görnüşiň görkezmesine görä ýuwulýan arassalaýjy tapgyr hökmünde ulanyň."
+          ],
+          "precautions": [
+            "Saklama wagty we usuly tapawutlanýar; görkezmeleri çalyşmaň."
+          ]
+        }
+      },
+      "sources": [
+        {
+          "url": "https://vemontes.com/product/파이볼-마스크-70g/18/",
+          "title": "VEMONTES — Phyball bubble formula"
+        },
+        {
+          "url": "https://vemontes.com/product/파이볼-마스크-스티키형-70g/346/category/138/display/1/",
+          "title": "VEMONTES — Phyball sticky formula"
+        }
+      ]
+    }
+  },
+  {
+    "slugs": [
+      "imported-axcne-cream-mask-94"
+    ],
+    "care": {
+      "schemaVersion": 1,
+      "skinTypes": [
+        "sensitive",
+        "oily"
+      ],
+      "concerns": [
+        "soothing",
+        "barrier",
+        "blemishes"
+      ],
+      "careType": "home",
+      "verification": "verified",
+      "locales": {
+        "ru": {
+          "description": "Кремовая маска AXCNE для успокаивающего ухода. Помогает поддерживать комфорт и защитный барьер.",
+          "benefits": [
+            "Успокаивающий уход",
+            "Смягчение кожи"
+          ],
+          "steps": [
+            "Нанесите равномерно на очищенную кожу, обходя глаза.",
+            "Для вечерней маски оставьте на 15–20 минут.",
+            "Смойте водой."
+          ],
+          "precautions": [
+            "Не путайте с обычным кремом AXCNE; соблюдайте инструкцию на вашей упаковке."
+          ]
+        },
+        "en": {
+          "description": "An AXCNE cream mask for soothing care. Supports comfort and the skin barrier.",
+          "benefits": [
+            "Soothing care",
+            "Skin softening"
+          ],
+          "steps": [
+            "Spread evenly over clean skin, avoiding eyes.",
+            "For an evening mask, leave for 15–20 minutes.",
+            "Rinse with water."
+          ],
+          "precautions": [
+            "Different from regular AXCNE cream; follow your own pack directions."
+          ]
+        },
+        "tm": {
+          "description": "Köşeşdiriji ideg üçin AXCNE krem-maskasy. Rahatlygy we deri päsgelçiligini goldaýar.",
+          "benefits": [
+            "Köşeşdiriji ideg",
+            "Derini ýumşatmak"
+          ],
+          "steps": [
+            "Arassa derä deň çalyň; gözlerden gaça duruň.",
+            "Agşam maskasy hökmünde 15–20 minut saklaň.",
+            "Suw bilen ýuwuň."
+          ],
+          "precautions": [
+            "Adaty AXCNE kremi bilen garyşdyrmaň; öz gaplamaňyzyň görkezmesine eýeriň."
+          ]
+        }
+      },
+      "sources": [
+        {
+          "url": "https://vemontes.com/product/악신-부스터-크림-마스크-150ml/285",
+          "title": "VEMONTES — AXCNE Cream Mask"
+        },
+        {
+          "url": "https://vemontes.com/article/상품-qa/6/522/",
+          "title": "VEMONTES — official Cream Mask directions"
+        }
+      ]
+    }
+  },
+  {
+    "slugs": [
+      "imported-axcne-modeling-pack-95"
+    ],
+    "care": {
+      "schemaVersion": 1,
+      "skinTypes": [
+        "sensitive",
+        "oily"
+      ],
+      "concerns": [
+        "soothing",
+        "blemishes",
+        "hydration"
+      ],
+      "careType": "home",
+      "verification": "verified",
+      "locales": {
+        "ru": {
+          "description": "Двухкомпонентная моделирующая маска AXCNE. Предназначена для успокаивающего ухода за проблемной кожей.",
+          "benefits": [
+            "Комфорт кожи",
+            "Увлажняющий уход"
+          ],
+          "steps": [
+            "После очищения подготовьте кожу.",
+            "Смешайте 1-й и 2-й компоненты в пропорции на упаковке.",
+            "Распределите шпателем, оставляя дыхательные пути свободными.",
+            "Снимите застывшую маску через 15–20 минут."
+          ],
+          "precautions": [
+            "Используйте парные компоненты одной системы. При раздражении снимите раньше."
+          ]
+        },
+        "en": {
+          "description": "A two-part AXCNE modeling mask. Intended for soothing blemish-prone skin.",
+          "benefits": [
+            "Skin comfort",
+            "Moisturizing care"
+          ],
+          "steps": [
+            "Prepare skin after cleansing.",
+            "Mix parts 1 and 2 in the ratio on the packaging.",
+            "Spread with a spatula, keeping airways clear.",
+            "Peel off the set mask after 15–20 minutes."
+          ],
+          "precautions": [
+            "Use paired components from the same system. Remove sooner if irritated."
+          ]
+        },
+        "tm": {
+          "description": "Iki düzümli AXCNE modelirleýji maskasy. Meseleli derini köşeşdirýän ideg üçin.",
+          "benefits": [
+            "Deriniň rahatlygy",
+            "Çyglandyryjy ideg"
+          ],
+          "steps": [
+            "Arassalamadan soň derini taýýarlaň.",
+            "1-nji we 2-nji düzümi gaplamadaky gatnaşykda garyşdyryň.",
+            "Dem alyş ýollaryny açyk goýup, spatula bilen paýlaň.",
+            "15–20 minutdan soň gatan maskany aýryň."
+          ],
+          "precautions": [
+            "Bir ulgamyň jübüt düzümlerini ulanyň. Gyjyndyrsa, öň aýryň."
+          ]
+        }
+      },
+      "sources": [
+        {
+          "url": "https://vemontes.com/product/5월-한정-악신하이신-모델링-팩-11/288/",
+          "title": "VEMONTES — AXCNE Modeling Pack"
+        }
+      ]
+    }
+  },
+  {
+    "slugs": [
+      "imported-hyccine-modeling-pack-96"
+    ],
+    "care": {
+      "schemaVersion": 1,
+      "skinTypes": [
+        "dry"
+      ],
+      "concerns": [
+        "hydration",
+        "soothing"
+      ],
+      "careType": "home",
+      "verification": "verified",
+      "locales": {
+        "ru": {
+          "description": "Гелевая моделирующая маска HyCCINE из двух компонентов. Предназначена для сухой, обезвоженной кожи.",
+          "benefits": [
+            "Восполнение влаги",
+            "Ощущение прохлады"
+          ],
+          "steps": [
+            "После очищения подготовьте кожу.",
+            "Смешайте 1-й и 2-й компоненты в пропорции на упаковке.",
+            "Распределите шпателем, оставляя дыхательные пути свободными.",
+            "Снимите застывшую маску через 15–20 минут."
+          ],
+          "precautions": [
+            "Используйте парные компоненты одной системы. При раздражении снимите раньше."
+          ]
+        },
+        "en": {
+          "description": "A two-part HyCCINE gel modeling mask. Designed for dry, dehydrated skin.",
+          "benefits": [
+            "Moisture replenishment",
+            "Cooling feel"
+          ],
+          "steps": [
+            "Prepare skin after cleansing.",
+            "Mix parts 1 and 2 in the ratio on the packaging.",
+            "Spread with a spatula, keeping airways clear.",
+            "Peel off the set mask after 15–20 minutes."
+          ],
+          "precautions": [
+            "Use paired components from the same system. Remove sooner if irritated."
+          ]
+        },
+        "tm": {
+          "description": "Iki düzümli HyCCINE gel modelirleýji maskasy. Gurak, çygsyz deri üçin niýetlenýär.",
+          "benefits": [
+            "Çyglylygy doldurmak",
+            "Salkynlyk duýgusy"
+          ],
+          "steps": [
+            "Arassalamadan soň derini taýýarlaň.",
+            "1-nji we 2-nji düzümi gaplamadaky gatnaşykda garyşdyryň.",
+            "Dem alyş ýollaryny açyk goýup, spatula bilen paýlaň.",
+            "15–20 minutdan soň gatan maskany aýryň."
+          ],
+          "precautions": [
+            "Bir ulgamyň jübüt düzümlerini ulanyň. Gyjyndyrsa, öň aýryň."
+          ]
+        }
+      },
+      "sources": [
+        {
+          "url": "https://vemontes.com/product/하이신-모델링-팩-1제2제/248/category/125/display/1/",
+          "title": "VEMONTES — HyCCINE Modeling Pack"
+        }
+      ]
+    }
+  },
+  {
+    "slugs": [
+      "imported-exogar-modeling-pack-100"
+    ],
+    "care": {
+      "schemaVersion": 1,
+      "skinTypes": [],
+      "concerns": [
+        "firmness",
+        "hydration"
+      ],
+      "careType": "home",
+      "verification": "verified",
+      "locales": {
+        "ru": {
+          "description": "Двухкомпонентная гелевая маска Exogar для интенсивного ухода. Помогает придать коже более упругий и свежий вид.",
+          "benefits": [
+            "Уход за упругостью",
+            "Увлажнение"
+          ],
+          "steps": [
+            "После очищения подготовьте кожу.",
+            "Смешайте 1-й и 2-й компоненты в пропорции на упаковке.",
+            "Распределите шпателем, оставляя дыхательные пути свободными.",
+            "Снимите застывшую маску через 15–20 минут."
+          ],
+          "precautions": [
+            "Используйте парные компоненты одной системы. При раздражении снимите раньше."
+          ]
+        },
+        "en": {
+          "description": "A two-part Exogar gel mask for intensive care. Helps skin look firmer and fresher.",
+          "benefits": [
+            "Firmness care",
+            "Hydration"
+          ],
+          "steps": [
+            "Prepare skin after cleansing.",
+            "Mix parts 1 and 2 in the ratio on the packaging.",
+            "Spread with a spatula, keeping airways clear.",
+            "Peel off the set mask after 15–20 minutes."
+          ],
+          "precautions": [
+            "Use paired components from the same system. Remove sooner if irritated."
+          ]
+        },
+        "tm": {
+          "description": "Güýçli ideg üçin iki düzümli Exogar gel maskasy. Deriniň çeýe we täze görünmegine kömek edýär.",
+          "benefits": [
+            "Çeýelik idegi",
+            "Çyglandyrmak"
+          ],
+          "steps": [
+            "Arassalamadan soň derini taýýarlaň.",
+            "1-nji we 2-nji düzümi gaplamadaky gatnaşykda garyşdyryň.",
+            "Dem alyş ýollaryny açyk goýup, spatula bilen paýlaň.",
+            "15–20 minutdan soň gatan maskany aýryň."
+          ],
+          "precautions": [
+            "Bir ulgamyň jübüt düzümlerini ulanyň. Gyjyndyrsa, öň aýryň."
+          ]
+        }
+      },
+      "sources": [
+        {
+          "url": "https://vemontes.com/product/엑소가-모델링-팩-1제2제/249/category/125/display/1/",
+          "title": "VEMONTES — Exogar Modeling Pack"
+        }
+      ]
+    }
+  },
+  {
+    "slugs": [
+      "imported-collamelt-mask-10-sht-97",
+      "imported-collamelt-mask-5-sht-98"
+    ],
+    "care": {
+      "schemaVersion": 1,
+      "skinTypes": [],
+      "concerns": [
+        "hydration",
+        "firmness",
+        "soothing"
+      ],
+      "careType": "home",
+      "verification": "verified",
+      "locales": {
+        "ru": {
+          "description": "Гидрогелевая маска Collamelt плотно прилегает к коже. Предназначена для увлажнения и ухоженного, упругого вида.",
+          "benefits": [
+            "Увлажнение",
+            "Сияние и мягкость"
+          ],
+          "steps": [
+            "После тонера откройте пакет.",
+            "Приложите сторону с микроотверстиями к коже.",
+            "Удалите, когда маска станет прозрачной: производитель указывает около 2–3 часов."
+          ],
+          "precautions": [
+            "При дискомфорте снимите раньше. Не переносите это время на другие маски."
+          ]
+        },
+        "en": {
+          "description": "A close-fitting Collamelt hydrogel mask. Designed for moisture and a supple appearance.",
+          "benefits": [
+            "Hydration",
+            "Glow and softness"
+          ],
+          "steps": [
+            "Open after applying toner.",
+            "Place the micro-perforated side against skin.",
+            "Remove once transparent; the brand indicates around 2–3 hours."
+          ],
+          "precautions": [
+            "Remove sooner if uncomfortable. This timing does not apply to other masks."
+          ]
+        },
+        "tm": {
+          "description": "Deri bilen ýakyn birleşýän Collamelt gidrogel maskasy. Çyglylyk we çeýe görnüş üçin niýetlenýär.",
+          "benefits": [
+            "Çyglandyrmak",
+            "Ýaldyrawuklyk we ýumşaklyk"
+          ],
+          "steps": [
+            "Tonerden soň paketi açyň.",
+            "Mikrodeşikli tarapyny derä goýuň.",
+            "Dury bolanda aýryň; öndüriji takmynan 2–3 sagat görkezýär."
+          ],
+          "precautions": [
+            "Oňaýsyzlykda öň aýryň. Bu wagt beýleki maskalara degişli däl."
+          ]
+        }
+      },
+      "sources": [
+        {
+          "url": "https://vemontes.com/product/블프-55선착순-50개-콜라멜-마스크-5매입-마스크-1매·필름-패드-2매-증정/24/category/125/display/1/",
+          "title": "VEMONTES — Collamelt Mask"
+        },
+        {
+          "url": "https://www.vemontes.com/line/collagen.html",
+          "title": "VEMONTES — COLLAGEN line"
+        }
+      ]
+    }
+  },
+  {
+    "slugs": [
+      "imported-collamelt-kids-99"
+    ],
+    "care": {
+      "schemaVersion": 1,
+      "skinTypes": [
+        "sensitive"
+      ],
+      "concerns": [
+        "hydration",
+        "soothing"
+      ],
+      "careType": "home",
+      "verification": "partial",
+      "locales": {
+        "ru": {
+          "description": "Детская версия гидрогелевой маски Collamelt. Производитель описывает её как охлаждающий и увлажняющий уход.",
+          "benefits": [
+            "Увлажнение",
+            "Ощущение прохлады"
+          ],
+          "steps": [
+            "Перед применением проверьте возрастные ограничения на упаковке.",
+            "Используйте под наблюдением взрослого, по инструкции именно Kids."
+          ],
+          "precautions": [
+            "Возраст и время выдержки этой версии пока не подтверждены; не используйте режим взрослой маски."
+          ]
+        },
+        "en": {
+          "description": "The children’s version of the Collamelt hydrogel mask. The brand describes cooling, moisturizing care.",
+          "benefits": [
+            "Hydration",
+            "Cooling feel"
+          ],
+          "steps": [
+            "Check the age restrictions on the pack first.",
+            "Use with adult supervision and the specific Kids instructions."
+          ],
+          "precautions": [
+            "The age range and exposure time remain unconfirmed; do not use the adult mask schedule."
+          ]
+        },
+        "tm": {
+          "description": "Collamelt gidrogel maskasynyň çagalar görnüşi. Öndüriji ony salkynladyjy we çyglandyryjy ideg hökmünde görkezýär.",
+          "benefits": [
+            "Çyglandyrmak",
+            "Salkynlyk duýgusy"
+          ],
+          "steps": [
+            "Ilki gaplamadaky ýaş çäklendirmesini barlaň.",
+            "Ulularyň gözegçiliginde, diňe Kids görkezmesi boýunça ulanyň."
+          ],
+          "precautions": [
+            "Ýaş çägi we saklama wagty anyklanýar; ulular maskasynyň wagtyny ulanmaň."
+          ]
+        }
+      },
+      "sources": [
+        {
+          "url": "https://vemontes.com/product/new-키즈-콜라멜-마스크-5ea/330/",
+          "title": "VEMONTES — Kids Collamelt Mask"
+        },
+        {
+          "url": "https://www.vemontes.com/line/collagen.html",
+          "title": "VEMONTES — COLLAGEN line"
+        }
+      ]
+    }
+  },
+  {
+    "slugs": [
+      "imported-exogar-traser-mask-101"
+    ],
+    "care": {
+      "schemaVersion": 1,
+      "skinTypes": [
+        "all"
+      ],
+      "concerns": [
+        "hydration",
+        "firmness",
+        "barrier"
+      ],
+      "careType": "home",
+      "verification": "verified",
+      "locales": {
+        "ru": {
+          "description": "Биоцеллюлозная маска Exogar Traser для плотного прилегания. Дополняет уход увлажнением и поддержкой упругости.",
+          "benefits": [
+            "Увлажнение",
+            "Уход за упругостью"
+          ],
+          "steps": [
+            "После тонера снимите защитную плёнку.",
+            "Приложите маску к лицу и удалите внешнюю сетку.",
+            "Через 20–30 минут снимите; остатки мягко распределите."
+          ],
+          "precautions": [
+            "Не закрывайте глаза и дыхательные пути."
+          ],
+          "frequency": "1–2 раза в неделю, утром или вечером."
+        },
+        "en": {
+          "description": "An Exogar Traser biocellulose mask with a close fit. Adds moisture and firmness care.",
+          "benefits": [
+            "Hydration",
+            "Firmness care"
+          ],
+          "steps": [
+            "After toner, remove the protective film.",
+            "Fit to the face, then remove the outer mesh.",
+            "Remove after 20–30 minutes; gently spread the residue."
+          ],
+          "precautions": [
+            "Keep eyes and airways clear."
+          ],
+          "frequency": "Once or twice weekly, morning or evening."
+        },
+        "tm": {
+          "description": "Ýakyn birleşýän Exogar Traser biosellýuloza maskasy. Çyglylyk we çeýelik idegini goşýar.",
+          "benefits": [
+            "Çyglandyrmak",
+            "Çeýelik idegi"
+          ],
+          "steps": [
+            "Tonerden soň gorag plýonkasyny aýryň.",
+            "Ýüze ýerleşdirip, daşky tory aýryň.",
+            "20–30 minutdan soň aýryp, galyndyny ýumşak paýlaň."
+          ],
+          "precautions": [
+            "Gözleri we dem alyş ýollaryny açyk goýuň."
+          ],
+          "frequency": "Hepdede 1–2 gezek, irden ýa-da agşam."
+        }
+      },
+      "sources": [
+        {
+          "url": "https://vemontes.com/product/12월-프로모션-엑소가-트레이저-마스크-5ea-11/256/category/125/display/1/",
+          "title": "VEMONTES — Exogar Traser Mask"
+        },
+        {
+          "url": "https://www.vemontes.com/line/exoduo.html",
+          "title": "VEMONTES — EXODUO line"
+        }
+      ]
+    }
+  },
+  {
+    "slugs": [
+      "imported-hyonic-film-mist-108"
+    ],
+    "care": {
+      "schemaVersion": 1,
+      "skinTypes": [
+        "dry",
+        "sensitive"
+      ],
+      "concerns": [
+        "hydration",
+        "soothing"
+      ],
+      "careType": "home",
+      "verification": "verified",
+      "locales": {
+        "ru": {
+          "description": "Двухфазный увлажняющий мист для освежения кожи. Можно наносить поверх макияжа.",
+          "benefits": [
+            "Быстрое увлажнение",
+            "Комфорт при сухости"
+          ],
+          "steps": [
+            "Хорошо встряхните до смешивания слоёв.",
+            "Закройте глаза и распылите с расстояния 10–20 см.",
+            "На чистой коже мягко похлопайте до впитывания."
+          ],
+          "precautions": [
+            "Не распыляйте в глаза."
+          ],
+          "frequency": "По мере необходимости в течение дня."
+        },
+        "en": {
+          "description": "A two-phase moisturizing mist to refresh skin. Can be used over makeup.",
+          "benefits": [
+            "Quick hydration",
+            "Dry-skin comfort"
+          ],
+          "steps": [
+            "Shake well to combine the layers.",
+            "Close eyes and spray from 10–20 cm.",
+            "On bare skin, pat gently to absorb."
+          ],
+          "precautions": [
+            "Do not spray into eyes."
+          ],
+          "frequency": "As needed throughout the day."
+        },
+        "tm": {
+          "description": "Derini täzelemek üçin iki gatlakly çyglandyryjy mist. Makiýažyň üstünden hem ulanylýar.",
+          "benefits": [
+            "Çalt çyglandyrmak",
+            "Guraklykda rahatlyk"
+          ],
+          "steps": [
+            "Gatlaklar garyşýança gowy çaýkaň.",
+            "Gözleriňizi ýumup, 10–20 sm aralykdan sepiň.",
+            "Arassa deride ýeňil kakyp siňdiriň."
+          ],
+          "precautions": [
+            "Gözlere sepmäň."
+          ],
+          "frequency": "Günüň dowamynda zerur bolanda."
+        }
+      },
+      "sources": [
+        {
+          "url": "https://vemontes.com/product/detail.html?product_no=317",
+          "title": "VEMONTES — Hyonic Film Mist"
+        }
+      ]
+    }
+  },
+  {
+    "slugs": [
+      "imported-phyton-serum-125"
+    ],
+    "care": {
+      "schemaVersion": 1,
+      "skinTypes": [
+        "dry",
+        "sensitive"
+      ],
+      "concerns": [
+        "hydration",
+        "soothing"
+      ],
+      "careType": "home",
+      "verification": "verified",
+      "locales": {
+        "ru": {
+          "description": "Успокаивающий гель-серум Phyton для кожи, которой не хватает влаги и комфорта. Лёгкая текстура даёт ощущение прохлады.",
+          "benefits": [
+            "Увлажнение",
+            "Успокаивающий уход"
+          ],
+          "steps": [
+            "После очищения и тонера нанесите тонкий слой.",
+            "Мягко распределите по лицу.",
+            "Завершите увлажняющим кремом."
+          ],
+          "precautions": [
+            "Избегайте глаз и повреждённых участков. Не используйте как средство для лечения ожогов."
+          ]
+        },
+        "en": {
+          "description": "A soothing Phyton gel serum for skin that needs moisture and comfort. Its light texture provides a cooling feel.",
+          "benefits": [
+            "Hydration",
+            "Soothing care"
+          ],
+          "steps": [
+            "Apply a thin layer after cleansing and toner.",
+            "Spread gently across the face.",
+            "Follow with moisturizer."
+          ],
+          "precautions": [
+            "Avoid eyes and damaged skin. This is not a burn treatment."
+          ]
+        },
+        "tm": {
+          "description": "Çyglylyga we rahat idege mätäç deri üçin Phyton gel-serumy. Ýeňil gurluşy salkynlyk duýgusyny berýär.",
+          "benefits": [
+            "Çyglandyrmak",
+            "Köşeşdiriji ideg"
+          ],
+          "steps": [
+            "Arassalamadan we tonerden soň ýuka gatlak çalyň.",
+            "Ýüzüňize ýumşak paýlaň.",
+            "Soň çyglandyryjy krem çalyň."
+          ],
+          "precautions": [
+            "Gözlerden we zeperlenen ýerlerden gaça duruň. Ýanygy bejermek üçin ulanmaň."
+          ]
+        }
+      },
+      "sources": [
+        {
+          "url": "https://vemontes.com/product/detail.html?product_no=21",
+          "title": "VEMONTES — Phyton Serum"
+        }
+      ]
+    }
+  },
+  {
+    "slugs": [
+      "imported-normalizing-pad-128"
+    ],
+    "care": {
+      "schemaVersion": 1,
+      "skinTypes": [],
+      "concerns": [],
+      "careType": "accessory",
+      "verification": "verified",
+      "locales": {
+        "ru": {
+          "description": "Сухие пэды для нанесения совместимого тонера. Тонер Normalizing Booster в комплект не входит.",
+          "benefits": [],
+          "steps": [
+            "Смочите пэд подходящим тонером.",
+            "Применяйте по инструкции выбранного тонера.",
+            "Использованный пэд выбросьте."
+          ],
+          "precautions": [
+            "Не растирайте кожу сухим пэдом. Это аксессуар, а не готовое пропитанное средство."
+          ]
+        },
+        "en": {
+          "description": "Dry pads for applying a compatible toner. Normalizing Booster toner is not included.",
+          "benefits": [],
+          "steps": [
+            "Moisten a pad with a suitable toner.",
+            "Follow the chosen toner’s directions.",
+            "Discard the used pad."
+          ],
+          "precautions": [
+            "Do not rub skin with a dry pad. This is an accessory, not a pre-soaked treatment."
+          ]
+        },
+        "tm": {
+          "description": "Laýyk toneri çalmak üçin gury padlar. Normalizing Booster toneri topluma girmeýär.",
+          "benefits": [],
+          "steps": [
+            "Pady laýyk toner bilen nemläň.",
+            "Saýlanan toneriň görkezmesine eýeriň.",
+            "Ulanylan pady taşlaň."
+          ],
+          "precautions": [
+            "Gury pad bilen derini sürtmäň. Bu taýýar siňdirilen serişde däl-de, aksessuar."
+          ]
+        }
+      },
+      "sources": [
+        {
+          "url": "https://vemontes.com/product/detail.html?product_no=40",
+          "title": "VEMONTES — Normalizing Pad — dry pads"
+        },
+        {
+          "url": "https://vemontes.com/product/detail.html?product_no=22",
+          "title": "VEMONTES — Normalizing Booster — pad application"
+        }
+      ]
+    }
+  },
+  {
+    "slugs": [
+      "imported-normalizing-booster-132"
+    ],
+    "care": {
+      "schemaVersion": 1,
+      "skinTypes": [
+        "dry",
+        "sensitive"
+      ],
+      "concerns": [
+        "hydration",
+        "soothing",
+        "barrier"
+      ],
+      "careType": "home",
+      "verification": "verified",
+      "locales": {
+        "ru": {
+          "description": "Увлажняющий тонер Normalizing Booster для сухой и чувствительной кожи. Подготавливает кожу к последующему уходу и помогает уменьшить ощущение стянутости.",
+          "benefits": [
+            "Поддержание влаги",
+            "Комфорт кожи"
+          ],
+          "steps": [
+            "После очищения наберите небольшое количество в ладони.",
+            "Равномерно распределите по лицу.",
+            "Затем нанесите сыворотку и крем."
+          ],
+          "precautions": [
+            "Избегайте глаз. При использовании с пэдами руководствуйтесь инструкцией тонера."
+          ]
+        },
+        "en": {
+          "description": "Normalizing Booster is a moisturizing toner for dry, sensitive skin. Prepares skin for following care and helps with a tight feeling.",
+          "benefits": [
+            "Moisture support",
+            "Skin comfort"
+          ],
+          "steps": [
+            "After cleansing, dispense a little into your palms.",
+            "Spread evenly over the face.",
+            "Follow with serum and cream."
+          ],
+          "precautions": [
+            "Avoid eyes. Follow the toner instructions when using it with pads."
+          ]
+        },
+        "tm": {
+          "description": "Normalizing Booster gurak we duýgur deri üçin çyglandyryjy tonerdir. Derini soňky idege taýýarlaýar we dartylma duýgusyny azaltmaga kömek edýär.",
+          "benefits": [
+            "Çyglylygy goldamak",
+            "Deriniň rahatlygy"
+          ],
+          "steps": [
+            "Arassalamadan soň eliňize azajyk alyň.",
+            "Ýüzüňize deň paýlaň.",
+            "Soň serum we krem çalyň."
+          ],
+          "precautions": [
+            "Gözlerden gaça duruň. Pad bilen ulanylanda toneriň görkezmesine eýeriň."
+          ]
+        }
+      },
+      "sources": [
+        {
+          "url": "https://vemontes.com/product/detail.html?product_no=22",
+          "title": "VEMONTES — Normalizing Booster"
+        }
+      ]
+    }
+  },
+  {
+    "slugs": [
+      "imported-axcne-sebafix-129"
+    ],
+    "care": {
+      "schemaVersion": 1,
+      "skinTypes": [
+        "oily",
+        "sensitive"
+      ],
+      "concerns": [
+        "oil-control",
+        "pores",
+        "soothing"
+      ],
+      "careType": "home",
+      "verification": "verified",
+      "locales": {
+        "ru": {
+          "description": "Тонер AXCNE Sebafix для ухода при избытке себума и жирном блеске. Поддерживает баланс влаги и помогает успокоить чувствительную кожу.",
+          "benefits": [
+            "Уход за жирной кожей",
+            "Успокаивающее действие"
+          ],
+          "steps": [
+            "Используйте после очищения.",
+            "Нанесите немного на ватный диск и мягко протрите кожу без нажима.",
+            "Продолжите сывороткой и кремом."
+          ],
+          "precautions": [
+            "Избегайте глаз. Ощущение прохлады не должно превращаться в жжение; при раздражении прекратите применение."
+          ]
+        },
+        "en": {
+          "description": "AXCNE Sebafix is a toner for excess sebum and shine. Supports moisture balance and helps soothe sensitive skin.",
+          "benefits": [
+            "Oily-skin care",
+            "Soothing effect"
+          ],
+          "steps": [
+            "Use after cleansing.",
+            "Apply a little to a cotton pad and wipe gently without pressure.",
+            "Continue with serum and cream."
+          ],
+          "precautions": [
+            "Avoid eyes. A cooling feeling should not become burning; stop if irritated."
+          ]
+        },
+        "tm": {
+          "description": "AXCNE Sebafix artykmaç ýag we ýagly ýaldyrawuklyk üçin tonerdir. Çyglylyk deňagramlylygyny goldaýar we duýgur derini köşeşdirmäge kömek edýär.",
+          "benefits": [
+            "Ýagly deriniň idegi",
+            "Köşeşdiriji täsir"
+          ],
+          "steps": [
+            "Arassalamadan soň ulanyň.",
+            "Pagta padyna azajyk çalyp, basman ýumşak süpüriň.",
+            "Serum we krem bilen dowam ediň."
+          ],
+          "precautions": [
+            "Gözlerden gaça duruň. Salkynlyk ýanma duýgusyna öwrülmeli däl; gyjyndyrsa ulanmagy bes ediň."
+          ]
+        }
+      },
+      "sources": [
+        {
+          "url": "https://vemontes.com/product/new-악신-부스터-세바픽스-250ml/325/?page_4=1",
+          "title": "VEMONTES — AXCNE Booster Sebafix"
+        },
+        {
+          "url": "https://vemontes.com/FAQ.html",
+          "title": "VEMONTES — official product FAQ"
+        }
+      ]
+    }
+  },
+  {
+    "slugs": [
+      "imported-hyonic-liquid-film-130"
+    ],
+    "care": {
+      "schemaVersion": 1,
+      "skinTypes": [
+        "dry"
+      ],
+      "concerns": [
+        "hydration",
+        "exfoliation"
+      ],
+      "careType": "home",
+      "verification": "partial",
+      "locales": {
+        "ru": {
+          "description": "Жидкий тонер Hyonic Liquid Film с PHA для увлажнения и ухода за текстурой кожи. В линейке HyCCINE занимает этап перед ампулой и кремом.",
+          "benefits": [
+            "Увлажнение",
+            "Более гладкая текстура"
+          ],
+          "steps": [
+            "После очищения используйте на этапе тонера.",
+            "Мягко распределите до впитывания, затем продолжите уход."
+          ],
+          "precautions": [
+            "Количество и частоту уточните по упаковке. Не наносите на раздражённую кожу и в область глаз."
+          ]
+        },
+        "en": {
+          "description": "Hyonic Liquid Film is a PHA toner for moisture and texture care. In the HyCCINE routine it precedes ampoule and cream.",
+          "benefits": [
+            "Hydration",
+            "Smoother texture"
+          ],
+          "steps": [
+            "Use at the toner step after cleansing.",
+            "Spread gently to absorb, then continue your routine."
+          ],
+          "precautions": [
+            "Check the pack for quantity and frequency. Avoid irritated skin and the eye area."
+          ]
+        },
+        "tm": {
+          "description": "Hyonic Liquid Film çyglylyk we deri gurluşy üçin PHA toneridir. HyCCINE ideginde ampuladan we kremden öň ulanylýar.",
+          "benefits": [
+            "Çyglandyrmak",
+            "Has tekiz gurluş"
+          ],
+          "steps": [
+            "Arassalamadan soň toner tapgyrynda ulanyň.",
+            "Siňýänçä ýumşak paýlap, idegi dowam ediň."
+          ],
+          "precautions": [
+            "Mukdary we ýygylygy gaplamadan barlaň. Gyjynan derä we göz töweregine çalmaň."
+          ]
+        }
+      },
+      "sources": [
+        {
+          "url": "https://vemontes.com/product/하이오닉-리퀴드-필름-토너-500ml/266/",
+          "title": "VEMONTES — Hyonic Liquid Film"
+        },
+        {
+          "url": "https://www.vemontes.com/line/hyccine.html",
+          "title": "VEMONTES — HYCCINE line"
+        }
+      ]
+    }
+  },
+  {
+    "slugs": [
+      "imported-hyonic-aero-film-131"
+    ],
+    "care": {
+      "schemaVersion": 1,
+      "skinTypes": [
+        "dry"
+      ],
+      "concerns": [
+        "hydration",
+        "exfoliation",
+        "barrier"
+      ],
+      "careType": "home",
+      "verification": "verified",
+      "locales": {
+        "ru": {
+          "description": "Пенящийся тонер Hyonic Aero Film превращается на коже в тонкий увлажняющий слой. Это несмываемый этап ухода после очищения.",
+          "benefits": [
+            "Увлажнение",
+            "Уход за гладкостью кожи"
+          ],
+          "steps": [
+            "После умывания промокните лицо и наберите пену в ладони.",
+            "Легко распределите по лицу.",
+            "Мягко прижмите ладони, чтобы пена превратилась в тонкий слой и впиталась.",
+            "При необходимости нанесите ещё один тонкий слой на сухие участки."
+          ],
+          "precautions": [
+            "Не используйте как пенку для умывания. Избегайте глаз и повреждённой кожи."
+          ]
+        },
+        "en": {
+          "description": "Hyonic Aero Film is a foaming toner that becomes a thin moisturizing layer on skin. It is a leave-on care step after cleansing.",
+          "benefits": [
+            "Hydration",
+            "Skin-smoothing care"
+          ],
+          "steps": [
+            "After cleansing, pat the face dry and dispense foam into your palms.",
+            "Spread lightly over the face.",
+            "Press gently with your palms until the foam becomes a thin layer and absorbs.",
+            "Add another thin layer to dry areas if needed."
+          ],
+          "precautions": [
+            "This is not a facial wash. Avoid eyes and damaged skin."
+          ]
+        },
+        "tm": {
+          "description": "Hyonic Aero Film deride ýuka çyglandyryjy gatlaga öwrülýän köpürjikli tonerdir. Arassalamadan soň ýuwulman galdyrylýan ideg tapgyry.",
+          "benefits": [
+            "Çyglandyrmak",
+            "Derini tekizleýji ideg"
+          ],
+          "steps": [
+            "Ýuwunandan soň ýüzi ýuwaş guradyň we köpürjigi eliňize alyň.",
+            "Ýüzüňize ýeňil paýlaň.",
+            "Köpürjik ýuka gatlaga öwrülip siňýänçä elleriňiz bilen ýumşak basyň.",
+            "Gerek bolsa gurak ýerlere ýene ýuka gatlak çalyň."
+          ],
+          "precautions": [
+            "Ýüz ýuwujy köpürjik hökmünde ulanmaň. Gözlerden we zeperlenen deriden gaça duruň."
+          ]
+        }
+      },
+      "sources": [
+        {
+          "url": "https://vemontes.com/product/하이오닉-에어로-필름-토너-100ml/331/category/126/display/1/",
+          "title": "VEMONTES — Hyonic Aero Film"
+        }
+      ]
+    }
+  },
+  {
+    "slugs": [
+      "imported-physun-guard-116"
+    ],
+    "care": {
+      "schemaVersion": 1,
+      "skinTypes": [
+        "all"
+      ],
+      "concerns": [
+        "sun-protection",
+        "hydration"
+      ],
+      "careType": "home",
+      "verification": "verified",
+      "locales": {
+        "ru": {
+          "description": "Солнцезащитный крем Physun Guard для завершающего этапа дневного ухода. Помогает защищать открытые участки кожи от ультрафиолета.",
+          "benefits": [
+            "Защита от солнца",
+            "Увлажняющий уход"
+          ],
+          "steps": [
+            "Нанесите равномерно на лицо, шею и другие открытые участки после основного ухода.",
+            "На улице обновляйте примерно каждые 2 часа и по инструкции упаковки."
+          ],
+          "precautions": [
+            "Избегайте глаз и слизистых. После воды, пота или вытирания защитный слой нужно обновить."
+          ]
+        },
+        "en": {
+          "description": "Physun Guard is a sunscreen for the final step of daytime care. Helps protect exposed skin from ultraviolet radiation.",
+          "benefits": [
+            "Sun protection",
+            "Moisturizing care"
+          ],
+          "steps": [
+            "Spread evenly over the face, neck and other exposed areas after skincare.",
+            "Outdoors, reapply about every 2 hours and as directed on the packaging."
+          ],
+          "precautions": [
+            "Avoid eyes and mucous membranes. Renew protection after water, sweating or toweling."
+          ]
+        },
+        "tm": {
+          "description": "Physun Guard gündizki idegiň soňky tapgyry üçin gün kreminiň görnüşidir. Açyk derini ultramelewşe şöhlelerden goramaga kömek edýär.",
+          "benefits": [
+            "Günden goramak",
+            "Çyglandyryjy ideg"
+          ],
+          "steps": [
+            "Esasy idegden soň ýüze, boýna we açyk ýerlere deň çalyň.",
+            "Daşarda takmynan her 2 sagatdan we gaplamadaky görkezmä görä täzeläň."
+          ],
+          "precautions": [
+            "Gözlerden we nemli bardalardan gaça duruň. Suwdan, derlemekden ýa-da süpürilenden soň goragy täzeläň."
+          ]
+        }
+      },
+      "sources": [
+        {
+          "url": "https://vemontes.com/product/파이썬-가드-15ml-50ml/27/category/125/display/1/",
+          "title": "VEMONTES — Physun Guard"
+        },
+        {
+          "url": "https://www.vemontes.com/line/phypolvo.html",
+          "title": "VEMONTES — PHYPOLVO line"
+        },
+        {
+          "url": "https://vemontes.com/category/모든-피부용/71/",
+          "title": "VEMONTES — official all-skin-types category"
+        }
+      ]
+    }
+  },
+  {
+    "slugs": [
+      "imported-axcne-solavid-117"
+    ],
+    "care": {
+      "schemaVersion": 1,
+      "skinTypes": [
+        "oily",
+        "sensitive"
+      ],
+      "concerns": [
+        "sun-protection"
+      ],
+      "careType": "home",
+      "verification": "partial",
+      "locales": {
+        "ru": {
+          "description": "AXCNE Solavid — солнцезащитный крем для чувствительной кожи, склонной к жирности и несовершенствам. Дополняет дневной уход линейки AXCNE.",
+          "benefits": [
+            "Защита от солнца"
+          ],
+          "steps": [
+            "Используйте последним этапом основного дневного ухода.",
+            "Равномерно распределите по открытым участкам кожи."
+          ],
+          "precautions": [
+            "Точный SPF, количество и режим обновления проверьте на вашей упаковке. Избегайте глаз."
+          ]
+        },
+        "en": {
+          "description": "AXCNE Solavid is a sunscreen for sensitive, oily and blemish-prone skin. Completes daytime AXCNE care.",
+          "benefits": [
+            "Sun protection"
+          ],
+          "steps": [
+            "Use as the final step of basic daytime skincare.",
+            "Spread evenly over exposed skin."
+          ],
+          "precautions": [
+            "Check your pack for the exact SPF, amount and reapplication schedule. Avoid eyes."
+          ]
+        },
+        "tm": {
+          "description": "AXCNE Solavid duýgur, ýagly we kemçiliklere ýykgyn edýän deri üçin gün kremidir. Gündizki AXCNE idegini tamamlaýar.",
+          "benefits": [
+            "Günden goramak"
+          ],
+          "steps": [
+            "Esasy gündizki idegiň soňky tapgyrynda ulanyň.",
+            "Açyk derä deň paýlaň."
+          ],
+          "precautions": [
+            "Takyk SPF-i, mukdary we täzeleniş tertibini öz gaplamaňyzdan barlaň. Gözlerden gaça duruň."
+          ]
+        }
+      },
+      "sources": [
+        {
+          "url": "https://vemontes.com/product/new-악신-부스터-솔라비드-50ml/326/",
+          "title": "VEMONTES — AXCNE Booster Solavid"
+        },
+        {
+          "url": "https://vemontes.com/FAQ.html",
+          "title": "VEMONTES — official product FAQ"
+        }
+      ]
+    }
+  },
+  {
+    "slugs": [
+      "imported-dermaton-uv-sun-shield-118"
+    ],
+    "care": {
+      "schemaVersion": 1,
+      "skinTypes": [
+        "all"
+      ],
+      "concerns": [
+        "sun-protection",
+        "hydration"
+      ],
+      "careType": "home",
+      "verification": "verified",
+      "locales": {
+        "ru": {
+          "description": "Крем Dermaton UV Sun Shield для защиты кожи от солнечного ультрафиолета. Кремовая текстура подходит для лица и шеи.",
+          "benefits": [
+            "Защита от солнца",
+            "Комфорт кожи"
+          ],
+          "steps": [
+            "Нанесите после основного дневного ухода.",
+            "Равномерно распределите по лицу и шее.",
+            "Обновляйте защиту согласно инструкции на упаковке."
+          ],
+          "precautions": [
+            "Не допускайте попадания в глаза. После воды, пота или вытирания нанесите повторно."
+          ]
+        },
+        "en": {
+          "description": "Dermaton UV Sun Shield is a cream for protection against solar ultraviolet radiation. Its creamy texture is suitable for face and neck.",
+          "benefits": [
+            "Sun protection",
+            "Skin comfort"
+          ],
+          "steps": [
+            "Apply after basic daytime skincare.",
+            "Spread evenly over the face and neck.",
+            "Reapply according to the pack instructions."
+          ],
+          "precautions": [
+            "Keep out of eyes. Reapply after water, sweating or toweling."
+          ]
+        },
+        "tm": {
+          "description": "Dermaton UV Sun Shield gün ultramelewşe şöhlelerinden goramak üçin kremdir. Krem gurluşy ýüz we boýun üçin laýyk.",
+          "benefits": [
+            "Günden goramak",
+            "Deriniň rahatlygy"
+          ],
+          "steps": [
+            "Esasy gündizki idegden soň çalyň.",
+            "Ýüze we boýna deň paýlaň.",
+            "Gaplamadaky görkezmä görä goragy täzeläň."
+          ],
+          "precautions": [
+            "Gözlere degirmäň. Suwdan, derlemekden ýa-da süpürilenden soň gaýtadan çalyň."
+          ]
+        }
+      },
+      "sources": [
+        {
+          "url": "https://vemontes.com/product/더마톤-uv-선쉴드-250ml/254",
+          "title": "VEMONTES — Dermaton UV Sun Shield"
+        },
+        {
+          "url": "https://vemontes.com/category/모든-피부용/71/",
+          "title": "VEMONTES — official all-skin-types category"
+        }
+      ]
+    }
+  },
+  {
+    "slugs": [
+      "imported-trial-code-ac-109"
+    ],
+    "care": {
+      "schemaVersion": 1,
+      "skinTypes": [],
+      "concerns": [
+        "cleansing"
+      ],
+      "careType": "kit",
+      "verification": "partial",
+      "locales": {
+        "ru": {
+          "description": "Пробный набор Trial Code AC для знакомства с уходом AXCNE. Перед применением проверьте названия и объёмы средств именно в вашей комплектации.",
+          "benefits": [],
+          "steps": [
+            "Разложите средства и сверьте комплект с упаковкой.",
+            "Используйте очищение перед базовым уходом, а солнцезащитное средство — в конце дневного ухода, если оно входит в набор.",
+            "Для каждого средства соблюдайте его отдельную инструкцию."
+          ],
+          "precautions": [
+            "Полный состав этой комплектации пока не подтверждён; не наносите все содержимое одновременно."
+          ]
+        },
+        "en": {
+          "description": "Trial Code AC is an introductory AXCNE care kit. Check the product names and sizes in your particular set before use.",
+          "benefits": [],
+          "steps": [
+            "Check the contents against the kit packaging.",
+            "Use cleansing before basic care and sunscreen last in daytime care, if included.",
+            "Follow each product’s own instructions."
+          ],
+          "precautions": [
+            "The full contents of this specific set remain unconfirmed; do not apply everything at once."
+          ]
+        },
+        "tm": {
+          "description": "Trial Code AC AXCNE idegi bilen tanyşmak üçin synag toplumydyr. Ulanmazdan öň öz toplumyňyzdaky serişdeleriň atlaryny we göwrümlerini barlaň.",
+          "benefits": [],
+          "steps": [
+            "Serişdeleri gaplamadaky sanaw bilen deňeşdiriň.",
+            "Arassalaýjyny esasy idegden öň, gün kremi bar bolsa gündizki idegiň soňunda ulanyň.",
+            "Her serişdäniň aýratyn görkezmesine eýeriň."
+          ],
+          "precautions": [
+            "Bu toplumyň doly düzümi entek tassyklanmady; ähli serişdeleri birden çalmaň."
+          ]
+        }
+      },
+      "sources": [
+        {
+          "url": "https://vemontes.com/product/new-trialcode-achy/304/",
+          "title": "VEMONTES — Trial Code AC/HY"
+        }
+      ]
+    }
+  },
+  {
+    "slugs": [
+      "imported-phypolvo-line-sample-35"
+    ],
+    "care": {
+      "schemaVersion": 1,
+      "skinTypes": [],
+      "concerns": [],
+      "careType": "kit",
+      "verification": "partial",
+      "locales": {
+        "ru": {
+          "description": "Пробные средства линии Phypolvo в четырёх вариантах. Точные названия внутри этого набора нужно сверить с упаковкой.",
+          "benefits": [],
+          "steps": [
+            "Прочитайте название на каждом саше.",
+            "Выберите инструкцию именно этого средства.",
+            "Применяйте по назначению; последовательность зависит от состава набора."
+          ],
+          "precautions": [
+            "Четыре позиции и их объёмы пока не подтверждены. Нельзя назначить одну схему применения всему набору."
+          ]
+        },
+        "en": {
+          "description": "A four-variant Phypolvo sample set. The exact products inside must be checked on the packaging.",
+          "benefits": [],
+          "steps": [
+            "Read the name on each sachet.",
+            "Find the instructions for that specific product.",
+            "Use as directed; the sequence depends on the set contents."
+          ],
+          "precautions": [
+            "The four items and their sizes remain unconfirmed. One application method cannot cover the whole set."
+          ]
+        },
+        "tm": {
+          "description": "Dört görnüşli Phypolvo synag toplumy. Içindäki takyk serişdeleri gaplamadan barlamaly.",
+          "benefits": [],
+          "steps": [
+            "Her paketiň adyny okaň.",
+            "Şol serişdäniň görkezmesini saýlaň.",
+            "Görkezmesi boýunça ulanyň; tertip toplumyň düzümine bagly."
+          ],
+          "precautions": [
+            "Dört serişdäniň ady we göwrümi entek tassyklanmady. Tutuş toplum üçin bir ulanyş usuly ýok."
+          ]
+        }
+      },
+      "sources": [
+        {
+          "url": "https://www.vemontes.com/line/phypolvo.html",
+          "title": "VEMONTES — PHYPOLVO line"
+        }
+      ]
+    }
+  },
+  {
+    "slugs": [
+      "imported-experience-kit-110"
+    ],
+    "care": {
+      "schemaVersion": 1,
+      "skinTypes": [],
+      "concerns": [],
+      "careType": "kit",
+      "verification": "partial",
+      "locales": {
+        "ru": {
+          "description": "Ознакомительный набор VEMONTES Experience Kit. Комплектация в доступном каталоге не раскрыта, поэтому состав ухода уточняется.",
+          "benefits": [],
+          "steps": [
+            "Проверьте список средств на коробке и вкладыше.",
+            "Если инструкции нет, пришлите магазину фото названий и оборотной стороны упаковки.",
+            "Пользуйтесь каждым средством только по его собственной инструкции."
+          ],
+          "precautions": [
+            "Не смешивайте содержимое до уточнения состава и порядка применения."
+          ]
+        },
+        "en": {
+          "description": "An introductory VEMONTES Experience Kit. The available listing does not identify its contents, so the routine needs confirmation.",
+          "benefits": [],
+          "steps": [
+            "Check the product list on the box and leaflet.",
+            "If instructions are missing, send the store photos of the names and back labels.",
+            "Use each product only according to its own directions."
+          ],
+          "precautions": [
+            "Do not mix the contents until the components and sequence are confirmed."
+          ]
+        },
+        "tm": {
+          "description": "VEMONTES Experience Kit tanyşdyryjy toplumy. Elýeterli katalogda içindäki serişdeler görkezilmeýär, şonuň üçin ideg anyklanýar.",
+          "benefits": [],
+          "steps": [
+            "Gutudaky we goşmaça kagyzdaky sanawy barlaň.",
+            "Görkezme ýok bolsa atlaryň we yzky etiketkalaryň suratlaryny dükana iberiň.",
+            "Her serişdäni diňe öz görkezmesi boýunça ulanyň."
+          ],
+          "precautions": [
+            "Düzümi we tertibi anyklanýança içindäkileri garyşdyrmaň."
+          ]
+        }
+      },
+      "sources": []
+    }
+  },
+  {
+    "slugs": [
+      "imported-sanitary-hi-tech-stick-32"
+    ],
+    "care": {
+      "schemaVersion": 1,
+      "skinTypes": [],
+      "concerns": [],
+      "careType": "accessory",
+      "verification": "partial",
+      "locales": {
+        "ru": {
+          "description": "Аксессуар Sanitary Hi-Tech Stick из каталога VEMONTES. Назначение и характеристики требуют подтверждения по оригинальной упаковке.",
+          "benefits": [],
+          "steps": [
+            "Проверьте назначение и правила обработки на упаковке.",
+            "Если этикетки нет, уточните применение у магазина до использования."
+          ],
+          "precautions": [
+            "Материал, стерильность и одноразовость не подтверждены. Не используйте для проколов или повреждения кожи."
+          ]
+        },
+        "en": {
+          "description": "Sanitary Hi-Tech Stick is an accessory listed in the VEMONTES catalog. Its purpose and specifications need the original packaging for confirmation.",
+          "benefits": [],
+          "steps": [
+            "Check the packaging for intended use and handling instructions.",
+            "If the label is missing, ask the store before using it."
+          ],
+          "precautions": [
+            "Material, sterility and single-use status are unconfirmed. Do not use to puncture or damage skin."
+          ]
+        },
+        "tm": {
+          "description": "Sanitary Hi-Tech Stick VEMONTES katalogyndaky aksessuardyr. Maksady we aýratynlyklary asyl gaplama boýunça tassyklanmaly.",
+          "benefits": [],
+          "steps": [
+            "Maksadyny we arassalama düzgünini gaplamadan barlaň.",
+            "Etiketka ýok bolsa ulanmazdan öň dükandan soraň."
+          ],
+          "precautions": [
+            "Materialy, sterilligi we bir gezeklikdigi tassyklanmady. Derini deşmek ýa-da zeperlemek üçin ulanmaň."
+          ]
+        }
+      },
+      "sources": []
+    }
+  },
+  {
+    "slugs": [
+      "imported-liftra-bandage-34"
+    ],
+    "care": {
+      "schemaVersion": 1,
+      "skinTypes": [],
+      "concerns": [],
+      "careType": "accessory",
+      "verification": "partial",
+      "locales": {
+        "ru": {
+          "description": "Liftra Bandage — аксессуар, упоминаемый в профессиональном уходе HyCCINE. Точный материал и способ наложения нужно подтвердить по инструкции к изделию.",
+          "benefits": [],
+          "steps": [
+            "Покажите упаковку специалисту перед процедурой.",
+            "Используйте только в совместимом протоколе после уточнения назначения."
+          ],
+          "precautions": [
+            "Не применяйте как компрессионную или медицинскую повязку без соответствующей инструкции. Время фиксации не подтверждено."
+          ]
+        },
+        "en": {
+          "description": "Liftra Bandage is an accessory mentioned in professional HyCCINE care. Its exact material and placement method need confirmation from its own instructions.",
+          "benefits": [],
+          "steps": [
+            "Show the packaging to your practitioner before treatment.",
+            "Use only within a compatible protocol after its purpose is confirmed."
+          ],
+          "precautions": [
+            "Do not treat it as a compression or medical bandage without relevant instructions. Wear time is unconfirmed."
+          ]
+        },
+        "tm": {
+          "description": "Liftra Bandage professional HyCCINE ideginde agzalýan aksessuardyr. Takyk materialy we goýluş usuly öz görkezmesi boýunça anyklanmalydyr.",
+          "benefits": [],
+          "steps": [
+            "Proseduradan öň gaplamany hünärmene görkeziň.",
+            "Maksady anyklanandan soň diňe laýyk düzgün boýunça ulanyň."
+          ],
+          "precautions": [
+            "Degişli görkezmesiz basyşly ýa-da lukmançylyk sargysy hökmünde ulanmaň. Saklama wagty tassyklanmady."
+          ]
+        }
+      },
+      "sources": [
+        {
+          "url": "https://vemontes.com/product/하이신-모델링-팩-1제2제/248/category/125/display/1/",
+          "title": "VEMONTES — HyCCINE Modeling Pack — professional routine"
+        },
+        {
+          "url": "https://vemontes.com/product/수세미-인스타툰x최대-40-할인-하이신-부스터-앰플-하이신-크림/364/",
+          "title": "VEMONTES — HyCCINE care routine"
+        }
+      ]
+    }
+  },
+  {
+    "slugs": [
+      "imported-axcne-surfynex-gel-111"
+    ],
+    "care": {
+      "schemaVersion": 1,
+      "skinTypes": [],
+      "concerns": [
+        "exfoliation",
+        "pores"
+      ],
+      "careType": "professional",
+      "verification": "partial",
+      "locales": {
+        "ru": {
+          "description": "AXCNE Surfynex Gel — компонент профессионального этапа пилинга Surfynex. Предназначен для применения в системе, а не как ежедневный гель.",
+          "benefits": [
+            "Профессиональное отшелушивание"
+          ],
+          "steps": [
+            "Перед процедурой специалист проверяет инструкцию и совместимые компоненты.",
+            "Порядок нанесения, выдержку и удаление определяет специалист по оригинальному протоколу."
+          ],
+          "precautions": [
+            "Пропорции и время не подтверждены. Не смешивайте самостоятельно с активатором и не используйте дома как обычный уход."
+          ]
+        },
+        "en": {
+          "description": "AXCNE Surfynex Gel is a component of the professional Surfynex peeling step. It belongs to a treatment system rather than a daily gel routine.",
+          "benefits": [
+            "Professional exfoliation"
+          ],
+          "steps": [
+            "The practitioner checks instructions and compatible components before treatment.",
+            "Application, exposure and removal follow the original professional protocol."
+          ],
+          "precautions": [
+            "Ratios and timing are unconfirmed. Do not improvise mixing with activator or use as everyday home care."
+          ]
+        },
+        "tm": {
+          "description": "AXCNE Surfynex Gel professional Surfynex piling tapgyrynyň düzüm bölegidir. Gündelik gel däl, belli ideg ulgamynyň serişdesidir.",
+          "benefits": [
+            "Professional öýjük aýyrma idegi"
+          ],
+          "steps": [
+            "Proseduradan öň hünärmen görkezmäni we laýyk düzümleri barlaýar.",
+            "Çalyş, saklama we aýyrmak asyl professional düzgün boýunça ýerine ýetirilýär."
+          ],
+          "precautions": [
+            "Gatnaşyk we wagt tassyklanmady. Aktiwator bilen özbaşdak garyşdyrmaň we gündelik öý idegi hökmünde ulanmaň."
+          ]
+        }
+      },
+      "sources": [
+        {
+          "url": "https://www.vemontes.com/line/axcne.html",
+          "title": "VEMONTES — AXCNE line"
+        }
+      ]
+    }
+  },
+  {
+    "slugs": [
+      "imported-axcne-surfynex-activator-112"
+    ],
+    "care": {
+      "schemaVersion": 1,
+      "skinTypes": [],
+      "concerns": [
+        "exfoliation"
+      ],
+      "careType": "professional",
+      "verification": "partial",
+      "locales": {
+        "ru": {
+          "description": "AXCNE Surfynex Activator — активирующий компонент профессиональной системы Surfynex. Не является самостоятельной сывороткой.",
+          "benefits": [],
+          "steps": [
+            "Передайте активатор косметологу вместе с инструкцией.",
+            "Специалист сверяет совместимый гель и использует только предусмотренный производителем протокол."
+          ],
+          "precautions": [
+            "Не наносите отдельно и не подбирайте пропорции самостоятельно. Точный состав и режим требуют проверки по упаковке."
+          ]
+        },
+        "en": {
+          "description": "AXCNE Surfynex Activator is the activating component of the professional Surfynex system. It is not a stand-alone serum.",
+          "benefits": [],
+          "steps": [
+            "Provide the activator and leaflet to your practitioner.",
+            "The practitioner checks the matching gel and follows the manufacturer’s protocol."
+          ],
+          "precautions": [
+            "Do not apply alone or choose your own mixing ratio. Exact composition and use require checking the pack."
+          ]
+        },
+        "tm": {
+          "description": "AXCNE Surfynex Activator professional Surfynex ulgamynyň işjeňleşdiriji düzümidir. Özbaşdak serum däldir.",
+          "benefits": [],
+          "steps": [
+            "Aktiwatory we görkezmäni kosmetologa beriň.",
+            "Hünärmen laýyk geli barlap, öndürijiniň düzgünini ýerine ýetirýär."
+          ],
+          "precautions": [
+            "Aýratyn çalmaň we gatnaşygy özüňiz saýlamaň. Takyk düzümi we ulanylyşy gaplamadan barlamaly."
+          ]
+        }
+      },
+      "sources": [
+        {
+          "url": "https://www.vemontes.com/line/axcne.html",
+          "title": "VEMONTES — AXCNE line"
+        }
+      ]
+    }
+  },
+  {
+    "slugs": [
+      "imported-nexara-feeler-kit-113"
+    ],
+    "care": {
+      "schemaVersion": 1,
+      "skinTypes": [],
+      "concerns": [
+        "exfoliation"
+      ],
+      "careType": "professional",
+      "verification": "partial",
+      "locales": {
+        "ru": {
+          "description": "Nexara Feeler Kit — набор для профессионального пилинга Nexara. Подбор процедуры зависит от состояния кожи и версии системы.",
+          "benefits": [
+            "Профессиональное отшелушивание"
+          ],
+          "steps": [
+            "Специалист проверяет комплект, инструкцию и состояние кожи.",
+            "Процедура выполняется с предусмотренной системой нейтрализации и последующим уходом."
+          ],
+          "precautions": [
+            "Не для домашнего смешивания или инъекций. Концентрации, время и схема этого комплекта пока не подтверждены."
+          ]
+        },
+        "en": {
+          "description": "Nexara Feeler Kit is a professional Nexara peeling set. Treatment selection depends on skin condition and the system version.",
+          "benefits": [
+            "Professional exfoliation"
+          ],
+          "steps": [
+            "A practitioner checks the set, instructions and skin condition.",
+            "Treatment uses the specified neutralization system and follow-up care."
+          ],
+          "precautions": [
+            "Not for home mixing or injection. Concentrations, timing and this kit’s exact sequence remain unconfirmed."
+          ]
+        },
+        "tm": {
+          "description": "Nexara Feeler Kit professional Nexara piling toplumydyr. Prosedura deriniň ýagdaýyna we ulgamyň görnüşine görä saýlanýar.",
+          "benefits": [
+            "Professional öýjük aýyrma idegi"
+          ],
+          "steps": [
+            "Hünärmen toplumy, görkezmäni we deriniň ýagdaýyny barlaýar.",
+            "Prosedura degişli neýtrallaşdyrma ulgamy we soňky ideg bilen ýerine ýetirilýär."
+          ],
+          "precautions": [
+            "Öýde garyşdyrmak ýa-da sanjym üçin däl. Konsentrasiýa, wagt we takyk tertip tassyklanmady."
+          ]
+        }
+      },
+      "sources": [
+        {
+          "url": "https://www.vemontes.com/line/peeling.html",
+          "title": "VEMONTES — PEELING line"
+        }
+      ]
+    }
+  },
+  {
+    "slugs": [
+      "imported-nexara-neutralizer-114"
+    ],
+    "care": {
+      "schemaVersion": 1,
+      "skinTypes": [],
+      "concerns": [
+        "exfoliation"
+      ],
+      "careType": "professional",
+      "verification": "partial",
+      "locales": {
+        "ru": {
+          "description": "Nexara Neutralizer — нейтрализующее средство профессиональной системы пилинга. Используется на предусмотренном этапе процедуры Nexara.",
+          "benefits": [],
+          "steps": [
+            "Косметолог проверяет совместимость с конкретным пилингом.",
+            "Наносит и удаляет нейтрализатор строго по инструкции выбранной системы."
+          ],
+          "precautions": [
+            "Не является ежедневным тонером. Не используйте для произвольных кислотных средств; количество и время уточняются по профессиональному протоколу."
+          ]
+        },
+        "en": {
+          "description": "Nexara Neutralizer is the neutralizing product in a professional peeling system. It is used at the specified stage of a Nexara treatment.",
+          "benefits": [],
+          "steps": [
+            "The practitioner checks compatibility with the particular peel.",
+            "Application and removal follow that system’s instructions."
+          ],
+          "precautions": [
+            "Not a daily toner. Do not use with arbitrary acid products; quantity and timing require the professional protocol."
+          ]
+        },
+        "tm": {
+          "description": "Nexara Neutralizer professional piling ulgamynyň neýtrallaşdyryjy serişdesidir. Nexara prosedurasynyň görkezilen tapgyrynda ulanylýar.",
+          "benefits": [],
+          "steps": [
+            "Kosmetolog belli piling bilen laýyklygyny barlaýar.",
+            "Çalyş we aýyrmak şol ulgamyň görkezmesine görä ýerine ýetirilýär."
+          ],
+          "precautions": [
+            "Gündelik toner däl. Islendik kislotaly serişde bilen ulanmaň; mukdar we wagt professional düzgün boýunça anyklanýar."
+          ]
+        }
+      },
+      "sources": [
+        {
+          "url": "https://vemontes.com/product/전문가용-넥사라-뉴트럴라이징-에이전트-200ml/231/category/125/display/1/",
+          "title": "VEMONTES — Nexara Neutralizing Agent — professional use"
+        },
+        {
+          "url": "https://www.vemontes.com/line/peeling.html",
+          "title": "VEMONTES — PEELING line"
+        }
+      ]
+    }
+  }
+]

@@ -8,6 +8,7 @@ import { productTypes } from "@/data/productTypes";
 import { brandCollections } from "@/data/brandCollections";
 import { brandShopUrl, getCatalogBrands } from "@/data/catalogBrands";
 import { useCatalog } from "@/context/CatalogContext";
+import BrandMark from "./BrandMark";
 import "./Header.css";
 
 const words = {
@@ -50,13 +51,13 @@ export default function Header() {
   const toggle = (key: string) => setPanel(current => current === key ? "" : key);
   return <header ref={root} className={"vm-header" + (location.pathname === "/" && !scrolled && !mobile && !panel ? " over-film" : "")}>
     <div className="vm-bar">
-      <Link className="vm-logo" to="/" onClick={close} aria-label="Vemontes"><span className="vm-logo-initial">V</span>EMONTES</Link>
+      <Link className="vm-logo" to="/" onClick={close} aria-label="Vemontes Ashgabat"><BrandMark /></Link>
       <nav aria-label={t("shop")} className={mobile ? "open" : ""}>
         {groups.map((links, i) => <div className="vm-group" key={i}>
           <button aria-expanded={panel === String(i)} onClick={() => toggle(String(i))}>{groupLabels[i]}</button>
           {panel === String(i) && <div className="vm-sub">{links.map(x => <Link key={x.to} to={x.to} onClick={close}>{x.label}</Link>)}</div>}
         </div>)}
-        {["/shop#beauty-recommender", "/promotion", "/reviews", "/contact", "/events"].map((to, i) => <Link key={to} to={to} onClick={close}>{labels[i+2]}</Link>)}
+        {["/shop#care-filters", "/promotion", "/reviews", "/contact", "/events"].map((to, i) => <Link key={to} to={to} onClick={close}>{labels[i+2]}</Link>)}
       </nav>
       <div className="vm-actions">
         <select aria-label={t("language")} value={language} onChange={e => setLanguage(e.target.value as Language)}>{["ru","en","tm"].map(l => <option key={l} value={l}>{l.toUpperCase()}</option>)}</select>

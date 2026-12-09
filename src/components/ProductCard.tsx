@@ -2,6 +2,7 @@ import { money, priceLabel, textFor } from "@/lib/commerce";
 import { Link } from "react-router-dom";
 import { getProductAvailability, getProductName, type Product } from "@/data/products";
 import { useLanguage } from "@/i18n";
+import { getConcernLabel } from "@/data/productCare";
 
 export default function ProductCard({ product }: { product: Product; index?: number }) {
   const { language, t } = useLanguage();
@@ -24,11 +25,13 @@ export default function ProductCard({ product }: { product: Product; index?: num
         <div className="absolute left-4 top-4 flex items-center gap-2">
           {product.badge === "sale" && <span className="bg-accent px-3 py-1.5 text-[9px] font-medium uppercase tracking-[0.14em] text-accent-foreground">{t("sale")}</span>}
           {product.badge === "sold-out" && <span className="bg-primary px-3 py-1.5 text-[9px] font-medium uppercase tracking-[0.14em] text-primary-foreground">{t("soldOut")}</span>}
+          {product.care?.careType === "professional" && <span className="care-professional-label">{textFor(language,"Для специалистов","Professional use","Hünärmenler üçin")}</span>}
         </div>
       </div>
       <div className="pt-3">
         {product.brand && <p className="mb-1 text-xs font-medium text-muted-foreground">{product.brand}</p>}
         <h3 className="text-base font-medium leading-snug group-hover:underline">{getProductName(product, language)}</h3>
+        {product.care && product.care.concerns.length > 0 && <p className="product-card-purpose">{product.care.concerns.slice(0, 2).map(key => getConcernLabel(key, language)).join(" · ")}</p>}
         <div className="mt-3 flex items-center gap-3 text-xs">
           <span className="font-medium text-foreground">{priceLabel(product, language)}</span>
           {product.originalPrice && <span className="text-muted-foreground/60 line-through">{money(product.originalPrice)}</span>}

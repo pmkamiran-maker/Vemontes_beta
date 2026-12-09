@@ -23,3 +23,7 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# Local review artifacts and Supabase CLI cache
+/tmp/
+/supabase/.temp/

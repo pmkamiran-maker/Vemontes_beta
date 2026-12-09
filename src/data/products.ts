@@ -1,9 +1,12 @@
 import type { Language } from "@/i18n";
 import { importedCatalog } from "@/data/catalogImport";
+import { getStaticProductCare, type ProductCare } from "@/data/productCare";
+import catalogCorrections from "@/data/care/catalog-corrections.json";
 
 export type ProductCategory = "skincare" | "makeup" | "sets";
 
 export interface Product {
+  care?: ProductCare;
   priceNeedsReview?: boolean;
   imageKind?: string;
   sourcePriceUsd?: number;
@@ -63,4 +66,14 @@ export function getCategoryLabel(category: ProductCategory, language: Language) 
     : { skincare: "Skincare", makeup: "Makeup", sets: "Beauty sets" }[category];
 }
 
-export const products: Product[] = importedCatalog.map(p => ({ ...p, sourcePriceUsd: p.price, priceNeedsReview: p.price === 0.02, price: Math.round(p.price * 1800) / 100, originalPrice: p.originalPrice ? Math.round(p.originalPrice * 1800) / 100 : undefined }));
+export const products: Product[] = importedCatalog.map(p => {
+  const care = getStaticProductCare(p.slug);
+  return { ...p, ...catalogCorrections.find(correction => correction.slug === p.slug), care,
+    description: care?.locales.tm.description ?? p.description,
+    descriptionRu: care?.locales.ru.description ?? p.descriptionRu,
+    descriptionEn: care?.locales.en.description ?? p.descriptionEn,
+    sourcePriceUsd: p.price, priceNeedsReview: p.price === 0.02,
+    price: Math.round(p.price * 1800) / 100,
+    originalPrice: p.originalPrice ? Math.round(p.originalPrice * 1800) / 100 : undefined,
+  };
+});

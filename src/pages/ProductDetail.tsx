@@ -10,6 +10,8 @@ import { useCart } from "@/context/CartContext";
 import { useToast } from "@/hooks/use-toast";
 import QuantitySelector from "@/components/QuantitySelector";
 import ProductCard from "@/components/ProductCard";
+import ProductCareDetails from "@/components/ProductCareDetails";
+import { getCareTypeLabel, getConcernLabel } from "@/data/productCare";
 
 export default function ProductDetail() {
   const { slug } = useParams<{ slug: string }>();
@@ -23,7 +25,11 @@ export default function ProductDetail() {
   if (isLoading && !product) return <main aria-busy="true" className="min-h-screen" />;
   if (!product) return <Navigate to="/shop" replace />;
 
-  const related = products.filter(candidate => candidate.slug !== product.slug && candidate.badge !== "sold-out").slice(0, 3);
+  const related = products.filter(candidate => candidate.slug !== product.slug && candidate.badge !== "sold-out" && candidate.care?.careType !== "professional")
+    .sort((a, b) => {
+      const score = (candidate: typeof product) => (candidate.brand === product.brand ? 1 : 0) + (candidate.care?.concerns.filter(concern => product.care?.concerns.includes(concern)).length ?? 0) * 2;
+      return score(b) - score(a);
+    }).slice(0, 3);
   const localizedName = getProductName(product, language);
   const isSoldOut = product.badge === "sold-out";
   const needsReview = product.priceNeedsReview;
@@ -59,9 +65,13 @@ export default function ProductDetail() {
               </div>
               {product.availability && <p className="mt-3 text-xs text-accent">{getProductAvailability(product, language)}</p>}
               <p className="my-8 border-t border-border pt-8 text-sm leading-7 text-muted-foreground">{getProductDescription(product, language)}</p>
+              {product.care && <div className="product-care-summary">
+                {product.care.concerns.slice(0, 3).map(key => <Link key={key} to={`/shop?concern=${key}`} className="care-tag">{getConcernLabel(key, language)}</Link>)}
+                {product.care.careType === "professional" && <span className="care-professional-label">{getCareTypeLabel("professional", language)}</span>}
+                <a href="#product-care-guide" className="product-care-jump">{textFor(language, "Как применять ↓", "How to use ↓", "Ulanylyşy ↓")}</a>
+              </div>}
 
               <dl className="mb-8 space-y-3 border-y border-border py-5 text-sm"><div className="flex justify-between gap-6"><dt>{textFor(language,"Бренд","Brand","Marka")}</dt><dd>{product.brand || "—"}</dd></div><div className="flex justify-between gap-6"><dt>{textFor(language,"Тип","Type","Görnüş")}</dt><dd>{productTypeLabel(product.productType,language) || "—"}</dd></div></dl>
-              <details className="mb-6 text-sm"><summary className="cursor-pointer">{textFor(language,"Состав и применение","Ingredients & use","Düzümi we ulanylyşy")}</summary><p className="mt-3 leading-6 text-muted-foreground">{textFor(language,"Точный состав и инструкция для этого объёма пока не подтверждены. Перед использованием сверьтесь с упаковкой. Уточнить данные можно через страницу контактов.","The exact ingredients and instructions for this size have not been verified yet. Check the packaging before use or contact us for details.","Bu ölçegiň düzümi we görkezmesi entek tassyklanmady. Ulanylmazdan öň gaplamany barlaň ýa-da habarlaşyň.")}</p><Link to="/contact" className="mt-2 inline-block underline">{textFor(language,"Уточнить информацию","Ask for details","Maglumaty anyklamak")}</Link></details>
               {!isSoldOut && !needsReview ? (
                 <div className="flex flex-col gap-4 sm:flex-row sm:items-center">
                   <QuantitySelector quantity={quantity} onChange={setQuantity} />
@@ -75,6 +85,7 @@ export default function ProductDetail() {
 
             </div>
           </div>
+          <div id="product-care-guide" className="scroll-mt-28"><ProductCareDetails product={product}/></div>
         </div>
       </section>
 

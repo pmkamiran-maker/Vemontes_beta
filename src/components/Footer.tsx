@@ -2,6 +2,7 @@ import { textFor } from "@/lib/commerce";
 import { Mail, Youtube } from "lucide-react";
 import { Link } from "react-router-dom";
 import { useLanguage } from "@/i18n";
+import BrandMark from "./BrandMark";
 import "./Footer.css";
 
 const labels = {
@@ -18,6 +19,7 @@ export default function Footer() {
       <div className="store-footer-inner">
         <div className="store-footer-columns">
           <section>
+            <Link className="store-footer-brand" to="/" aria-label="Vemontes Ashgabat"><BrandMark large /></Link>
             <nav aria-label={l.info}>
               <Link to="/about">{t("about")}</Link>
               <Link to="/shop">{t("shop")}</Link>
