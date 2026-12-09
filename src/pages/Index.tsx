@@ -15,9 +15,9 @@ const lines = [
   { name: "EXODUO", photo: cdn + "2023/05/30/8b38867903752055be722e9656c45c79.jpg", ids: [5, 100, 101] },
 ];
 const copy = {
-  ru: ["Бренды", "Уход за кожей", "Наборы", "Выбор редакции", "Коллекция VEMONTES", "Весь каталог", "Пауза", "Смотреть видео", "Назад", "Далее"],
-  en: ["Brands", "Skincare", "Discovery sets", "Editor's selection", "The VEMONTES collection", "Shop all", "Pause", "Play film", "Previous", "Next"],
-  tm: ["Brendler", "Deri idegi", "Önüm toplumlary", "Saýlanan önümler", "VEMONTES toplumy", "Ähli önümler", "Sakla", "Wideony gör", "Yza", "Öňe"],
+  ru: ["Бренды", "Уход за кожей", "Наборы", "Самые продаваемые продукты", "Коллекция VEMONTES", "Весь каталог", "Пауза", "Смотреть видео", "Назад", "Далее"],
+  en: ["Brands", "Skincare", "Discovery sets", "Best-selling products", "The VEMONTES collection", "Shop all", "Pause", "Play film", "Previous", "Next"],
+  tm: ["Brendler", "Deri idegi", "Önüm toplumlary", "Iň köp satylýan önümler", "VEMONTES toplumy", "Ähli önümler", "Sakla", "Wideony gör", "Yza", "Öňe"],
 };
 
 function Film() {
