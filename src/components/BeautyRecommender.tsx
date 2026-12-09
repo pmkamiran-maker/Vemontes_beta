@@ -26,7 +26,7 @@ interface ResolvedRecommendation extends RecommendationItem {
   product: Product;
 }
 
-const fieldClass = "w-full border border-border bg-background px-4 py-3.5 text-sm text-foreground focus:outline-none focus:ring-1 focus:ring-ring disabled:opacity-60";
+const fieldClass = "min-w-0 w-full border border-border bg-background px-4 py-3.5 text-sm text-foreground focus:outline-none focus:ring-1 focus:ring-ring disabled:opacity-60";
 
 export default function BeautyRecommender() {
   const { addItem } = useCart();
@@ -77,25 +77,25 @@ export default function BeautyRecommender() {
   return (
     <section id="beauty-recommender" aria-labelledby="beauty-recommender-title" className="mb-24 scroll-mt-[132px] scroll-smooth border border-border bg-secondary">
       <div className="grid grid-cols-1 gap-10 p-6 md:p-10 lg:grid-cols-[0.9fr_1.1fr] lg:p-14">
-        <div>
+        <div className="min-w-0">
           <div className="mb-6 flex items-center gap-2 text-[10px] font-medium uppercase tracking-[0.2em] text-accent">
             <Sparkles className="h-4 w-4" aria-hidden="true" />
             <span>{t("recommenderEyebrow")}</span>
           </div>
-          <h2 id="beauty-recommender-title" className="whitespace-pre-line font-display text-5xl leading-[0.95] tracking-[-0.03em] text-foreground md:text-6xl">{t("recommenderHeading")}</h2>
+          <h2 id="beauty-recommender-title" className="whitespace-pre-line font-display text-5xl leading-[0.95] tracking-[-0.03em] text-foreground [overflow-wrap:anywhere] md:text-6xl">{t("recommenderHeading")}</h2>
           <p className="mb-5 mt-6 max-w-md text-sm leading-7 text-muted-foreground">{t("recommenderText")}</p>
           <p className="max-w-md text-[11px] leading-relaxed text-muted-foreground">{t("medicalDisclaimer")}</p>
         </div>
 
-        <form onSubmit={handleSubmit} className="space-y-5 lg:pt-2">
+        <form onSubmit={handleSubmit} className="min-w-0 space-y-5 lg:pt-2">
           <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
-            <div>
+            <div className="min-w-0">
               <label htmlFor="recommender-skin-type" className="mb-2 block text-[10px] font-medium uppercase tracking-[0.12em] text-foreground">{t("skinType")}</label>
               <select id="recommender-skin-type" value={skinType} onChange={event => setSkinType(event.target.value)} disabled={isLoading} className={fieldClass}>
                 {skinTypeOptions.map(option => <option key={option} value={option}>{t(option)}</option>)}
               </select>
             </div>
-            <div>
+            <div className="min-w-0">
               <label htmlFor="recommender-concern" className="mb-2 block text-[10px] font-medium uppercase tracking-[0.12em] text-foreground">{t("mainGoal")}</label>
               <select id="recommender-concern" value={concern} onChange={event => setConcern(event.target.value)} disabled={isLoading} className={fieldClass}>
                 {concernOptions.map(option => <option key={option} value={option}>{t(option === "gentle-care" ? "gentleCare" : option === "even-tone" ? "evenTone" : option === "lip-color" ? "lipColor" : option === "cheek-color" ? "cheekColor" : option === "daily-routine" ? "dailyRoutine" : option)}</option>)}
