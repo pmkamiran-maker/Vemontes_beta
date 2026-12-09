@@ -2,7 +2,9 @@ import { money, priceLabel, textFor } from "@/lib/commerce";
 import { ArrowRight, ShoppingBag, X } from "lucide-react";
 import { Link } from "react-router-dom";
 import { useCart } from "@/context/CartContext";
-import { getCategoryLabel, getProductName } from "@/data/products";
+import { getCategoryLabel, getProductDescription, getProductName } from "@/data/products";
+import { getConcernLabel, getSkinTypeLabel, getStaticProductCare } from "@/data/productCare";
+import { productTypeLabel } from "@/data/productTypes";
 import { useLanguage } from "@/i18n";
 import { useCatalog } from "@/context/CatalogContext";
 import QuantitySelector from "@/components/QuantitySelector";
@@ -45,21 +47,33 @@ export default function Cart() {
           <div className="border-t border-border">
             {currentItems.map(item => {
               const product = products.find(candidate => candidate.slug === item.slug);
+              const care = product?.care ?? getStaticProductCare(item.slug);
+              const description = (product ? getProductDescription(product, language).trim() : "") || care?.locales[language].description || "";
+              const skinTypes = care?.careType === "accessory" ? [] : care?.skinTypes ?? [];
+              const concerns = care?.concerns.slice(0, 3) ?? [];
+              const productType = product ? productTypeLabel(product.productType, language) ?? getCategoryLabel(product.category, language) : "";
               return (
-                <article key={item.slug} className="grid grid-cols-[96px_1fr] gap-5 border-b border-border py-7 sm:grid-cols-[144px_1fr] sm:gap-7">
-                  <Link to={`/product/${item.slug}`} className="aspect-[4/5] bg-warm-bg"><img src={item.image} alt={getItemName(item)} className="h-full w-full object-contain" /></Link>
-                  <div className="flex flex-col justify-between gap-6 py-1">
-                    <div className="flex items-start justify-between gap-4">
-                      <div>
-                        <Link to={`/product/${item.slug}`} className="font-display text-2xl leading-tight transition-opacity hover:opacity-60 sm:text-3xl">{getItemName(item)}</Link>
-                        {product && <p className="mt-2 text-[9px] uppercase tracking-[0.16em] text-muted-foreground">{getCategoryLabel(product.category, language)}</p>}
-                      </div>
-                      <button type="button" onClick={() => removeItem(item.slug)} className="p-1 text-muted-foreground transition-opacity hover:opacity-55" aria-label={t("removeProduct", { product: getItemName(item) })}><X className="h-4 w-4" /></button>
+                <article key={item.slug} data-cart-item={item.slug} className="grid grid-cols-[80px_minmax(0,1fr)] items-start gap-x-4 gap-y-4 border-b border-border py-7 sm:grid-cols-[144px_minmax(0,1fr)] sm:gap-x-7">
+                  <Link to={`/product/${item.slug}`} className="row-start-1 aspect-[4/5] self-start bg-warm-bg sm:row-span-3"><img src={item.image} alt={getItemName(item)} className="h-full w-full object-contain" /></Link>
+                  <div className="col-start-2 row-start-1 flex min-w-0 items-start justify-between gap-3 py-1">
+                    <div className="min-w-0">
+                      <Link to={`/product/${item.slug}`} className="block break-words font-display text-xl leading-tight transition-opacity hover:opacity-60 sm:text-3xl">{getItemName(item)}</Link>
+                      {product && <p className="mt-2 text-[9px] uppercase leading-5 tracking-[0.14em] text-muted-foreground">{[product.brand, productType].filter(Boolean).join(" · ")}</p>}
                     </div>
-                    <div className="flex flex-wrap items-end justify-between gap-4">
-                      <QuantitySelector quantity={item.quantity} onChange={q => updateQuantity(item.slug, q)} />
-                      <p className="text-sm font-medium">{product ? priceLabel({...product, price: item.price * item.quantity}, language) : "—"}</p>
-                    </div>
+                    <button type="button" onClick={() => removeItem(item.slug)} className="shrink-0 p-1 text-muted-foreground transition-opacity hover:opacity-55" aria-label={t("removeProduct", { product: getItemName(item) })}><X className="h-4 w-4" /></button>
+                  </div>
+                  {(description || care) && <div className="col-span-2 min-w-0 space-y-3 sm:col-span-1 sm:col-start-2">
+                    {description && <p className="max-w-2xl break-words text-sm leading-6 text-muted-foreground" data-testid="cart-item-description">{description}</p>}
+                    {(concerns.length > 0 || care?.careType === "professional") && <div className="flex flex-wrap gap-2">
+                      {care?.careType === "professional" && <span className="care-professional-label">{textFor(language, "Для специалистов", "Professional use", "Hünärmenler üçin")}</span>}
+                      {concerns.map(key => <span key={key} className="rounded-full bg-secondary px-3 py-1 text-[11px] leading-4 text-foreground/80">{getConcernLabel(key, language)}</span>)}
+                    </div>}
+                    {skinTypes.length > 0 && <p className="text-xs leading-5 text-muted-foreground"><span className="font-medium text-foreground">{textFor(language, "Тип кожи", "Skin type", "Deri görnüşi")}: </span>{skinTypes.map(key => getSkinTypeLabel(key, language)).join(" · ")}</p>}
+                    {product && <Link to={`/product/${item.slug}`} className="inline-flex items-center gap-2 text-xs font-medium text-primary underline-offset-4 hover:underline">{textFor(language, "Описание и применение", "Description & how to use", "Düşündiriş we ulanylyşy")}<ArrowRight className="h-3 w-3" /></Link>}
+                  </div>}
+                  <div className="col-span-2 flex min-w-0 flex-wrap items-center justify-between gap-4 pt-1 sm:col-span-1 sm:col-start-2">
+                    <QuantitySelector quantity={item.quantity} onChange={q => updateQuantity(item.slug, q)} />
+                    <p className="whitespace-nowrap text-sm font-medium">{product ? priceLabel({...product, price: item.price * item.quantity}, language) : "—"}</p>
                   </div>
                 </article>
               );
