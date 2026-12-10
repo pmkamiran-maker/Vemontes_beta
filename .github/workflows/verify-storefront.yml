@@ -1,0 +1,28 @@
+name: Verify storefront optimization
+on:
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/verify-storefront.yml"
+      - "src/**"
+      - "index.html"
+      - "vercel.json"
+      - "package.json"
+      - "package-lock.json"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+      - run: npm ci --no-audit --no-fund
+      - run: npx tsc --noEmit
+      - run: npm run build
+      - run: npm test
