@@ -1,0 +1,73 @@
+name: Clean VEMONTES home film watermark
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/clean-home-film.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  clean-home-film:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Check out store
+        uses: actions/checkout@v4
+      - name: Install FFmpeg
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg
+      - name: Remove lower-right KlingAI watermark without cropping
+        shell: bash
+        run: |
+          set -euo pipefail
+          source="public/media/home-film-kling-20261127.mp4"
+          target="public/media/home-film-kling-clean-20261210.mp4"
+          poster="public/media/home-film-kling-clean-poster-20261210.jpg"
+          width="$(ffprobe -v error -select_streams v:0 -show_entries stream=width -of csv=p=0 "$source")"
+          height="$(ffprobe -v error -select_streams v:0 -show_entries stream=height -of csv=p=0 "$source")"
+          test "$width" -ge 320
+          test "$height" -ge 560
+          x=$((width * 765 / 1000))
+          y=$((height * 953 / 1000))
+          box_w=$((width * 220 / 1000))
+          box_h=$((height * 41 / 1000))
+          echo "Frame: ${width}x${height}; removal rectangle: ${x},${y} ${box_w}x${box_h}"
+          ffmpeg -hide_banner -loglevel error -nostdin -y -i "$source" \
+            -vf "delogo=x=${x}:y=${y}:w=${box_w}:h=${box_h}:show=0" \
+            -c:v libx264 -preset medium -crf 19 -pix_fmt yuv420p \
+            -c:a copy -movflags +faststart "$target"
+          ffmpeg -hide_banner -loglevel error -nostdin -y -ss 0.25 -i "$target" \
+            -frames:v 1 -q:v 2 "$poster"
+          test -s "$target"
+          test -s "$poster"
+          python3 - <<'PY'
+          from pathlib import Path
+          p = Path("src/pages/Index.tsx")
+          text = p.read_text()
+          swaps = {
+              "/media/home-film-kling-20261127.mp4": "/media/home-film-kling-clean-20261210.mp4",
+              "/media/home-film-kling-poster.jpg": "/media/home-film-kling-clean-poster-20261210.jpg",
+          }
+          for old, new in swaps.items():
+              if old not in text and new not in text:
+                  raise RuntimeError(f"Could not locate video reference: {old}")
+              text = text.replace(old, new)
+          p.write_text(text)
+          PY
+      - name: Commit processed video, poster, and homepage references
+        shell: bash
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add public/media/home-film-kling-clean-20261210.mp4 \
+            public/media/home-film-kling-clean-poster-20261210.jpg src/pages/Index.tsx
+          if ! git diff --cached --quiet; then
+            git commit -m "Remove KlingAI watermark from homepage video and poster"
+            git push origin HEAD:main
+          fi
