@@ -12,6 +12,7 @@ import QuantitySelector from "@/components/QuantitySelector";
 import ProductCard from "@/components/ProductCard";
 import ProductCareDetails from "@/components/ProductCareDetails";
 import { getCareTypeLabel, getConcernLabel } from "@/data/productCare";
+import { productImageSrcSet } from "@/data/imageDelivery";
 
 export default function ProductDetail() {
   const { slug } = useParams<{ slug: string }>();
@@ -52,7 +53,7 @@ export default function ProductDetail() {
           </nav>
           <div className="grid items-start gap-12 lg:grid-cols-[1.12fr_0.88fr] lg:gap-20">
             <div className="relative aspect-square border border-border">
-              <img onError={e => { e.currentTarget.src = "/placeholder.svg"; e.currentTarget.onerror = null; }} src={product.image} alt={localizedName} className="absolute inset-0 h-full w-full bg-white object-contain" />
+              <img onError={e => { e.currentTarget.srcset = ""; e.currentTarget.src = "/placeholder.svg"; e.currentTarget.onerror = null; }} src={product.image} srcSet={productImageSrcSet(product.image)} sizes="(max-width: 1024px) 100vw, 55vw" loading="eager" decoding="async" fetchPriority="high" alt={localizedName} className="absolute inset-0 h-full w-full bg-white object-contain" />
               {(product.isFamilyPhoto || product.imageKind === "pending") && <span className="absolute bottom-4 left-4 right-4 bg-white/95 p-3 text-sm">{product.isFamilyPhoto ? textFor(language,"Фото линейки; объём указан в названии товара.","Product line photo; see product name for pack size.","Önüm tapgyrynyň suraty; ölçeg önüm adynda görkezilýär.") : textFor(language,"Фото этого товара уточняется","Exact product photo pending","Önümiň suraty anyklanýar")}</span>}
               {product.badge === "sale" && <span className="absolute left-5 top-5 bg-accent px-4 py-2 text-[9px] uppercase tracking-[0.15em] text-accent-foreground">{t("sale")}</span>}
             </div>

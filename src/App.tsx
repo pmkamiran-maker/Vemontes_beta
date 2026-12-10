@@ -1,3 +1,4 @@
+import { lazy, Suspense } from "react";
 import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
 import { BrowserRouter, Route, Routes } from "react-router-dom";
 import { Toaster as Sonner } from "@/components/ui/sonner";
@@ -7,24 +8,41 @@ import { AuthProvider } from "@/context/AuthContext";
 import { CartProvider } from "@/context/CartContext";
 import Layout from "@/components/Layout";
 import Index from "./pages/Index";
-import StoreBoard from "./pages/StoreBoard";
-import Shop from "./pages/Shop";
-import About from "./pages/About";
-import Contact from "./pages/Contact";
-import Checkout from "./pages/Checkout";
-import Orders from "./pages/Orders";
-import Cart from "./pages/Cart";
-import ProductDetail from "./pages/ProductDetail";
-import CoreCollection from "./pages/CoreCollection";
-import SetsAndPairs from "./pages/SetsAndPairs";
-import AuthPage from "./pages/AuthPage";
-import AuthCallback from "./pages/AuthCallback";
-import ResetPassword from "./pages/ResetPassword";
-import Account from "./pages/Account";
-import NotFound from "./pages/NotFound";
-import Admin from "./pages/Admin";
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 import { LanguageProvider } from "@/i18n";
 import { CatalogProvider } from "@/context/CatalogContext";
+
+const Shop = lazy(() => import("./pages/Shop"));
+const StoreBoard = lazy(() => import("./pages/StoreBoard"));
+const About = lazy(() => import("./pages/About"));
+const Contact = lazy(() => import("./pages/Contact"));
+const Checkout = lazy(() => import("./pages/Checkout"));
+const Orders = lazy(() => import("./pages/Orders"));
+const Cart = lazy(() => import("./pages/Cart"));
+const ProductDetail = lazy(() => import("./pages/ProductDetail"));
+const CoreCollection = lazy(() => import("./pages/CoreCollection"));
+const SetsAndPairs = lazy(() => import("./pages/SetsAndPairs"));
+const AuthPage = lazy(() => import("./pages/AuthPage"));
+const AuthCallback = lazy(() => import("./pages/AuthCallback"));
+const ResetPassword = lazy(() => import("./pages/ResetPassword"));
+const Account = lazy(() => import("./pages/Account"));
+const NotFound = lazy(() => import("./pages/NotFound"));
+const Admin = lazy(() => import("./pages/Admin"));
 
 const queryClient = new QueryClient();
 
@@ -38,6 +56,7 @@ const App = () => (
             <Toaster />
             <Sonner />
             <BrowserRouter>
+              <Suspense fallback={<div className="min-h-[70vh]" aria-busy="true" />}>
               <Routes>
                 <Route element={<Layout />}>
                   <Route path="/" element={<Index />} />
@@ -63,6 +82,7 @@ const App = () => (
                 </Route>
                 <Route path="*" element={<NotFound />} />
               </Routes>
+              </Suspense>
             </BrowserRouter>
             </CartProvider>
           </AuthProvider>

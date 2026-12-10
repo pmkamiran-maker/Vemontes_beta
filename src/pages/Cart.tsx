@@ -8,6 +8,7 @@ import { productTypeLabel } from "@/data/productTypes";
 import { useLanguage } from "@/i18n";
 import { useCatalog } from "@/context/CatalogContext";
 import QuantitySelector from "@/components/QuantitySelector";
+import { productImageSrcSet } from "@/data/imageDelivery";
 
 export default function Cart() {
   const { items, updateQuantity, removeItem } = useCart();
@@ -54,7 +55,7 @@ export default function Cart() {
               const productType = product ? productTypeLabel(product.productType, language) ?? getCategoryLabel(product.category, language) : "";
               return (
                 <article key={item.slug} data-cart-item={item.slug} className="grid grid-cols-[80px_minmax(0,1fr)] items-start gap-x-4 gap-y-4 border-b border-border py-7 sm:grid-cols-[144px_minmax(0,1fr)] sm:gap-x-7">
-                  <Link to={`/product/${item.slug}`} className="row-start-1 aspect-[4/5] self-start bg-warm-bg sm:row-span-3"><img src={item.image} alt={getItemName(item)} className="h-full w-full object-contain" /></Link>
+                  <Link to={`/product/${item.slug}`} className="row-start-1 aspect-[4/5] self-start bg-warm-bg sm:row-span-3"><img src={item.image} srcSet={productImageSrcSet(item.image)} sizes="(max-width: 640px) 80px, 144px" loading="lazy" decoding="async" alt={getItemName(item)} className="h-full w-full object-contain" /></Link>
                   <div className="col-start-2 row-start-1 flex min-w-0 items-start justify-between gap-3 py-1">
                     <div className="min-w-0">
                       <Link to={`/product/${item.slug}`} className="block break-words font-display text-xl leading-tight transition-opacity hover:opacity-60 sm:text-3xl">{getItemName(item)}</Link>

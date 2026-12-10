@@ -3,6 +3,7 @@ import { Link } from "react-router-dom";
 import { getProductAvailability, getProductName, type Product } from "@/data/products";
 import { useLanguage } from "@/i18n";
 import { getConcernLabel } from "@/data/productCare";
+import { productImageSrcSet } from "@/data/imageDelivery";
 
 export default function ProductCard({ product }: { product: Product; index?: number }) {
   const { language, t } = useLanguage();
@@ -11,8 +12,10 @@ export default function ProductCard({ product }: { product: Product; index?: num
     <Link to={`/product/${product.slug}`} className="group block">
       <div className="relative aspect-square overflow-hidden bg-warm-bg">
         <img
-          onError={e => { e.currentTarget.src = "/placeholder.svg"; e.currentTarget.onerror = null; }}
+          onError={e => { e.currentTarget.srcset = ""; e.currentTarget.src = "/placeholder.svg"; e.currentTarget.onerror = null; }}
           src={product.image}
+          srcSet={productImageSrcSet(product.image)}
+          sizes="(max-width: 640px) 50vw, (max-width: 1024px) 33vw, 25vw"
           alt={getProductName(product, language)}
           className="h-full w-full bg-white object-contain transition-transform duration-700 ease-out group-hover:scale-[1.035]"
           loading="lazy"
