@@ -9,6 +9,7 @@ import { supabase } from "@/integrations/supabase/client";
 import { useLanguage } from "@/i18n";
 import ProductCareEditor from "@/components/ProductCareEditor";
 import type { ProductCare } from "@/data/productCare";
+import ReviewModeration from "@/components/ReviewModeration";
 
 const categories: ProductCategory[] = ["skincare", "makeup", "sets"];
 
@@ -115,6 +116,7 @@ export default function Admin() {
           <Link to="/shop" className="inline-flex items-center gap-3 border-b border-foreground pb-1 text-[10px] uppercase tracking-[0.15em]">Открыть магазин <ArrowRight className="h-4 w-4" /></Link>
         </div>
         <Orders admin />
+        <ReviewModeration />
         {catalogError && <p className="mt-8 border-l-2 border-accent pl-4 text-sm leading-6 text-muted-foreground">Не удалось загрузить каталог: {catalogError}</p>}
         {error && <p role="alert" className="mt-8 border-l-2 border-destructive pl-4 text-sm leading-6 text-destructive">{error}</p>}
         <div className="mt-12 space-y-8">

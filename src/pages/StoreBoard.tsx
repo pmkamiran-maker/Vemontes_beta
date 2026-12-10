@@ -2,6 +2,7 @@ import { Link } from "react-router-dom";
 import { useLanguage } from "@/i18n";
 import { useCatalog } from "@/context/CatalogContext";
 import ProductCard from "@/components/ProductCard";
+import CustomerReviews from "@/components/CustomerReviews";
 
 const copy = {
   ru: { promotion: ["Акции", "Сейчас нет активных акций."], reviews: ["Отзывы", "Пока нет опубликованных отзывов."], events: ["События", "Новые события пока не объявлены."] },
@@ -13,6 +14,7 @@ export default function StoreBoard({ page }: { page: keyof typeof copy.ru }) {
   const { products, isLoading, error } = useCatalog();
   const [title, empty] = copy[language][page];
   const deals = page === "promotion" ? products.filter(p => p.badge === "sale" || (p.originalPrice ?? 0) > p.price) : [];
+  if (page === "reviews") return <CustomerReviews mode="page"/>;
   return <section className="catalog-shell min-h-[58vh] py-12 text-center">
     <h1>{title}</h1>
     {deals.length ? <div className="catalog-grid text-left">{deals.map(p => <ProductCard key={p.slug} product={p}/>)}</div> :

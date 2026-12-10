@@ -47,6 +47,43 @@ export type Database = {
         }
         Relationships: []
       }
+      product_reviews: {
+        Row: {
+          id: string
+          product_slug: string
+          user_id: string
+          author_name: string
+          rating: number
+          body: string
+          status: "pending" | "approved" | "rejected"
+          created_at: string
+          moderated_at: string | null
+        }
+        Insert: {
+          id?: string
+          product_slug: string
+          user_id: string
+          author_name: string
+          rating: number
+          body: string
+          status?: "pending" | "approved" | "rejected"
+          created_at?: string
+          moderated_at?: string | null
+        }
+        Update: {
+          status?: "pending" | "approved" | "rejected"
+          moderated_at?: string | null
+        }
+        Relationships: [
+          {
+            foreignKeyName: "product_reviews_product_slug_fkey"
+            columns: ["product_slug"]
+            isOneToOne: false
+            referencedRelation: "catalog_products"
+            referencedColumns: ["slug"]
+          }
+        ]
+      }
       orders: {
         Row: { id: string; order_number: number; user_id: string; request_id: string; request_payload: Json; customer: Json; items: Json; subtotal: number; currency: string; payment_method: string; status: string; created_at: string }
         Insert: never

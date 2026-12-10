@@ -13,6 +13,7 @@ import ProductCard from "@/components/ProductCard";
 import ProductCareDetails from "@/components/ProductCareDetails";
 import { getCareTypeLabel, getConcernLabel } from "@/data/productCare";
 import { productImageSrcSet } from "@/data/imageDelivery";
+import CustomerReviews from "@/components/CustomerReviews";
 
 export default function ProductDetail() {
   const { slug } = useParams<{ slug: string }>();
@@ -87,6 +88,7 @@ export default function ProductDetail() {
             </div>
           </div>
           <div id="product-care-guide" className="scroll-mt-28"><ProductCareDetails product={product}/></div>
+          <CustomerReviews key={product.slug} mode="product" productSlug={product.slug}/>
         </div>
       </section>
 
