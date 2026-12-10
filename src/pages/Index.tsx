@@ -8,7 +8,7 @@ import { useLanguage } from "@/i18n";
 import { brandShopUrl, getBrandPhotos, getCatalogBrands } from "@/data/catalogBrands";
 import "./home.css";
 
-const film = "/media/home-film-kling-20261127.mp4";
+const film = "/media/home-film-kling-clean-20261210.mp4";
 const cdn = "https://ecimg.cafe24img.com/pg289b35685386077/vemontes/web/upload/category/editor/";
 const lines = [
   { name: "AXCNE", photo: cdn + "2025/07/17/21b9bd7f9415f530b3762a85c13a0508.png", ids: [59, 94, 95] },
@@ -37,7 +37,7 @@ function Film() {
     return () => document.removeEventListener("visibilitychange", resume);
   }, [autoplay]);
   return <section className="film" aria-label={textFor(language, "Видео магазина", "Store film", "Dükanyň wideosy")}>
-    <video ref={video} className="home-film" src={film} poster="/media/home-film-kling-poster.jpg"
+    <video ref={video} className="home-film" src={film} poster="/media/home-film-kling-clean-poster-20261210.jpg"
       autoPlay={autoplay} muted loop playsInline preload={autoplay ? "auto" : "none"}
       aria-label={textFor(language, "Уход за кожей", "Skincare", "Deri idegi")} />
   </section>;
