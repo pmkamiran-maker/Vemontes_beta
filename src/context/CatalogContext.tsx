@@ -4,6 +4,7 @@ import { isRemoteCatalogImage } from "@/data/catalogImages";
 import { supabase } from "@/integrations/supabase/client";
 import { careForSave, getStaticProductCare, parseProductCare } from "@/data/productCare";
 import type { Json } from "@/integrations/supabase/types";
+import { cleanGalleryUrls } from "@/data/imageGallery";
 
 type CatalogRow = {
   care_details?: Json | null;
@@ -12,6 +13,7 @@ type CatalogRow = {
   product_type?: string | null;
   brand?: string | null;
   image_kind?: string | null;
+  image_gallery?: Json | null;
   slug: string;
   name_tm: string;
   name_ru: string;
@@ -60,6 +62,7 @@ function mapRow(row: CatalogRow): Product {
     descriptionEn: row.description_en,
     category: row.category,
     image: isRemoteCatalogImage(row.image_key) ? row.image_key : (fallback?.image ?? ""),
+    gallery: cleanGalleryUrls(row.image_gallery),
     price: Number(row.price),
     originalPrice: row.original_price === null ? undefined : Number(row.original_price),
     badge: row.badge ?? undefined,
@@ -92,6 +95,7 @@ function toRow(product: Product): CatalogRow {
     availability_en: product.availabilityEn ?? null,
     sort_order: product.sortOrder ?? fallbackProducts.findIndex(candidate => candidate.slug === product.slug),
     image_key: isRemoteCatalogImage(product.image) ? product.image : product.slug,
+    image_gallery: cleanGalleryUrls(product.gallery) as Json,
   };
 }
 

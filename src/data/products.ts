@@ -13,6 +13,7 @@ export interface Product {
   productType?: string;
   brand?: string;
   isFamilyPhoto?: boolean;
+  gallery?: string[];
   slug: string;
   name: string;
   price: number;

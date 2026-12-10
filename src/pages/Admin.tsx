@@ -10,6 +10,7 @@ import { useLanguage } from "@/i18n";
 import ProductCareEditor from "@/components/ProductCareEditor";
 import type { ProductCare } from "@/data/productCare";
 import ReviewModeration from "@/components/ReviewModeration";
+import ProductGalleryEditor from "@/components/ProductGalleryEditor";
 
 const categories: ProductCategory[] = ["skincare", "makeup", "sets"];
 
@@ -81,6 +82,12 @@ export default function Admin() {
 
   const updateText = (slug: string, field: keyof Product) => (event: ChangeEvent<HTMLInputElement | HTMLTextAreaElement | HTMLSelectElement>) => updateDraft(slug, field, event.target.value);
 
+  const updateGallery = (slug: string, gallery: string[]) => {
+    markDirty(slug);
+    setDrafts(current => current.map(product => product.slug === slug ? { ...product, gallery } : product));
+    setSavedSlug(null);
+  };
+
   const updateCare = (slug: string, care: ProductCare) => {
     markDirty(slug);
     setDrafts(current => current.map(product => product.slug === slug ? { ...product, care } : product));
@@ -144,6 +151,7 @@ export default function Admin() {
                   <label className="block text-xs uppercase tracking-[0.14em]">Galdy TM<input value={product.availability ?? ""} onChange={updateText(product.slug, "availability")} className="mt-2 h-11 w-full border border-border bg-background px-3 text-sm" /></label>
                 </div>
               </div>
+              <ProductGalleryEditor product={product} onChange={gallery => updateGallery(product.slug, gallery)} />
               <ProductCareEditor product={product} onChange={care => updateCare(product.slug, care)} />
               <div className="mt-8 flex items-center gap-4"><button type="button" onClick={() => void handleSave(product)} disabled={!!savingSlug} className="inline-flex items-center gap-3 bg-primary px-6 py-3 text-[10px] uppercase tracking-[0.15em] text-primary-foreground disabled:opacity-50"><Save className="h-4 w-4" />{savingSlug === product.slug ? "Сохраняем..." : "Сохранить товар"}</button>{savedSlug === product.slug && <span role="status" className="text-sm text-muted-foreground">Сохранено</span>}</div>
             </article>

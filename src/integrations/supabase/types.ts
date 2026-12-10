@@ -92,6 +92,7 @@ export type Database = {
       }
       catalog_products: {
         Row: {
+          image_gallery: Json
           care_details: Json | null
           price_needs_review: boolean
           source_price_usd: number | null
@@ -119,6 +120,7 @@ export type Database = {
           updated_at: string
         }
         Insert: {
+          image_gallery?: Json
           care_details?: Json | null
           price_needs_review?: boolean
           source_price_usd?: number | null
@@ -146,6 +148,7 @@ export type Database = {
           updated_at?: string
         }
         Update: {
+          image_gallery?: Json
           care_details?: Json | null
           price_needs_review?: boolean
           source_price_usd?: number | null
