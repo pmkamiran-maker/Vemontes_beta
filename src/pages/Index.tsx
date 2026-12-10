@@ -23,10 +23,23 @@ const copy = {
 function Film() {
   const video = useRef<HTMLVideoElement>(null);
   const { language } = useLanguage();
-  const [autoplay] = useState(() => !matchMedia("(prefers-reduced-motion: reduce)").matches);
+  const [autoplay] = useState(() => !matchMedia("(prefers-reduced-motion: reduce)").matches && !(navigator as Navigator & { connection?: { saveData?: boolean } }).connection?.saveData);
+  const [loadVideo, setLoadVideo] = useState(false);
   useEffect(() => {
     const element = video.current;
     if (!element || !autoplay) return;
+    if ("IntersectionObserver" in window) {
+      const observer = new IntersectionObserver(entries => {
+        if (entries.some(entry => entry.isIntersecting)) { setLoadVideo(true); observer.disconnect(); }
+      }, { rootMargin: "100px" });
+      observer.observe(element);
+      return () => observer.disconnect();
+    }
+    setLoadVideo(true);
+  }, [autoplay]);
+  useEffect(() => {
+    const element = video.current;
+    if (!element || !autoplay || !loadVideo) return;
     element.muted = true;
     element.defaultMuted = true;
     const resume = () => {
@@ -35,11 +48,12 @@ function Film() {
     resume();
     document.addEventListener("visibilitychange", resume);
     return () => document.removeEventListener("visibilitychange", resume);
-  }, [autoplay]);
+  }, [autoplay, loadVideo]);
   return <section className="film" aria-label={textFor(language, "Видео магазина", "Store film", "Dükanyň wideosy")}>
-    <video ref={video} className="home-film" src={film} poster="/media/home-film-kling-clean-poster-20261210.jpg"
-      autoPlay={autoplay} muted loop playsInline preload={autoplay ? "auto" : "none"}
+    <video ref={video} className="home-film" src={loadVideo ? film : undefined} poster="/media/home-film-kling-clean-poster-20261210.jpg"
+      autoPlay={loadVideo && autoplay} muted loop playsInline preload="none"
       aria-label={textFor(language, "Уход за кожей", "Skincare", "Deri idegi")} />
+    {!autoplay && <button type="button" className="film-play" onClick={() => { setLoadVideo(true); void video.current?.play(); }}><Play size={18}/> {textFor(language, "Смотреть видео", "Play video", "Wideony gör")}</button>}
   </section>;
 }
 
@@ -75,7 +89,7 @@ export default function Index() {
   }, [paused]);
   const find = (ids: number[]) => ids.flatMap(id => products.find(p => p.slug.endsWith("-" + id)) ?? []);
   const tile = (p: Product) => <Link key={p.slug} to={"/product/" + p.slug} className="home-tile">
-    <img src={p.image} loading="lazy" alt={getProductName(p, language)}/><strong>{getProductName(p, language)}</strong><span>{priceLabel(p, language)}</span>
+    <img src={p.image} loading="lazy" decoding="async" fetchPriority="low" alt={getProductName(p, language)}/><strong>{getProductName(p, language)}</strong><span>{priceLabel(p, language)}</span>
   </Link>;
   return <div className="vem-home">
     <Film/>
@@ -88,7 +102,7 @@ export default function Index() {
             <div className="home-brand-banner" data-brand={brand.key}>
               <span className="home-brand-mark">{brand.name}</span>
               <div className="home-brand-photos" data-count={photos.length}>
-                {photos.map(product => <img key={product.slug} src={product.image} alt="" loading="lazy"
+                {photos.map(product => <img key={product.slug} src={product.image} alt="" loading="lazy" decoding="async" fetchPriority="low"
                   onError={event => { event.currentTarget.hidden = true; }} />)}
               </div>
             </div>
@@ -114,6 +128,6 @@ export default function Index() {
       onWheel={() => { lastInteraction.current = Date.now(); }}>
       {find([116,97,94,61,1,95,83,93]).map(tile)}
     </div></section>
-    {lines.map(line => <section className="home-line" key={line.name}><img className="line-banner" src={line.photo} alt={line.name} loading="lazy"/><div className="line-detail"><h2>{line.name}</h2><div className="line-products">{find(line.ids).map(tile)}</div><Link to="/shop">{labels[5]}</Link></div></section>)}
+    {lines.map(line => <section className="home-line" key={line.name}><img className="line-banner" src={line.photo} alt={line.name} loading="lazy" decoding="async" fetchPriority="low"/><div className="line-detail"><h2>{line.name}</h2><div className="line-products">{find(line.ids).map(tile)}</div><Link to="/shop">{labels[5]}</Link></div></section>)}
   </div>;
 }

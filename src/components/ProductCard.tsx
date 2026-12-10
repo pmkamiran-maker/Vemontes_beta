@@ -16,6 +16,8 @@ export default function ProductCard({ product }: { product: Product; index?: num
           alt={getProductName(product, language)}
           className="h-full w-full bg-white object-contain transition-transform duration-700 ease-out group-hover:scale-[1.035]"
           loading="lazy"
+          decoding="async"
+          fetchPriority="low"
         />
         {(product.isFamilyPhoto || product.imageKind === "pending") && (
           <span className="absolute bottom-3 left-3 bg-white/95 px-2 py-1 text-xs text-foreground">
