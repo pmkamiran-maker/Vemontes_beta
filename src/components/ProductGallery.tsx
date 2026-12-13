@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState } from "react";
 import { ChevronLeft, ChevronRight, Expand, X } from "lucide-react";
 import { getProductImages } from "@/data/imageGallery";
+import { getInstagramGalleryCaption } from "@/data/instagramGallery";
 import { productImageSrcSet } from "@/data/imageDelivery";
 import { getProductName, type Product } from "@/data/products";
 import { textFor } from "@/lib/commerce";
@@ -15,6 +16,7 @@ export default function ProductGallery({ product }: { product: Product }) {
   const name = getProductName(product, language);
   const count = photos.length;
   const current = photos[Math.min(index, Math.max(count - 1, 0))] || "/placeholder.svg";
+  const caption = getInstagramGalleryCaption(current, name, language);
   const move = (difference: number) => setIndex(i => (i + difference + count) % count);
   const label = (ru: string, en: string, tm: string) => textFor(language, ru, en, tm);
   useEffect(() => {
@@ -67,6 +69,7 @@ export default function ProductGallery({ product }: { product: Product }) {
         </span>
       </>}
     </div>
+    {caption && <p className="mt-3 text-sm leading-relaxed text-muted-foreground" aria-live="polite">{caption}</p>}
     {count > 1 && <div className="mt-3 flex max-w-full gap-2 overflow-x-auto pb-2" role="group" aria-label={label("Все фотографии", "All photos", "Ähli suratlar")}>
       {photos.map((photo, i) => <button key={photo} type="button" onClick={() => setIndex(i)} aria-pressed={i === index}
         aria-label={label("Фото", "Photo", "Surat") + " " + (i + 1)}
@@ -82,7 +85,10 @@ export default function ProductGallery({ product }: { product: Product }) {
         onClick={() => setZoom(false)} aria-label={label("Закрыть", "Close", "Ýapmak")}><X /></button>
       {count > 1 && <button type="button" className="absolute left-3 top-1/2 grid h-12 w-12 -translate-y-1/2 place-items-center border border-white/40"
         onClick={event => {event.stopPropagation(); move(-1);}} aria-label={label("Предыдущее фото", "Previous photo", "Öňki surat")}><ChevronLeft /></button>}
-      <img src={current} alt={name} className="max-h-[86vh] max-w-[88vw] object-contain" onClick={event => event.stopPropagation()} />
+      <figure className="flex max-h-[90vh] max-w-[88vw] flex-col items-center gap-3" onClick={event => event.stopPropagation()}>
+        <img src={current} alt={name} className="min-h-0 max-h-[86vh] max-w-full object-contain" />
+        {caption && <figcaption className="max-w-2xl shrink-0 text-center text-sm leading-relaxed" aria-live="polite">{caption}</figcaption>}
+      </figure>
       {count > 1 && <button type="button" className="absolute right-3 top-1/2 grid h-12 w-12 -translate-y-1/2 place-items-center border border-white/40"
         onClick={event => {event.stopPropagation(); move(1);}} aria-label={label("Следующее фото", "Next photo", "Indiki surat")}><ChevronRight /></button>}
     </div>}

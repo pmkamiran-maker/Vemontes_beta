@@ -1,0 +1,335 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-13",
+  "profile": "https://www.instagram.com/vemontes_ashgabat/",
+  "retrieval": "TinyFish public profile and individual post extraction",
+  "public_posts_reviewed": 24,
+  "access_limit": "The public profile grid reached an Instagram sign-in wall. Coverage is limited to the 24 accessible posts; it is not a review of the complete account.",
+  "counts": {
+    "catalog_products": 135,
+    "descriptions_updated": 11,
+    "cards_with_new_photos": 9,
+    "new_unique_photos": 10,
+    "new_photo_assignments": 16,
+    "duplicate_gallery_entries_removed": 11
+  },
+  "assets": [
+    {
+      "path": "/media/instagram/De2fSc9uoRx-01.jpg",
+      "sha256": "2f233ca94d01500adcb1f019b8b3029a67ac9abe6719c71da365942e11b11a92",
+      "bytes": 160372,
+      "width": 1440,
+      "height": 1732,
+      "source_post": "https://www.instagram.com/vemontes_ashgabat/p/De2fSc9uoRx/",
+      "group_photo": true
+    },
+    {
+      "path": "/media/instagram/Den7hdhIgD4-01.jpg",
+      "sha256": "318affd537225228bf3dd8bafdc865c645f5786fd306fb970e5014859b9ed378",
+      "bytes": 48962,
+      "width": 1440,
+      "height": 1464,
+      "source_post": "https://www.instagram.com/vemontes_ashgabat/p/Den7hdhIgD4/",
+      "group_photo": false
+    },
+    {
+      "path": "/media/instagram/DeujhsFEVQL-02.jpg",
+      "sha256": "2ccbb2923b39fd3b1532c9a75fe2cf46981add5e290f249b102d12eedbe807b8",
+      "bytes": 55354,
+      "width": 1440,
+      "height": 1440,
+      "source_post": "https://www.instagram.com/vemontes_ashgabat/p/DeujhsFEVQL/",
+      "group_photo": false
+    },
+    {
+      "path": "/media/instagram/Df0WuaWkXFx-01.jpg",
+      "sha256": "0d07744fc0e02a30c9fc868d3c1877856fb898aa76b2494a9020610e626ed7e8",
+      "bytes": 94786,
+      "width": 1440,
+      "height": 1440,
+      "source_post": "https://www.instagram.com/vemontes_ashgabat/p/Df0WuaWkXFx/",
+      "group_photo": false
+    },
+    {
+      "path": "/media/instagram/Df0WuaWkXFx-02.jpg",
+      "sha256": "cb76910ebf15fd59ff1073f435cf8594682f7bce25aef2b311b12011b0ea8df6",
+      "bytes": 102644,
+      "width": 1440,
+      "height": 1440,
+      "source_post": "https://www.instagram.com/vemontes_ashgabat/p/Df0WuaWkXFx/",
+      "group_photo": true
+    },
+    {
+      "path": "/media/instagram/Df0WudokXmW-01.jpg",
+      "sha256": "991996c0f3b008586c306dedd4cfdaddf8a3af57976112a853d17c3b6b96c2ed",
+      "bytes": 48859,
+      "width": 1440,
+      "height": 1921,
+      "source_post": "https://www.instagram.com/vemontes_ashgabat/p/Df0WudokXmW/",
+      "group_photo": false
+    },
+    {
+      "path": "/media/instagram/Df0WudokXmW-02.jpg",
+      "sha256": "e1fe7799d33c285e2f4cc42b7824908b49733bbfc5c2387276931f4613b4ad9c",
+      "bytes": 127735,
+      "width": 1440,
+      "height": 1922,
+      "source_post": "https://www.instagram.com/vemontes_ashgabat/p/Df0WudokXmW/",
+      "group_photo": false
+    },
+    {
+      "path": "/media/instagram/Df0WyA6EQBe-01.jpg",
+      "sha256": "dc6a13c7d82603c6e5eec7595a23bff838c6cc87502da8c327d20458a6acb700",
+      "bytes": 97995,
+      "width": 1440,
+      "height": 1440,
+      "source_post": "https://www.instagram.com/vemontes_ashgabat/p/Df0WyA6EQBe/",
+      "group_photo": false
+    },
+    {
+      "path": "/media/instagram/Df0WyA6EQBe-02.jpg",
+      "sha256": "bcd5991f8101fc401d95b677a675886b2fd25f5166c240756f369f471179bcdc",
+      "bytes": 54053,
+      "width": 1440,
+      "height": 1440,
+      "source_post": "https://www.instagram.com/vemontes_ashgabat/p/Df0WyA6EQBe/",
+      "group_photo": false
+    },
+    {
+      "path": "/media/instagram/Df5tTjoICDW-cover.jpg",
+      "sha256": "71af94e5a13845bf3d8ea1e4cd4997e81dbda3f2eb4838731697c37bd18c5e96",
+      "bytes": 35945,
+      "width": 361,
+      "height": 640,
+      "source_post": "https://www.instagram.com/vemontes_ashgabat/reel/Df5tTjoICDW/",
+      "group_photo": false
+    }
+  ],
+  "products": [
+    {
+      "slug": "imported-axcne-ampoule-kit-1",
+      "name_ru": "Набор AXCNE Ampoule Kit",
+      "source_posts": [
+        "https://www.instagram.com/vemontes_ashgabat/p/Den7hdhIgD4/"
+      ],
+      "official_sources": [
+        "https://en.vemontes.com/product/axcne-booster-ampoule-kit-1st-2nd-3ml10ea/230/category/23/display/1/"
+      ],
+      "gallery": [
+        "/media/instagram/Den7hdhIgD4-01.jpg"
+      ],
+      "photo_count_including_main": 2,
+      "description_ru": "Двухэтапный набор AXCNE Booster Ampoule Kit для профессионального ухода за кожей с несовершенствами. Ампула AC Spot Care предназначена для ухода за участками с жирным блеском и несовершенствами, а Skin Condition Care — для увлажнения и комфорта. Объём каждой ампулы — 3 мл; порядок применения определяет специалист.",
+      "description_en": "AXCNE Booster Ampoule Kit is a two-step set for professional care of blemish-prone skin. AC Spot Care targets areas with oily shine and blemishes, while Skin Condition Care provides moisture and comfort. Each ampoule contains 3 ml; a skincare professional selects the application sequence.",
+      "description_tm": "AXCNE Booster Ampoule Kit — kemçiliklere ýykgyn edýän deri üçin iki tapgyrly hünärmen ideg toplumy. AC Spot Care ýagly ýalpyldy we kemçilik bolan ýerleriň idegine, Skin Condition Care bolsa çyglandyrmaga we rahatlyk bermäge niýetlenýär. Her ampulanyň göwrümi 3 ml; ulanyş tertibini hünärmen kesgitleýär.",
+      "match_review": "Новый крупный кадр двух ампул без коробки; композиция отличается от основной фотографии набора."
+    },
+    {
+      "slug": "imported-orthomin-c-lumergy-4",
+      "name_ru": "Ампула Orthomin C Lumergy",
+      "source_posts": [
+        "https://www.instagram.com/vemontes_ashgabat/p/Df0WudokXmW/"
+      ],
+      "official_sources": [
+        "https://vemontes.com/product/오쏘민-c-루머지-앰플/314/category/127/display/1/"
+      ],
+      "gallery": [
+        "/media/instagram/Df0WudokXmW-01.jpg",
+        "/media/instagram/Df0WudokXmW-02.jpg"
+      ],
+      "photo_count_including_main": 3,
+      "description_ru": "Концентрированная ампула Orthomin C Lumergy с витаминами C и E для ухода за тусклым, неровным тоном. Помогает придать коже более гладкий, свежий и сияющий вид. Объём — 15 мл.",
+      "description_en": "Orthomin C Lumergy is a concentrated ampoule with vitamins C and E for dull, uneven-looking skin tone. It helps the complexion look smoother, fresher and more radiant. Size: 15 ml.",
+      "description_tm": "Orthomin C Lumergy — öçügsi we deň däl reňkli deri üçin C we E witaminli konsentrirlenen ampula. Derini has ýylmanak, täze we öwüşginli görkezmäge kömek edýär. Göwrümi — 15 ml.",
+      "match_review": "Два новых кадра: флакон на геометрическом фоне и иллюстрация текстуры. Это не повтор основной фотографии флакона на белом фоне."
+    },
+    {
+      "slug": "imported-axcne-porex-29",
+      "name_ru": "Средство для очищения пор AXCNE Porex",
+      "source_posts": [
+        "https://www.instagram.com/vemontes_ashgabat/p/Den7PHVIXsT/"
+      ],
+      "official_sources": [
+        "https://www.vemontes.com/product/%EC%95%85%EC%8B%A0-%EB%B6%80%EC%8A%A4%ED%84%B0-%ED%8F%AC%EB%A0%89%EC%8A%A4-250ml/324/category/137/display/1/"
+      ],
+      "gallery": [],
+      "photo_count_including_main": 1,
+      "description_ru": "Очищающий гель AXCNE Booster Porex для жирной кожи, склонной к несовершенствам. Помогает удалить излишки себума и загрязнения с поверхности кожи и в области пор, оставляя ощущение свежести и гладкости. Объём — 250 мл.",
+      "description_en": "AXCNE Booster Porex is a cleansing gel for oily, blemish-prone skin. It helps remove excess sebum and impurities from the skin's surface and pore area, leaving skin feeling fresh and smooth. Size: 250 ml.",
+      "description_tm": "AXCNE Booster Porex — ýagly we kemçiliklere ýykgyn edýän deri üçin arassalaýjy gel. Deriniň üstündäki we gözenekleriniň töweregindäki artykmaç ýagy hem hapalary aýyrmaga kömek edip, täzelik we ýylmanaklyk duýgusyny berýär. Göwrümi — 250 ml.",
+      "match_review": "Тот же флакон с дозатором и круглый фон с пузырьками, лишь немного другое кадрирование и кодирование. Не добавлять второй раз."
+    },
+    {
+      "slug": "imported-axcne-cream-59",
+      "name_ru": "Балансирующий AXCNE Cream",
+      "source_posts": [
+        "https://www.instagram.com/vemontes_ashgabat/reel/Df5tLyMIsfy/",
+        "https://www.instagram.com/vemontes_ashgabat/p/De2fSc9uoRx/"
+      ],
+      "official_sources": [
+        "https://vemontes.com/product/악신-부스터-크림-25ml-50ml/284/"
+      ],
+      "gallery": [
+        "/media/instagram/De2fSc9uoRx-01.jpg"
+      ],
+      "photo_count_including_main": 2,
+      "description_ru": "Балансирующий крем AXCNE Booster Cream для жирной кожи, склонной к несовершенствам. Помогает поддерживать защитный барьер, баланс влаги и себума и комфорт кожи. Используйте на завершающем этапе ухода после сыворотки.",
+      "description_en": "AXCNE Booster Cream is a balancing cream for oily, blemish-prone skin. It helps support the skin barrier, moisture and sebum balance, and everyday skin comfort. Apply at the final cream step after serum.",
+      "description_tm": "AXCNE Booster Cream — ýagly we kemçiliklere ýykgyn edýän deri üçin deňagramlylyk kremi. Deriniň gorag gatlagyny, çyglylyk bilen deriniň ýagynyň deňagramlylygyny we rahatlygy goldamaga kömek edýär. Serumdan soň, idegiň soňky krem tapgyrynda çalyň.",
+      "match_review": "Новая групповая сцена с товарами. Нужна подпись о фото линейки, чтобы не обещать весь набор в комплекте."
+    },
+    {
+      "slug": "imported-collamelt-mask-10-sht-97",
+      "name_ru": "Гидрогелевая Collamelt Mask · 10 шт.",
+      "source_posts": [
+        "https://www.instagram.com/vemontes_ashgabat/p/Df0WyA6EQBe/",
+        "https://www.instagram.com/vemontes_ashgabat/p/DeujhsFEVQL/",
+        "https://www.instagram.com/vemontes_ashgabat/reel/DeujQj5Rtvh/"
+      ],
+      "official_sources": [
+        "https://vemontes.com/product/블프-55선착순-50개-콜라멜-마스크-5매입-마스크-1매·필름-패드-2매-증정/24/category/125/display/1/"
+      ],
+      "gallery": [
+        "/media/instagram/Df0WyA6EQBe-01.jpg",
+        "/media/instagram/Df0WyA6EQBe-02.jpg",
+        "/media/instagram/DeujhsFEVQL-02.jpg"
+      ],
+      "photo_count_including_main": 4,
+      "description_ru": "Гидрогелевая маска Collamelt с коллагеном и пантенолом для увлажняющего ухода. Плотно прилегает к лицу, помогает смягчить кожу и придать ей более гладкий, упругий и сияющий вид. В упаковке 10 масок.",
+      "description_en": "Collamelt is a hydrogel mask with collagen and panthenol for moisturizing care. It fits closely to the face, helping soften skin and leave it looking smoother, supple and radiant. Pack of 10 masks.",
+      "description_tm": "Collamelt — çyglandyryjy ideg üçin kollagenli we pantenolly gidrogel maskasy. Ýüze ýakyn ýapyşyp, derini ýumşatmaga we has ýylmanak, çeýe hem öwüşginli görkezmäge kömek edýär. Gaplamada 10 maska bar.",
+      "match_review": "Три самостоятельных новых кадра маски: применение, отдельное саше и гидрогель в руках. Не дублируют фото упаковки10шт."
+    },
+    {
+      "slug": "imported-collamelt-mask-5-sht-98",
+      "name_ru": "Гидрогелевая Collamelt Mask · 5 шт.",
+      "source_posts": [
+        "https://www.instagram.com/vemontes_ashgabat/p/Df0WyA6EQBe/",
+        "https://www.instagram.com/vemontes_ashgabat/p/DeujhsFEVQL/",
+        "https://www.instagram.com/vemontes_ashgabat/reel/DeujQj5Rtvh/"
+      ],
+      "official_sources": [
+        "https://vemontes.com/product/블프-55선착순-50개-콜라멜-마스크-5매입-마스크-1매·필름-패드-2매-증정/24/category/125/display/1/"
+      ],
+      "gallery": [
+        "/media/instagram/Df0WyA6EQBe-01.jpg",
+        "/media/instagram/Df0WyA6EQBe-02.jpg",
+        "/media/instagram/DeujhsFEVQL-02.jpg"
+      ],
+      "photo_count_including_main": 4,
+      "description_ru": "Гидрогелевая маска Collamelt с коллагеном и пантенолом для увлажняющего ухода. Плотно прилегает к лицу, помогает смягчить кожу и придать ей более гладкий, упругий и сияющий вид. В упаковке 5 масок.",
+      "description_en": "Collamelt is a hydrogel mask with collagen and panthenol for moisturizing care. It fits closely to the face, helping soften skin and leave it looking smoother, supple and radiant. Pack of 5 masks.",
+      "description_tm": "Collamelt — çyglandyryjy ideg üçin kollagenli we pantenolly gidrogel maskasy. Ýüze ýakyn ýapyşyp, derini ýumşatmaga we has ýylmanak, çeýe hem öwüşginli görkezmäge kömek edýär. Gaplamada 5 maska bar.",
+      "match_review": "Те же три кадра подходят общей взрослой маске, но не дублируют фото комплектации5шт."
+    },
+    {
+      "slug": "imported-hyonic-film-mist-108",
+      "name_ru": "Увлажняющий Hyonic Film Mist",
+      "source_posts": [
+        "https://www.instagram.com/vemontes_ashgabat/p/De2dsb1RJhH/",
+        "https://www.instagram.com/vemontes_ashgabat/p/De2fSc9uoRx/"
+      ],
+      "official_sources": [
+        "https://vemontes.com/product/detail.html?product_no=317"
+      ],
+      "gallery": [
+        "/media/instagram/De2fSc9uoRx-01.jpg"
+      ],
+      "photo_count_including_main": 2,
+      "description_ru": "Увлажняющий мист Hyonic Film Mist для свежести и комфорта в течение дня. Формула с PHA, комплексом из 17 аминокислот, бетаином и ксилитолом помогает удерживать влагу и смягчать текстуру кожи. Лёгкое распыление создаёт тонкий увлажняющий слой; мист можно наносить поверх макияжа.",
+      "description_en": "Hyonic Film Mist refreshes and moisturizes skin throughout the day. Its formula with PHA, a 17-amino-acid complex, betaine and xylitol helps retain moisture and soften skin texture. The fine spray forms a light moisturizing layer and can be used over makeup.",
+      "description_tm": "Hyonic Film Mist günüň dowamynda derini täzelemek we rahatlandyrmak üçin çyglandyryjy mistdir. PHA, 17 aminokislotadan ybarat toplum, betain we ksilitol saklaýan formulasy çyglylygy saklamaga we deriniň üstüni ýumşatmaga kömek edýär. Maýda pürkülýän mist ýuka çyglandyryjy gatlak döredýär; makiýažyň üstünden hem ulanylyp bilner.",
+      "match_review": "Новая групповая сцена с присутствующим Hyonic Film Mist; не дублирует одиночный спрей. Подписать как фото линейки."
+    },
+    {
+      "slug": "imported-axcne-surfynex-gel-111",
+      "name_ru": "Пилинг-гель AXCNE Surfynex",
+      "source_posts": [
+        "https://www.instagram.com/vemontes_ashgabat/p/Df0WuaWkXFx/"
+      ],
+      "official_sources": [
+        "https://www.vemontes.com/line/axcne.html",
+        "https://www.vemontes.com/product/%EC%A0%84%EB%AC%B8%EA%B0%80%EC%9A%A9-%EC%95%85%EC%8B%A0-%EB%B6%80%EC%8A%A4%ED%84%B0-%EC%84%9C%ED%94%BC%EB%84%A5%EC%8A%A4-1%EC%A0%9C2%EC%A0%9C/328/category/137/display/1/"
+      ],
+      "gallery": [
+        "/media/instagram/Df0WuaWkXFx-02.jpg",
+        "/media/instagram/Df0WuaWkXFx-01.jpg"
+      ],
+      "photo_count_including_main": 3,
+      "description_ru": "Пилинг-гель первой фазы энзимной системы AXCNE Booster Surfynex. Предназначен для профессионального ухода за неровной текстурой кожи, ороговевшими клетками и порами. Используется по протоколу производителя с учётом состояния кожи.",
+      "description_en": "AXCNE Booster Surfynex Balancing Gel is the first phase of an enzyme peeling system. It is designed for professional care of uneven skin texture, surface buildup and pores. Use follows the manufacturer's protocol and the condition of the skin.",
+      "description_tm": "AXCNE Booster Surfynex Balancing Gel — fermentli piling ulgamynyň birinji tapgyry. Deriniň deň däl üstüni tekizlemek, öli öýjüklerini aýyrmak we gözenekleriniň idegi üçin hünärmen tarapyndan ulanylýar. Ulanylyşy deriniň ýagdaýyna we öndürijiniň düzgünine laýyk kesgitlenýär.",
+      "match_review": "Новые фото системы на подносе и нанесения. Фото двух компонентов подписать как фото системы."
+    },
+    {
+      "slug": "imported-axcne-surfynex-activator-112",
+      "name_ru": "Активатор AXCNE Surfynex",
+      "source_posts": [
+        "https://www.instagram.com/vemontes_ashgabat/p/Df0WuaWkXFx/"
+      ],
+      "official_sources": [
+        "https://www.vemontes.com/line/axcne.html",
+        "https://www.vemontes.com/product/%EC%A0%84%EB%AC%B8%EA%B0%80%EC%9A%A9-%EC%95%85%EC%8B%A0-%EB%B6%80%EC%8A%A4%ED%84%B0-%EC%84%9C%ED%94%BC%EB%84%A5%EC%8A%A4-1%EC%A0%9C2%EC%A0%9C/328/category/137/display/1/"
+      ],
+      "gallery": [
+        "/media/instagram/Df0WuaWkXFx-02.jpg",
+        "/media/instagram/Df0WuaWkXFx-01.jpg"
+      ],
+      "photo_count_including_main": 3,
+      "description_ru": "Активирующий компонент второй фазы энзимной системы AXCNE Booster Surfynex. Используется с совместимым балансирующим гелем для профессионального отшелушивающего ухода и более гладкой текстуры кожи. Специалист подбирает применение по протоколу производителя.",
+      "description_en": "AXCNE Booster Surfynex Activator is the second-phase component of an enzyme peeling system. It is used with the matching balancing gel for professional exfoliation and smoother-looking skin texture. A skincare professional follows the manufacturer's protocol.",
+      "description_tm": "AXCNE Booster Surfynex Activator — fermentli piling ulgamynyň ikinji tapgyrynyň işjeňleşdiriji serişdesi. Öli öýjükleri aýyrmak we deriniň üstüni has ýylmanak görkezmek üçin degişli deňagramlylyk beriji gel bilen hünärmen tarapyndan ulanylýar. Ulanylyşy öndürijiniň düzgünine laýyk kesgitlenýär.",
+      "match_review": "Новые фото системы на подносе и нанесения. Фото двух компонентов не должно означать включение геля в комплект активатора."
+    },
+    {
+      "slug": "imported-physun-guard-116",
+      "name_ru": "Солнцезащитный Physun Guard",
+      "source_posts": [
+        "https://www.instagram.com/vemontes_ashgabat/reel/Df5tTjoICDW/"
+      ],
+      "official_sources": [
+        "https://vemontes.com/product/파이썬-가드-15ml-50ml/27/category/125/display/1/"
+      ],
+      "gallery": [
+        "/media/instagram/Df5tTjoICDW-cover.jpg"
+      ],
+      "photo_count_including_main": 2,
+      "description_ru": "Солнцезащитный крем Physun Guard с лёгкой водной текстурой. Помогает защищать кожу от ультрафиолета, поддерживать увлажнение и уменьшать жирный блеск, оставляя гладкий матовый финиш. Подходит для завершающего этапа дневного ухода перед макияжем.",
+      "description_en": "Physun Guard is a sunscreen with a light, watery texture. It helps protect skin from UV exposure, maintain moisture and reduce oily shine, leaving a smooth matte finish. Use it as the final step of daytime skincare before makeup.",
+      "description_tm": "Physun Guard — ýeňil, suwly teksturaly gün kremi. Derini ultramelewşe şöhlelerden goramaga, çyglylygy saklamaga we ýagly ýalpyldyny azaltmaga kömek edip, ýylmanak mat görnüş berýär. Gündizki idegiň soňky tapgyrynda, makiýaždan öň ulanylýar.",
+      "match_review": "Новая обложка Reel с товаром в руках на фоне цветов. Качество361×640; это самостоятельный кадр, не дубликат основной фотографии."
+    },
+    {
+      "slug": "imported-axcne-solavid-117",
+      "name_ru": "Солнцезащитный AXCNE Solavid",
+      "source_posts": [
+        "https://www.instagram.com/vemontes_ashgabat/p/Den7WI2I8U2/"
+      ],
+      "official_sources": [
+        "https://vemontes.com/product/new-악신-부스터-솔라비드-50ml/326/"
+      ],
+      "gallery": [],
+      "photo_count_including_main": 1,
+      "description_ru": "Солнцезащитный крем-праймер AXCNE Booster Solavid SPF 50+ PA++++ для жирной кожи, склонной к несовершенствам. Лёгкая гелевая текстура помогает уменьшить жирный блеск и визуально сгладить кожу перед макияжем, оставляя комфортный матовый финиш. Объём — 50 мл.",
+      "description_en": "AXCNE Booster Solavid SPF 50+ PA++++ is a sunscreen primer for oily, blemish-prone skin. Its light gel texture helps reduce oily shine and smooth the look of skin before makeup, leaving a comfortable matte finish. Size: 50 ml.",
+      "description_tm": "AXCNE Booster Solavid SPF 50+ PA++++ — ýagly we kemçiliklere ýykgyn edýän deri üçin gün goraýjy krem-praýmer. Ýeňil gel teksturasy ýagly ýalpyldyny azaltmaga we makiýaždan öň derini has ýylmanak görkezmäge kömek edip, rahat mat görnüş berýär. Göwrümi — 50 ml.",
+      "match_review": "Та же фронтальная фотография тюбика на фоне мазка. Отличаются размер, кодирование и небольшое кадрирование; повтор не добавлять."
+    }
+  ],
+  "held": [
+    {
+      "source_post": "https://www.instagram.com/vemontes_ashgabat/p/Df0WzucEVPS/",
+      "reason": "Glow Pot MAX Mirror/White are 25 ml BB cream tubes. Existing Glow Pot catalog cards are cushions, refills or cushion samples; they are not the same format and were not changed."
+    },
+    {
+      "source_post": "https://www.instagram.com/vemontes_ashgabat/p/De2fSc9uoRx/",
+      "catalog_candidate": "imported-veloof-super-varriel-63",
+      "reason": "Instagram SUPER VABBEL CREAM and catalog VELOOF SUPER VARRIEL have different names. An identical formulation/version is not established."
+    },
+    {
+      "source_post": "https://www.instagram.com/vemontes_ashgabat/p/De2fSc9uoRx/",
+      "catalog_candidate": "imported-exogar-traser-mask-101",
+      "reason": "Instagram EXOSOME PREMIUM DERMA MASK and catalog PREMIUM TRASER MASK are both 30 g but show different variant names. A renamed identical version is not established."
+    }
+  ]
+}

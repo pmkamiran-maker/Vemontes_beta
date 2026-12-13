@@ -88,7 +88,7 @@
       "verification": "partial",
       "locales": {
         "ru": {
-          "description": "Двухэтапный набор AXCNE для профессионального ухода за проблемной кожей. Отличается от готовой бустер-ампулы.",
+          "description": "Двухэтапный набор AXCNE Booster Ampoule Kit для профессионального ухода за кожей с несовершенствами. Ампула AC Spot Care предназначена для ухода за участками с жирным блеском и несовершенствами, а Skin Condition Care — для увлажнения и комфорта. Объём каждой ампулы — 3 мл; порядок применения определяет специалист.",
           "benefits": [
             "Уход за кожей с несовершенствами",
             "Поэтапная салонная процедура"
@@ -102,7 +102,7 @@
           ]
         },
         "en": {
-          "description": "A two-step AXCNE kit for professional blemish care. It differs from the ready-to-use booster ampoule.",
+          "description": "AXCNE Booster Ampoule Kit is a two-step set for professional care of blemish-prone skin. AC Spot Care targets areas with oily shine and blemishes, while Skin Condition Care provides moisture and comfort. Each ampoule contains 3 ml; a skincare professional selects the application sequence.",
           "benefits": [
             "Blemish-prone skin care",
             "Staged salon treatment"
@@ -116,7 +116,7 @@
           ]
         },
         "tm": {
-          "description": "Meseleli deri üçin iki tapgyrly professional AXCNE toplumy. Taýýar buşter ampulasyndan tapawutlanýar.",
+          "description": "AXCNE Booster Ampoule Kit — kemçiliklere ýykgyn edýän deri üçin iki tapgyrly hünärmen ideg toplumy. AC Spot Care ýagly ýalpyldy we kemçilik bolan ýerleriň idegine, Skin Condition Care bolsa çyglandyrmaga we rahatlyk bermäge niýetlenýär. Her ampulanyň göwrümi 3 ml; ulanyş tertibini hünärmen kesgitleýär.",
           "benefits": [
             "Kemçiliklere ýykgyn edýän deriniň idegi",
             "Tapgyrly salon idegi"
@@ -138,6 +138,10 @@
         {
           "url": "https://www.vemontes.com/line/axcne.html",
           "title": "VEMONTES — AXCNE line"
+        },
+        {
+          "url": "https://www.instagram.com/vemontes_ashgabat/p/Den7hdhIgD4/",
+          "title": "VEMONTES Ashgabat — Instagram"
         }
       ]
     }
@@ -226,7 +230,7 @@
       "verification": "verified",
       "locales": {
         "ru": {
-          "description": "Концентрированная ампула с витамином C для тусклого, неровного тона. Вводите в уход постепенно, следуя инструкции на упаковке.",
+          "description": "Концентрированная ампула Orthomin C Lumergy с витаминами C и E для ухода за тусклым, неровным тоном. Помогает придать коже более гладкий, свежий и сияющий вид. Объём — 15 мл.",
           "benefits": [
             "Уход за сиянием",
             "Более ровный вид тона"
@@ -241,7 +245,7 @@
           ]
         },
         "en": {
-          "description": "A concentrated vitamin C ampoule for dull, uneven-looking tone. Introduce it gradually.",
+          "description": "Orthomin C Lumergy is a concentrated ampoule with vitamins C and E for dull, uneven-looking skin tone. It helps the complexion look smoother, fresher and more radiant. Size: 15 ml.",
           "benefits": [
             "Radiance care",
             "More even-looking tone"
@@ -256,7 +260,7 @@
           ]
         },
         "tm": {
-          "description": "Öçügsi we deň däl reňkli deri üçin konsentrirlenen C witaminli ampula. Kem-kemden ulanyp başlaň.",
+          "description": "Orthomin C Lumergy — öçügsi we deň däl reňkli deri üçin C we E witaminli konsentrirlenen ampula. Derini has ýylmanak, täze we öwüşginli görkezmäge kömek edýär. Göwrümi — 15 ml.",
           "benefits": [
             "Ýaldyrawuklyk idegi",
             "Reňkiň deň görünmegi"
@@ -283,6 +287,10 @@
         {
           "url": "https://vemontes.com/FAQ.html",
           "title": "VEMONTES — official product FAQ"
+        },
+        {
+          "url": "https://www.instagram.com/vemontes_ashgabat/p/Df0WudokXmW/",
+          "title": "VEMONTES Ashgabat — Instagram"
         }
       ]
     }
@@ -519,7 +527,7 @@
       "verification": "partial",
       "locales": {
         "ru": {
-          "description": "Очищающее средство AXCNE для жирной кожи. Помогает удалить себум и загрязнения с поверхности кожи и пор.",
+          "description": "Очищающий гель AXCNE Booster Porex для жирной кожи, склонной к несовершенствам. Помогает удалить излишки себума и загрязнения с поверхности кожи и в области пор, оставляя ощущение свежести и гладкости. Объём — 250 мл.",
           "benefits": [
             "Очищение пор",
             "Уход при жирном блеске"
@@ -533,7 +541,7 @@
           ]
         },
         "en": {
-          "description": "An AXCNE cleanser for oily skin. Helps remove sebum and pore-area impurities.",
+          "description": "AXCNE Booster Porex is a cleansing gel for oily, blemish-prone skin. It helps remove excess sebum and impurities from the skin's surface and pore area, leaving skin feeling fresh and smooth. Size: 250 ml.",
           "benefits": [
             "Pore cleansing",
             "Oily-skin care"
@@ -547,7 +555,7 @@
           ]
         },
         "tm": {
-          "description": "Ýagly deri üçin AXCNE arassalaýjysy. Deriniň we öýjükleriň üstündäki ýaglary hem hapalary aýyrmaga kömek edýär.",
+          "description": "AXCNE Booster Porex — ýagly we kemçiliklere ýykgyn edýän deri üçin arassalaýjy gel. Deriniň üstündäki we gözenekleriniň töweregindäki artykmaç ýagy hem hapalary aýyrmaga kömek edip, täzelik we ýylmanaklyk duýgusyny berýär. Göwrümi — 250 ml.",
           "benefits": [
             "Öýjükleri arassalamak",
             "Ýagly deriniň idegi"
@@ -569,6 +577,14 @@
         {
           "url": "https://vemontes.com/category/제품-유형/45/",
           "title": "VEMONTES — AXCNE Porex catalog"
+        },
+        {
+          "url": "https://www.vemontes.com/product/%EC%95%85%EC%8B%A0-%EB%B6%80%EC%8A%A4%ED%84%B0-%ED%8F%AC%EB%A0%89%EC%8A%A4-250ml/324/category/137/display/1/",
+          "title": "VEMONTES — AXCNE Porex"
+        },
+        {
+          "url": "https://www.instagram.com/vemontes_ashgabat/p/Den7PHVIXsT/",
+          "title": "VEMONTES Ashgabat — Instagram"
         }
       ]
     }
@@ -716,7 +732,87 @@
   },
   {
     "slugs": [
-      "imported-axcne-cream-59",
+      "imported-axcne-cream-59"
+    ],
+    "care": {
+      "schemaVersion": 1,
+      "skinTypes": [
+        "oily"
+      ],
+      "concerns": [
+        "blemishes",
+        "oil-control",
+        "barrier",
+        "soothing"
+      ],
+      "careType": "home",
+      "verification": "verified",
+      "locales": {
+        "ru": {
+          "description": "Балансирующий крем AXCNE Booster Cream для жирной кожи, склонной к несовершенствам. Помогает поддерживать защитный барьер, баланс влаги и себума и комфорт кожи. Используйте на завершающем этапе ухода после сыворотки.",
+          "benefits": [
+            "Поддержка кожного барьера",
+            "Баланс влаги и себума"
+          ],
+          "steps": [
+            "Нанесите на этапе крема после сыворотки.",
+            "Распределите тонким слоем и дайте впитаться."
+          ],
+          "precautions": [
+            "Может ощущаться матовым: при сухости сначала нанесите увлажняющий крем."
+          ]
+        },
+        "en": {
+          "description": "AXCNE Booster Cream is a balancing cream for oily, blemish-prone skin. It helps support the skin barrier, moisture and sebum balance, and everyday skin comfort. Apply at the final cream step after serum.",
+          "benefits": [
+            "Barrier support",
+            "Moisture and sebum balance"
+          ],
+          "steps": [
+            "Apply at the cream step after serum.",
+            "Spread a thin layer and let absorb."
+          ],
+          "precautions": [
+            "The finish can feel matte; apply moisturizer first if skin feels dry."
+          ]
+        },
+        "tm": {
+          "description": "AXCNE Booster Cream — ýagly we kemçiliklere ýykgyn edýän deri üçin deňagramlylyk kremi. Deriniň gorag gatlagyny, çyglylyk bilen deriniň ýagynyň deňagramlylygyny we rahatlygy goldamaga kömek edýär. Serumdan soň, idegiň soňky krem tapgyrynda çalyň.",
+          "benefits": [
+            "Deri päsgelçiligini goldamak",
+            "Çyglylyk we ýag deňagramlylygy"
+          ],
+          "steps": [
+            "Serumdan soň krem tapgyrynda çalyň.",
+            "Ýuka gatlak paýlap siňdiriň."
+          ],
+          "precautions": [
+            "Mat duýulmagy mümkin; guraklykda öňünden çyglandyryjy krem çalyň."
+          ]
+        }
+      },
+      "sources": [
+        {
+          "url": "https://vemontes.com/product/악신-부스터-크림-25ml-50ml/284/",
+          "title": "VEMONTES — AXCNE Cream"
+        },
+        {
+          "url": "https://vemontes.com/FAQ.html",
+          "title": "VEMONTES — official product FAQ"
+        },
+        {
+          "url": "https://www.instagram.com/vemontes_ashgabat/reel/Df5tLyMIsfy/",
+          "title": "VEMONTES Ashgabat — Instagram"
+        },
+        {
+          "url": "https://www.instagram.com/vemontes_ashgabat/p/De2fSc9uoRx/",
+          "title": "VEMONTES Ashgabat — Instagram"
+        }
+      ]
+    }
+  },
+  {
+    "slugs": [
       "imported-axcne-cream-25-ml-60",
       "imported-axcne-cream-sample-65"
     ],
@@ -1522,8 +1618,7 @@
   },
   {
     "slugs": [
-      "imported-collamelt-mask-10-sht-97",
-      "imported-collamelt-mask-5-sht-98"
+      "imported-collamelt-mask-10-sht-97"
     ],
     "care": {
       "schemaVersion": 1,
@@ -1537,7 +1632,7 @@
       "verification": "verified",
       "locales": {
         "ru": {
-          "description": "Гидрогелевая маска Collamelt плотно прилегает к коже. Предназначена для увлажнения и ухоженного, упругого вида.",
+          "description": "Гидрогелевая маска Collamelt с коллагеном и пантенолом для увлажняющего ухода. Плотно прилегает к лицу, помогает смягчить кожу и придать ей более гладкий, упругий и сияющий вид. В упаковке 10 масок.",
           "benefits": [
             "Увлажнение",
             "Сияние и мягкость"
@@ -1552,7 +1647,7 @@
           ]
         },
         "en": {
-          "description": "A close-fitting Collamelt hydrogel mask. Designed for moisture and a supple appearance.",
+          "description": "Collamelt is a hydrogel mask with collagen and panthenol for moisturizing care. It fits closely to the face, helping soften skin and leave it looking smoother, supple and radiant. Pack of 10 masks.",
           "benefits": [
             "Hydration",
             "Glow and softness"
@@ -1567,7 +1662,7 @@
           ]
         },
         "tm": {
-          "description": "Deri bilen ýakyn birleşýän Collamelt gidrogel maskasy. Çyglylyk we çeýe görnüş üçin niýetlenýär.",
+          "description": "Collamelt — çyglandyryjy ideg üçin kollagenli we pantenolly gidrogel maskasy. Ýüze ýakyn ýapyşyp, derini ýumşatmaga we has ýylmanak, çeýe hem öwüşginli görkezmäge kömek edýär. Gaplamada 10 maska bar.",
           "benefits": [
             "Çyglandyrmak",
             "Ýaldyrawuklyk we ýumşaklyk"
@@ -1590,6 +1685,103 @@
         {
           "url": "https://www.vemontes.com/line/collagen.html",
           "title": "VEMONTES — COLLAGEN line"
+        },
+        {
+          "url": "https://www.instagram.com/vemontes_ashgabat/p/Df0WyA6EQBe/",
+          "title": "VEMONTES Ashgabat — Instagram"
+        },
+        {
+          "url": "https://www.instagram.com/vemontes_ashgabat/p/DeujhsFEVQL/",
+          "title": "VEMONTES Ashgabat — Instagram"
+        },
+        {
+          "url": "https://www.instagram.com/vemontes_ashgabat/reel/DeujQj5Rtvh/",
+          "title": "VEMONTES Ashgabat — Instagram"
+        }
+      ]
+    }
+  },
+  {
+    "slugs": [
+      "imported-collamelt-mask-5-sht-98"
+    ],
+    "care": {
+      "schemaVersion": 1,
+      "skinTypes": [],
+      "concerns": [
+        "hydration",
+        "firmness",
+        "soothing"
+      ],
+      "careType": "home",
+      "verification": "verified",
+      "locales": {
+        "ru": {
+          "description": "Гидрогелевая маска Collamelt с коллагеном и пантенолом для увлажняющего ухода. Плотно прилегает к лицу, помогает смягчить кожу и придать ей более гладкий, упругий и сияющий вид. В упаковке 5 масок.",
+          "benefits": [
+            "Увлажнение",
+            "Сияние и мягкость"
+          ],
+          "steps": [
+            "После тонера откройте пакет.",
+            "Приложите сторону с микроотверстиями к коже.",
+            "Удалите, когда маска станет прозрачной: производитель указывает около 2–3 часов."
+          ],
+          "precautions": [
+            "При дискомфорте снимите раньше. Не переносите это время на другие маски."
+          ]
+        },
+        "en": {
+          "description": "Collamelt is a hydrogel mask with collagen and panthenol for moisturizing care. It fits closely to the face, helping soften skin and leave it looking smoother, supple and radiant. Pack of 5 masks.",
+          "benefits": [
+            "Hydration",
+            "Glow and softness"
+          ],
+          "steps": [
+            "Open after applying toner.",
+            "Place the micro-perforated side against skin.",
+            "Remove once transparent; the brand indicates around 2–3 hours."
+          ],
+          "precautions": [
+            "Remove sooner if uncomfortable. This timing does not apply to other masks."
+          ]
+        },
+        "tm": {
+          "description": "Collamelt — çyglandyryjy ideg üçin kollagenli we pantenolly gidrogel maskasy. Ýüze ýakyn ýapyşyp, derini ýumşatmaga we has ýylmanak, çeýe hem öwüşginli görkezmäge kömek edýär. Gaplamada 5 maska bar.",
+          "benefits": [
+            "Çyglandyrmak",
+            "Ýaldyrawuklyk we ýumşaklyk"
+          ],
+          "steps": [
+            "Tonerden soň paketi açyň.",
+            "Mikrodeşikli tarapyny derä goýuň.",
+            "Dury bolanda aýryň; öndüriji takmynan 2–3 sagat görkezýär."
+          ],
+          "precautions": [
+            "Oňaýsyzlykda öň aýryň. Bu wagt beýleki maskalara degişli däl."
+          ]
+        }
+      },
+      "sources": [
+        {
+          "url": "https://vemontes.com/product/블프-55선착순-50개-콜라멜-마스크-5매입-마스크-1매·필름-패드-2매-증정/24/category/125/display/1/",
+          "title": "VEMONTES — Collamelt Mask"
+        },
+        {
+          "url": "https://www.vemontes.com/line/collagen.html",
+          "title": "VEMONTES — COLLAGEN line"
+        },
+        {
+          "url": "https://www.instagram.com/vemontes_ashgabat/p/Df0WyA6EQBe/",
+          "title": "VEMONTES Ashgabat — Instagram"
+        },
+        {
+          "url": "https://www.instagram.com/vemontes_ashgabat/p/DeujhsFEVQL/",
+          "title": "VEMONTES Ashgabat — Instagram"
+        },
+        {
+          "url": "https://www.instagram.com/vemontes_ashgabat/reel/DeujQj5Rtvh/",
+          "title": "VEMONTES Ashgabat — Instagram"
         }
       ]
     }
@@ -1761,7 +1953,7 @@
       "verification": "verified",
       "locales": {
         "ru": {
-          "description": "Двухфазный увлажняющий мист для освежения кожи. Можно наносить поверх макияжа.",
+          "description": "Увлажняющий мист Hyonic Film Mist для свежести и комфорта в течение дня. Формула с PHA, комплексом из 17 аминокислот, бетаином и ксилитолом помогает удерживать влагу и смягчать текстуру кожи. Лёгкое распыление создаёт тонкий увлажняющий слой; мист можно наносить поверх макияжа.",
           "benefits": [
             "Быстрое увлажнение",
             "Комфорт при сухости"
@@ -1777,7 +1969,7 @@
           "frequency": "По мере необходимости в течение дня."
         },
         "en": {
-          "description": "A two-phase moisturizing mist to refresh skin. Can be used over makeup.",
+          "description": "Hyonic Film Mist refreshes and moisturizes skin throughout the day. Its formula with PHA, a 17-amino-acid complex, betaine and xylitol helps retain moisture and soften skin texture. The fine spray forms a light moisturizing layer and can be used over makeup.",
           "benefits": [
             "Quick hydration",
             "Dry-skin comfort"
@@ -1793,7 +1985,7 @@
           "frequency": "As needed throughout the day."
         },
         "tm": {
-          "description": "Derini täzelemek üçin iki gatlakly çyglandyryjy mist. Makiýažyň üstünden hem ulanylýar.",
+          "description": "Hyonic Film Mist günüň dowamynda derini täzelemek we rahatlandyrmak üçin çyglandyryjy mistdir. PHA, 17 aminokislotadan ybarat toplum, betain we ksilitol saklaýan formulasy çyglylygy saklamaga we deriniň üstüni ýumşatmaga kömek edýär. Maýda pürkülýän mist ýuka çyglandyryjy gatlak döredýär; makiýažyň üstünden hem ulanylyp bilner.",
           "benefits": [
             "Çalt çyglandyrmak",
             "Guraklykda rahatlyk"
@@ -1813,6 +2005,14 @@
         {
           "url": "https://vemontes.com/product/detail.html?product_no=317",
           "title": "VEMONTES — Hyonic Film Mist"
+        },
+        {
+          "url": "https://www.instagram.com/vemontes_ashgabat/p/De2dsb1RJhH/",
+          "title": "VEMONTES Ashgabat — Instagram"
+        },
+        {
+          "url": "https://www.instagram.com/vemontes_ashgabat/p/De2fSc9uoRx/",
+          "title": "VEMONTES Ashgabat — Instagram"
         }
       ]
     }
@@ -2258,7 +2458,7 @@
       "verification": "verified",
       "locales": {
         "ru": {
-          "description": "Солнцезащитный крем Physun Guard для завершающего этапа дневного ухода. Помогает защищать открытые участки кожи от ультрафиолета.",
+          "description": "Солнцезащитный крем Physun Guard с лёгкой водной текстурой. Помогает защищать кожу от ультрафиолета, поддерживать увлажнение и уменьшать жирный блеск, оставляя гладкий матовый финиш. Подходит для завершающего этапа дневного ухода перед макияжем.",
           "benefits": [
             "Защита от солнца",
             "Увлажняющий уход"
@@ -2272,7 +2472,7 @@
           ]
         },
         "en": {
-          "description": "Physun Guard is a sunscreen for the final step of daytime care. Helps protect exposed skin from ultraviolet radiation.",
+          "description": "Physun Guard is a sunscreen with a light, watery texture. It helps protect skin from UV exposure, maintain moisture and reduce oily shine, leaving a smooth matte finish. Use it as the final step of daytime skincare before makeup.",
           "benefits": [
             "Sun protection",
             "Moisturizing care"
@@ -2286,7 +2486,7 @@
           ]
         },
         "tm": {
-          "description": "Physun Guard gündizki idegiň soňky tapgyry üçin gün kreminiň görnüşidir. Açyk derini ultramelewşe şöhlelerden goramaga kömek edýär.",
+          "description": "Physun Guard — ýeňil, suwly teksturaly gün kremi. Derini ultramelewşe şöhlelerden goramaga, çyglylygy saklamaga we ýagly ýalpyldyny azaltmaga kömek edip, ýylmanak mat görnüş berýär. Gündizki idegiň soňky tapgyrynda, makiýaždan öň ulanylýar.",
           "benefits": [
             "Günden goramak",
             "Çyglandyryjy ideg"
@@ -2312,6 +2512,10 @@
         {
           "url": "https://vemontes.com/category/모든-피부용/71/",
           "title": "VEMONTES — official all-skin-types category"
+        },
+        {
+          "url": "https://www.instagram.com/vemontes_ashgabat/reel/Df5tTjoICDW/",
+          "title": "VEMONTES Ashgabat — Instagram"
         }
       ]
     }
@@ -2333,7 +2537,7 @@
       "verification": "partial",
       "locales": {
         "ru": {
-          "description": "AXCNE Solavid — солнцезащитный крем для чувствительной кожи, склонной к жирности и несовершенствам. Дополняет дневной уход линейки AXCNE.",
+          "description": "Солнцезащитный крем-праймер AXCNE Booster Solavid SPF 50+ PA++++ для жирной кожи, склонной к несовершенствам. Лёгкая гелевая текстура помогает уменьшить жирный блеск и визуально сгладить кожу перед макияжем, оставляя комфортный матовый финиш. Объём — 50 мл.",
           "benefits": [
             "Защита от солнца"
           ],
@@ -2346,7 +2550,7 @@
           ]
         },
         "en": {
-          "description": "AXCNE Solavid is a sunscreen for sensitive, oily and blemish-prone skin. Completes daytime AXCNE care.",
+          "description": "AXCNE Booster Solavid SPF 50+ PA++++ is a sunscreen primer for oily, blemish-prone skin. Its light gel texture helps reduce oily shine and smooth the look of skin before makeup, leaving a comfortable matte finish. Size: 50 ml.",
           "benefits": [
             "Sun protection"
           ],
@@ -2359,7 +2563,7 @@
           ]
         },
         "tm": {
-          "description": "AXCNE Solavid duýgur, ýagly we kemçiliklere ýykgyn edýän deri üçin gün kremidir. Gündizki AXCNE idegini tamamlaýar.",
+          "description": "AXCNE Booster Solavid SPF 50+ PA++++ — ýagly we kemçiliklere ýykgyn edýän deri üçin gün goraýjy krem-praýmer. Ýeňil gel teksturasy ýagly ýalpyldyny azaltmaga we makiýaždan öň derini has ýylmanak görkezmäge kömek edip, rahat mat görnüş berýär. Göwrümi — 50 ml.",
           "benefits": [
             "Günden goramak"
           ],
@@ -2380,6 +2584,10 @@
         {
           "url": "https://vemontes.com/FAQ.html",
           "title": "VEMONTES — official product FAQ"
+        },
+        {
+          "url": "https://www.instagram.com/vemontes_ashgabat/p/Den7WI2I8U2/",
+          "title": "VEMONTES Ashgabat — Instagram"
         }
       ]
     }
@@ -2743,7 +2951,7 @@
       "verification": "partial",
       "locales": {
         "ru": {
-          "description": "AXCNE Surfynex Gel — компонент профессионального этапа пилинга Surfynex. Предназначен для применения в системе, а не как ежедневный гель.",
+          "description": "Пилинг-гель первой фазы энзимной системы AXCNE Booster Surfynex. Предназначен для профессионального ухода за неровной текстурой кожи, ороговевшими клетками и порами. Используется по протоколу производителя с учётом состояния кожи.",
           "benefits": [
             "Профессиональное отшелушивание"
           ],
@@ -2756,7 +2964,7 @@
           ]
         },
         "en": {
-          "description": "AXCNE Surfynex Gel is a component of the professional Surfynex peeling step. It belongs to a treatment system rather than a daily gel routine.",
+          "description": "AXCNE Booster Surfynex Balancing Gel is the first phase of an enzyme peeling system. It is designed for professional care of uneven skin texture, surface buildup and pores. Use follows the manufacturer's protocol and the condition of the skin.",
           "benefits": [
             "Professional exfoliation"
           ],
@@ -2769,7 +2977,7 @@
           ]
         },
         "tm": {
-          "description": "AXCNE Surfynex Gel professional Surfynex piling tapgyrynyň düzüm bölegidir. Gündelik gel däl, belli ideg ulgamynyň serişdesidir.",
+          "description": "AXCNE Booster Surfynex Balancing Gel — fermentli piling ulgamynyň birinji tapgyry. Deriniň deň däl üstüni tekizlemek, öli öýjüklerini aýyrmak we gözenekleriniň idegi üçin hünärmen tarapyndan ulanylýar. Ulanylyşy deriniň ýagdaýyna we öndürijiniň düzgünine laýyk kesgitlenýär.",
           "benefits": [
             "Professional öýjük aýyrma idegi"
           ],
@@ -2786,6 +2994,14 @@
         {
           "url": "https://www.vemontes.com/line/axcne.html",
           "title": "VEMONTES — AXCNE line"
+        },
+        {
+          "url": "https://www.vemontes.com/product/%EC%A0%84%EB%AC%B8%EA%B0%80%EC%9A%A9-%EC%95%85%EC%8B%A0-%EB%B6%80%EC%8A%A4%ED%84%B0-%EC%84%9C%ED%94%BC%EB%84%A5%EC%8A%A4-1%EC%A0%9C2%EC%A0%9C/328/category/137/display/1/",
+          "title": "VEMONTES — AXCNE Surfynex gel"
+        },
+        {
+          "url": "https://www.instagram.com/vemontes_ashgabat/p/Df0WuaWkXFx/",
+          "title": "VEMONTES Ashgabat — Instagram"
         }
       ]
     }
@@ -2804,7 +3020,7 @@
       "verification": "partial",
       "locales": {
         "ru": {
-          "description": "AXCNE Surfynex Activator — активирующий компонент профессиональной системы Surfynex. Не является самостоятельной сывороткой.",
+          "description": "Активирующий компонент второй фазы энзимной системы AXCNE Booster Surfynex. Используется с совместимым балансирующим гелем для профессионального отшелушивающего ухода и более гладкой текстуры кожи. Специалист подбирает применение по протоколу производителя.",
           "benefits": [],
           "steps": [
             "Передайте активатор косметологу вместе с инструкцией.",
@@ -2815,7 +3031,7 @@
           ]
         },
         "en": {
-          "description": "AXCNE Surfynex Activator is the activating component of the professional Surfynex system. It is not a stand-alone serum.",
+          "description": "AXCNE Booster Surfynex Activator is the second-phase component of an enzyme peeling system. It is used with the matching balancing gel for professional exfoliation and smoother-looking skin texture. A skincare professional follows the manufacturer's protocol.",
           "benefits": [],
           "steps": [
             "Provide the activator and leaflet to your practitioner.",
@@ -2826,7 +3042,7 @@
           ]
         },
         "tm": {
-          "description": "AXCNE Surfynex Activator professional Surfynex ulgamynyň işjeňleşdiriji düzümidir. Özbaşdak serum däldir.",
+          "description": "AXCNE Booster Surfynex Activator — fermentli piling ulgamynyň ikinji tapgyrynyň işjeňleşdiriji serişdesi. Öli öýjükleri aýyrmak we deriniň üstüni has ýylmanak görkezmek üçin degişli deňagramlylyk beriji gel bilen hünärmen tarapyndan ulanylýar. Ulanylyşy öndürijiniň düzgünine laýyk kesgitlenýär.",
           "benefits": [],
           "steps": [
             "Aktiwatory we görkezmäni kosmetologa beriň.",
@@ -2841,6 +3057,14 @@
         {
           "url": "https://www.vemontes.com/line/axcne.html",
           "title": "VEMONTES — AXCNE line"
+        },
+        {
+          "url": "https://www.vemontes.com/product/%EC%A0%84%EB%AC%B8%EA%B0%80%EC%9A%A9-%EC%95%85%EC%8B%A0-%EB%B6%80%EC%8A%A4%ED%84%B0-%EC%84%9C%ED%94%BC%EB%84%A5%EC%8A%A4-1%EC%A0%9C2%EC%A0%9C/328/category/137/display/1/",
+          "title": "VEMONTES — AXCNE Surfynex activator"
+        },
+        {
+          "url": "https://www.instagram.com/vemontes_ashgabat/p/Df0WuaWkXFx/",
+          "title": "VEMONTES Ashgabat — Instagram"
         }
       ]
     }

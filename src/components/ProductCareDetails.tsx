@@ -30,7 +30,7 @@ export default function ProductCareDetails({ product }: { product: Product }) {
     {details.precautions.length > 0 && <aside className="product-care-precautions"><h3>{textFor(language, "Перед применением", "Before use", "Ulanylmazdan öň")}</h3><ul>{details.precautions.map((note, index) => <li key={index}>{note}</li>)}</ul></aside>}
     <div className="product-care-footnote">
       <p>{textFor(language, "Следуйте маркировке вашей упаковки: инструкция может отличаться у разных версий средства.", "Follow your pack label: directions may differ between product versions.", "Gaplamanyň görkezmesine eýeriň: önümiň görnüşine görä ulanylyşy tapawutlanyp biler.")}</p>
-      {care.sources.length > 0 && <details><summary>{textFor(language, "Информация производителя", "Manufacturer information", "Öndürijiniň maglumaty")}</summary><ul>{care.sources.map(source => <li key={source.url}><a href={source.url} target="_blank" rel="noopener noreferrer">{source.title}<ArrowUpRight size={13}/></a></li>)}</ul></details>}
+      {care.sources.length > 0 && <details><summary>{textFor(language, "Источники информации", "Product information sources", "Önüm baradaky maglumatyň çeşmeleri")}</summary><ul>{care.sources.map(source => <li key={source.url}><a href={source.url} target="_blank" rel="noopener noreferrer">{source.title}<ArrowUpRight size={13}/></a></li>)}</ul></details>}
       {care.verification === "partial" && <Link to="/contact">{textFor(language, "Уточнить версию и инструкцию", "Confirm the version & instructions", "Görnüşini we görkezmesini anyklamak")} <ArrowUpRight size={13}/></Link>}
     </div>
   </section>;
