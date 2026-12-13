@@ -14,7 +14,7 @@
       "verification": "verified",
       "locales": {
         "ru": {
-          "description": "Вечерняя ампула с Acmella oleracea и гиалуроновой основой. Уход за кожей с заметными мимическими линиями.",
+          "description": "Вечерняя ампула B-tol с экстрактом акмеллы и гиалуроновой кислотой помогает смягчить кожу и сделать мелкие мимические линии менее заметными. Объём — 30 мл.",
           "benefits": [
             "Более гладкий вид кожи",
             "Увлажнение и упругость"
@@ -29,7 +29,7 @@
           "frequency": "Вечером."
         },
         "en": {
-          "description": "An evening ampoule with Acmella oleracea and a hyaluronic base. Designed for skin with visible expression lines.",
+          "description": "B-tol pairs acmella extract with hyaluronic acid in an evening ampoule that softens the skin and smooths the look of fine expression lines. Pack size — 30 ml.",
           "benefits": [
             "Smoother-looking skin",
             "Hydration and suppleness"
@@ -44,7 +44,7 @@
           "frequency": "In the evening."
         },
         "tm": {
-          "description": "Acmella oleracea we gialuron esasly agşam ampulasy. Görünýän mimiki çyzykly deriniň idegi üçin.",
+          "description": "Agşamky ideg üçin B-tol ampulasyndaky akmella ekstrakty we gialuron kislotasy derini ýumşadyp, ownuk mimiki ýygyrtlaryň az görünmegine ýardam edýär. Göwrümi 30 ml.",
           "benefits": [
             "Deriniň has tekiz görünmegi",
             "Çyglylyk we maýyşgaklyk"
@@ -69,8 +69,7 @@
   },
   {
     "slugs": [
-      "imported-ampula-post-rays-chamomile-complex-70-50-ml-7",
-      "imported-posle-rays-chamomile-complex-70-ampula-120-ml-12"
+      "imported-ampula-post-rays-chamomile-complex-70-50-ml-7"
     ],
     "care": {
       "schemaVersion": 1,
@@ -85,7 +84,7 @@
       "verification": "verified",
       "locales": {
         "ru": {
-          "description": "Ампула с комплексом ромашки для успокаивающего ухода. Помогает поддерживать мягкость и увлажнённость чувствительной кожи.",
+          "description": "Ампула с 70% комплекса ромашки для чувствительной кожи. Помогает удерживать влагу и смягчает сухие участки, когда после умывания ощущается стянутость. Объём — 50 мл.",
           "benefits": [
             "Комфорт чувствительной кожи",
             "Мягкость и увлажнение"
@@ -99,7 +98,7 @@
           ]
         },
         "en": {
-          "description": "A chamomile-complex ampoule for soothing care. Helps sensitive skin stay soft and hydrated.",
+          "description": "This ampoule with 70% chamomile complex helps sensitive skin retain moisture and softens dry patches when skin feels tight after cleansing. Pack size — 50 ml.",
           "benefits": [
             "Comfort for sensitive skin",
             "Softness and hydration"
@@ -113,7 +112,7 @@
           ]
         },
         "tm": {
-          "description": "Ýumşadyjy ideg üçin çopantelpek toplumly ampula. Duýgur deriniň ýumşak we çygly bolmagyna kömek edýär.",
+          "description": "Düzüminde 70% çopantelpek toplumy bolan ampula duýgur deride çyglylygy saklamaga kömek edýär. Ýuwlandan soň dartgynlylyk duýulýan gury ýerleri ýumşadýar. Göwrümi 50 ml.",
           "benefits": [
             "Duýgur derä rahatlyk",
             "Ýumşaklyk we çyglylyk"
@@ -137,8 +136,74 @@
   },
   {
     "slugs": [
-      "imported-moisture-max-hyaluron-complex-65-ampula-50-ml-8",
-      "imported-moisture-max-hyaluron-complex-65-ampula-120-ml-13"
+      "imported-posle-rays-chamomile-complex-70-ampula-120-ml-12"
+    ],
+    "care": {
+      "schemaVersion": 1,
+      "skinTypes": [
+        "sensitive"
+      ],
+      "concerns": [
+        "soothing",
+        "hydration"
+      ],
+      "careType": "home",
+      "verification": "verified",
+      "locales": {
+        "ru": {
+          "description": "Ампула с 70% комплекса ромашки для чувствительной кожи. Помогает удерживать влагу и смягчает сухие участки, когда после умывания ощущается стянутость. Большая упаковка, 120 мл.",
+          "benefits": [
+            "Комфорт чувствительной кожи",
+            "Мягкость и увлажнение"
+          ],
+          "steps": [
+            "Очистите кожу и нанесите тонер.",
+            "Равномерно распределите ампулу по лицу."
+          ],
+          "precautions": [
+            "После процедур согласуйте применение со специалистом."
+          ]
+        },
+        "en": {
+          "description": "This ampoule with 70% chamomile complex helps sensitive skin retain moisture and softens dry patches when skin feels tight after cleansing. Large size — 120 ml.",
+          "benefits": [
+            "Comfort for sensitive skin",
+            "Softness and hydration"
+          ],
+          "steps": [
+            "Cleanse and tone the skin.",
+            "Spread the ampoule evenly over the face."
+          ],
+          "precautions": [
+            "After procedures, follow your practitioner’s advice."
+          ]
+        },
+        "tm": {
+          "description": "Düzüminde 70% çopantelpek toplumy bolan ampula duýgur deride çyglylygy saklamaga kömek edýär. Ýuwlandan soň dartgynlylyk duýulýan gury ýerleri ýumşadýar. Uly gaplama, 120 ml.",
+          "benefits": [
+            "Duýgur derä rahatlyk",
+            "Ýumşaklyk we çyglylyk"
+          ],
+          "steps": [
+            "Derini arassalaň we toner çalyň.",
+            "Ampulany ýüzüňize deň paýlaň."
+          ],
+          "precautions": [
+            "Proseduralardan soň hünärmeniň maslahatyna eýeriň."
+          ]
+        }
+      },
+      "sources": [
+        {
+          "url": "https://hubislab.com/bbs/page.php?hid=en_item&category=ampoule_line&it_id=CC7A",
+          "title": "HUBISLAB — Chamomile Complex 70% Ampoule"
+        }
+      ]
+    }
+  },
+  {
+    "slugs": [
+      "imported-moisture-max-hyaluron-complex-65-ampula-50-ml-8"
     ],
     "care": {
       "schemaVersion": 1,
@@ -154,7 +219,7 @@
       "verification": "verified",
       "locales": {
         "ru": {
-          "description": "Ампула с гиалуроновым комплексом для сухой кожи. Поддерживает увлажнение и делает шелушащиеся участки мягче.",
+          "description": "Ампула с 65% гиалуронового комплекса помогает сухой коже удерживать влагу. Особенно удобна, когда кожа шелушится и хочется смягчить её перед кремом. Объём — 50 мл.",
           "benefits": [
             "Уход при сухости",
             "Поддержка защитного барьера"
@@ -168,7 +233,7 @@
           ]
         },
         "en": {
-          "description": "A hyaluronic-complex ampoule for dry skin. Supports hydration and softens flaky areas.",
+          "description": "An ampoule with 65% hyaluronic complex that helps dry skin hold on to moisture. It softens flaky areas before you apply your cream. Pack size — 50 ml.",
           "benefits": [
             "Care for dryness",
             "Moisture-barrier support"
@@ -182,7 +247,7 @@
           ]
         },
         "tm": {
-          "description": "Gury deri üçin gialuron toplumly ampula. Çyglylygy saklamaga we guraýan ýerleri ýumşatmaga kömek edýär.",
+          "description": "65% gialuron toplumly ampula gury deriniň çyglylygyny saklamaga ýardam edýär. Krem çalmazdan öň deriniň guraýan we gabyklanýan ýerlerini ýumşadýar. Göwrümi 50 ml.",
           "benefits": [
             "Guraklyk üçin ideg",
             "Gorag gatlagyny goldamak"
@@ -206,8 +271,75 @@
   },
   {
     "slugs": [
-      "imported-a-c-clearing-tea-tree-complex-60-ampula-50-ml-9",
-      "imported-a-c-clearing-tea-tree-complex-60-ampula-120-ml-14"
+      "imported-moisture-max-hyaluron-complex-65-ampula-120-ml-13"
+    ],
+    "care": {
+      "schemaVersion": 1,
+      "skinTypes": [
+        "dry",
+        "sensitive"
+      ],
+      "concerns": [
+        "hydration",
+        "barrier"
+      ],
+      "careType": "home",
+      "verification": "verified",
+      "locales": {
+        "ru": {
+          "description": "Ампула с 65% гиалуронового комплекса помогает сухой коже удерживать влагу. Особенно удобна, когда кожа шелушится и хочется смягчить её перед кремом. Большая упаковка, 120 мл.",
+          "benefits": [
+            "Уход при сухости",
+            "Поддержка защитного барьера"
+          ],
+          "steps": [
+            "Очистите кожу и нанесите тонер.",
+            "Равномерно распределите ампулу по лицу."
+          ],
+          "precautions": [
+            "Только для наружного применения. При раздражении прекратите использование."
+          ]
+        },
+        "en": {
+          "description": "An ampoule with 65% hyaluronic complex that helps dry skin hold on to moisture. It softens flaky areas before you apply your cream. Large size — 120 ml.",
+          "benefits": [
+            "Care for dryness",
+            "Moisture-barrier support"
+          ],
+          "steps": [
+            "Cleanse and tone the skin.",
+            "Spread the ampoule evenly over the face."
+          ],
+          "precautions": [
+            "For external use. Stop using if irritation occurs."
+          ]
+        },
+        "tm": {
+          "description": "65% gialuron toplumly ampula gury deriniň çyglylygyny saklamaga ýardam edýär. Krem çalmazdan öň deriniň guraýan we gabyklanýan ýerlerini ýumşadýar. Uly gaplama, 120 ml.",
+          "benefits": [
+            "Guraklyk üçin ideg",
+            "Gorag gatlagyny goldamak"
+          ],
+          "steps": [
+            "Derini arassalaň we toner çalyň.",
+            "Ampulany ýüzüňize deň paýlaň."
+          ],
+          "precautions": [
+            "Diňe daşky ulanmak üçin. Gyjyndyrma ýüze çyksa, ulanmagy bes ediň."
+          ]
+        }
+      },
+      "sources": [
+        {
+          "url": "https://hubislab.com/bbs/page.php?hid=en_item&category=ampoule_line&it_id=HC6A",
+          "title": "HUBISLAB — Hyaluron Complex 65% Ampoule"
+        }
+      ]
+    }
+  },
+  {
+    "slugs": [
+      "imported-a-c-clearing-tea-tree-complex-60-ampula-50-ml-9"
     ],
     "care": {
       "schemaVersion": 1,
@@ -223,7 +355,7 @@
       "verification": "verified",
       "locales": {
         "ru": {
-          "description": "Ампула с комплексом чайного дерева для жирной кожи, склонной к несовершенствам. Сочетает себорегулирующий и увлажняющий уход.",
+          "description": "Ампула с 60% комплекса чайного дерева для жирной кожи, склонной к несовершенствам. Помогает уменьшить блеск, сохраняя ощущение увлажнённости. Объём — 50 мл.",
           "benefits": [
             "Контроль жирного блеска",
             "Увлажнение и комфорт"
@@ -237,7 +369,7 @@
           ]
         },
         "en": {
-          "description": "A tea-tree-complex ampoule for oily, blemish-prone skin. Combines oil-balancing care with hydration.",
+          "description": "An ampoule with 60% tea tree complex for oily, blemish-prone skin. It helps reduce visible shine while keeping skin feeling hydrated. Pack size — 50 ml.",
           "benefits": [
             "Helps manage oily shine",
             "Hydration and comfort"
@@ -251,7 +383,7 @@
           ]
         },
         "tm": {
-          "description": "Ýagly, düwürtiklere meýilli deri üçin çaý agajy toplumly ampula. Ýag deňagramlylygyny we çyglylygy goldaýar.",
+          "description": "60% çaý agajy toplumly ampula ýagly we düwürtik döremäge meýilli deri üçin niýetlenendir. Deriniň çyglylygyny saklap, artykmaç ýaldyrawugy azaltmaga kömek edýär. Göwrümi 50 ml.",
           "benefits": [
             "Ýagly ýalpyldyny azaltmak",
             "Çyglylyk we rahatlyk"
@@ -275,8 +407,75 @@
   },
   {
     "slugs": [
-      "imported-derma-max-vitamin-c-complex-50-ampula-50-ml-10",
-      "imported-derma-max-vitamin-c-complex-50-ampula-120-ml-15"
+      "imported-a-c-clearing-tea-tree-complex-60-ampula-120-ml-14"
+    ],
+    "care": {
+      "schemaVersion": 1,
+      "skinTypes": [
+        "oily"
+      ],
+      "concerns": [
+        "oil-control",
+        "blemishes",
+        "hydration"
+      ],
+      "careType": "home",
+      "verification": "verified",
+      "locales": {
+        "ru": {
+          "description": "Ампула с 60% комплекса чайного дерева для жирной кожи, склонной к несовершенствам. Помогает уменьшить блеск, сохраняя ощущение увлажнённости. Большая упаковка, 120 мл.",
+          "benefits": [
+            "Контроль жирного блеска",
+            "Увлажнение и комфорт"
+          ],
+          "steps": [
+            "На очищенную кожу нанесите тонер.",
+            "Нанесите ампулу на участки с несовершенствами и мягко похлопайте."
+          ],
+          "precautions": [
+            "Только для наружного применения. При раздражении прекратите использование."
+          ]
+        },
+        "en": {
+          "description": "An ampoule with 60% tea tree complex for oily, blemish-prone skin. It helps reduce visible shine while keeping skin feeling hydrated. Large size — 120 ml.",
+          "benefits": [
+            "Helps manage oily shine",
+            "Hydration and comfort"
+          ],
+          "steps": [
+            "Cleanse the skin and apply toner.",
+            "Dab onto blemish-prone areas and pat gently."
+          ],
+          "precautions": [
+            "For external use. Stop using if irritation occurs."
+          ]
+        },
+        "tm": {
+          "description": "60% çaý agajy toplumly ampula ýagly we düwürtik döremäge meýilli deri üçin niýetlenendir. Deriniň çyglylygyny saklap, artykmaç ýaldyrawugy azaltmaga kömek edýär. Uly gaplama, 120 ml.",
+          "benefits": [
+            "Ýagly ýalpyldyny azaltmak",
+            "Çyglylyk we rahatlyk"
+          ],
+          "steps": [
+            "Derini arassalap, toner çalyň.",
+            "Düwürtiklere meýilli ýerlere çalyp, ýumşak kakyp siňdiriň."
+          ],
+          "precautions": [
+            "Diňe daşky ulanmak üçin. Gyjyndyrma ýüze çyksa, ulanmagy bes ediň."
+          ]
+        }
+      },
+      "sources": [
+        {
+          "url": "https://hubislab.com/bbs/page.php?hid=en_item&category=ampoule_line&it_id=TTC6A",
+          "title": "HUBISLAB — Tea Tree Complex 60% Ampoule"
+        }
+      ]
+    }
+  },
+  {
+    "slugs": [
+      "imported-derma-max-vitamin-c-complex-50-ampula-50-ml-10"
     ],
     "care": {
       "schemaVersion": 1,
@@ -289,7 +488,7 @@
       "verification": "verified",
       "locales": {
         "ru": {
-          "description": "Ампула с комплексом витамина C и ниацинамидом. Уход за тусклым и неоднородным тоном кожи.",
+          "description": "Ампула с 50% комплекса витамина C и ниацинамидом для тусклой кожи. Помогает выровнять видимый тон и вернуть лицу свежее сияние. Объём — 50 мл.",
           "benefits": [
             "Более ровный тон",
             "Сияние и увлажнение"
@@ -303,7 +502,7 @@
           ]
         },
         "en": {
-          "description": "An ampoule with a vitamin C complex and niacinamide. For dullness and uneven-looking skin tone.",
+          "description": "An ampoule with 50% vitamin C complex and niacinamide for dull skin. It helps even the look of the complexion and restore a fresh glow. Pack size — 50 ml.",
           "benefits": [
             "More even-looking tone",
             "Radiance and hydration"
@@ -317,7 +516,7 @@
           ]
         },
         "tm": {
-          "description": "C witamin toplumy we niasinamidli ampula. Solgun we deň däl görünýän deri reňki üçin ideg.",
+          "description": "Düzüminde 50% C witamini toplumy we niasinamid bolan ampula öçügsi derä niýetlenendir. Ýüzüň reňkini deňleşdirmäge we tebigy öwüşginini dikeltmäge ýardam edýär. Göwrümi 50 ml.",
           "benefits": [
             "Has deň görünýän reňk",
             "Şöhle we çyglylyk"
@@ -341,8 +540,72 @@
   },
   {
     "slugs": [
-      "imported-peptidnaya-ampula-premium-active-mineexo-50-ml-11",
-      "imported-premialnaya-aktivnaya-peptidnaya-ampula-mineexo-120-ml-16"
+      "imported-derma-max-vitamin-c-complex-50-ampula-120-ml-15"
+    ],
+    "care": {
+      "schemaVersion": 1,
+      "skinTypes": [],
+      "concerns": [
+        "brightening",
+        "hydration"
+      ],
+      "careType": "home",
+      "verification": "verified",
+      "locales": {
+        "ru": {
+          "description": "Ампула с 50% комплекса витамина C и ниацинамидом для тусклой кожи. Помогает выровнять видимый тон и вернуть лицу свежее сияние. Большая упаковка, 120 мл.",
+          "benefits": [
+            "Более ровный тон",
+            "Сияние и увлажнение"
+          ],
+          "steps": [
+            "После очищения и тонера нанесите на участки с неровным тоном.",
+            "Мягко похлопайте до впитывания."
+          ],
+          "precautions": [
+            "Только для наружного применения. При раздражении прекратите использование."
+          ]
+        },
+        "en": {
+          "description": "An ampoule with 50% vitamin C complex and niacinamide for dull skin. It helps even the look of the complexion and restore a fresh glow. Large size — 120 ml.",
+          "benefits": [
+            "More even-looking tone",
+            "Radiance and hydration"
+          ],
+          "steps": [
+            "After cleansing and toner, apply to areas of uneven tone.",
+            "Pat gently until absorbed."
+          ],
+          "precautions": [
+            "For external use. Stop using if irritation occurs."
+          ]
+        },
+        "tm": {
+          "description": "Düzüminde 50% C witamini toplumy we niasinamid bolan ampula öçügsi derä niýetlenendir. Ýüzüň reňkini deňleşdirmäge we tebigy öwüşginini dikeltmäge ýardam edýär. Uly gaplama, 120 ml.",
+          "benefits": [
+            "Has deň görünýän reňk",
+            "Şöhle we çyglylyk"
+          ],
+          "steps": [
+            "Arassalamadan we tonerden soň reňki deň däl ýerlere çalyň.",
+            "Siňýänçä ýumşak kakyp siňdiriň."
+          ],
+          "precautions": [
+            "Diňe daşky ulanmak üçin. Gyjyndyrma ýüze çyksa, ulanmagy bes ediň."
+          ]
+        }
+      },
+      "sources": [
+        {
+          "url": "https://hubislab.com/bbs/page.php?hid=en_item&category=ampoule_line&it_id=VC5A",
+          "title": "HUBISLAB — Vitamin-C Complex 50% Ampoule"
+        }
+      ]
+    }
+  },
+  {
+    "slugs": [
+      "imported-peptidnaya-ampula-premium-active-mineexo-50-ml-11"
     ],
     "care": {
       "schemaVersion": 1,
@@ -356,7 +619,7 @@
       "verification": "verified",
       "locales": {
         "ru": {
-          "description": "Пептидная ампула MineExo для ухода при потере упругости. Поддерживает увлажнение и гладкий вид кожи.",
+          "description": "Пептидная ампула MineExo увлажняет кожу и смягчает сухие участки. Подходит для ухода, когда коже не хватает упругости и гладкости. Объём — 50 мл.",
           "benefits": [
             "Уход за упругостью",
             "Поддержка барьера"
@@ -370,7 +633,7 @@
           ]
         },
         "en": {
-          "description": "MineExo peptide ampoule for skin losing firmness. Supports hydration and a smoother appearance.",
+          "description": "MineExo peptide ampoule hydrates the skin and softens dry patches. A good choice when skin feels less firm or its texture looks uneven. Pack size — 50 ml.",
           "benefits": [
             "Firmness-focused care",
             "Moisture-barrier support"
@@ -384,7 +647,7 @@
           ]
         },
         "tm": {
-          "description": "Maýyşgaklygyny ýitirýän deri üçin MineExo peptid ampulasy. Çyglylygy we tekiz görnüşi goldaýar.",
+          "description": "Peptidli MineExo ampulasy derini çyglandyrýar we gury ýerlerini ýumşadýar. Çeýeligini ýitirýän we üsti büdür-südür görünýän deri üçin amatlydyr. Göwrümi 50 ml.",
           "benefits": [
             "Maýyşgaklyk üçin ideg",
             "Gorag gatlagyny goldamak"
@@ -408,9 +671,73 @@
   },
   {
     "slugs": [
-      "imported-osvezhayuschiy-ochischayuschiy-gel-pure-balance-200-ml-18",
-      "imported-osvezhayuschiy-ochischayuschiy-gel-pure-balance-1000-ml-20",
-      "imported-osvezhayuschiy-ochischayuschiy-gel-pure-balance-2-ml-27"
+      "imported-premialnaya-aktivnaya-peptidnaya-ampula-mineexo-120-ml-16"
+    ],
+    "care": {
+      "schemaVersion": 1,
+      "skinTypes": [],
+      "concerns": [
+        "firmness",
+        "hydration",
+        "barrier"
+      ],
+      "careType": "home",
+      "verification": "verified",
+      "locales": {
+        "ru": {
+          "description": "Пептидная ампула MineExo увлажняет кожу и смягчает сухие участки. Подходит для ухода, когда коже не хватает упругости и гладкости. Большая упаковка, 120 мл.",
+          "benefits": [
+            "Уход за упругостью",
+            "Поддержка барьера"
+          ],
+          "steps": [
+            "Очистите кожу и нанесите тонер.",
+            "Равномерно распределите ампулу по лицу."
+          ],
+          "precautions": [
+            "Только наружно; не вводить инъекционно."
+          ]
+        },
+        "en": {
+          "description": "MineExo peptide ampoule hydrates the skin and softens dry patches. A good choice when skin feels less firm or its texture looks uneven. Large size — 120 ml.",
+          "benefits": [
+            "Firmness-focused care",
+            "Moisture-barrier support"
+          ],
+          "steps": [
+            "Cleanse and tone the skin.",
+            "Spread the ampoule evenly over the face."
+          ],
+          "precautions": [
+            "Topical use only; do not inject."
+          ]
+        },
+        "tm": {
+          "description": "Peptidli MineExo ampulasy derini çyglandyrýar we gury ýerlerini ýumşadýar. Çeýeligini ýitirýän we üsti büdür-südür görünýän deri üçin amatlydyr. Uly gaplama, 120 ml.",
+          "benefits": [
+            "Maýyşgaklyk üçin ideg",
+            "Gorag gatlagyny goldamak"
+          ],
+          "steps": [
+            "Derini arassalaň we toner çalyň.",
+            "Ampulany ýüzüňize deň paýlaň."
+          ],
+          "precautions": [
+            "Diňe deriniň ýüzüne; sanjym etmeli däl."
+          ]
+        }
+      },
+      "sources": [
+        {
+          "url": "https://hubislab.com/bbs/page.php?hid=en_item&category=ampoule_line&it_id=PAMPA",
+          "title": "HUBISLAB — Premium Active MineExo Peptide Ampoule"
+        }
+      ]
+    }
+  },
+  {
+    "slugs": [
+      "imported-osvezhayuschiy-ochischayuschiy-gel-pure-balance-200-ml-18"
     ],
     "care": {
       "schemaVersion": 1,
@@ -423,7 +750,7 @@
       "verification": "verified",
       "locales": {
         "ru": {
-          "description": "Мягкий малопенящийся гель для очищения кожи. Смывает загрязнения и избыток себума, поддерживая комфорт после умывания.",
+          "description": "Мягкий гель Pure Balance образует лёгкую пену, смывает повседневные загрязнения и излишки себума. После умывания кожа остаётся мягкой. Объём — 200 мл.",
           "benefits": [
             "Ежедневное очищение",
             "Мягкость после умывания"
@@ -437,7 +764,7 @@
           ]
         },
         "en": {
-          "description": "A mild, low-foaming cleanser. Removes impurities and excess oil while supporting comfort after washing.",
+          "description": "Pure Balance creates a light lather to wash away everyday buildup and excess oil. Skin feels soft after rinsing. Pack size — 200 ml.",
           "benefits": [
             "Daily cleansing",
             "A soft after-wash feel"
@@ -451,7 +778,137 @@
           ]
         },
         "tm": {
-          "description": "Ýumşak, az köpürjikleýän arassalaýjy gel. Hapalary we artykmaç ýagy aýryp, ýuwlandan soň rahatlygy goldaýar.",
+          "description": "Pure Balance geli ýeňil köpürjik emele getirip, gündelik hapalary we artykmaç ýagy aýyrýar. Ýuwlandan soň deri ýumşak bolýar. Göwrümi 200 ml.",
+          "benefits": [
+            "Gündelik arassalama",
+            "Ýuwlandan soň ýumşaklyk"
+          ],
+          "steps": [
+            "Makiýaž aýrylandan soň geli ýüzüňize paýlaň.",
+            "Ýuwaş arassalap, ýyly suw bilen ýuwuň."
+          ],
+          "precautions": [
+            "Diňe daşky ulanmak üçin. Gyjyndyrma ýüze çyksa, ulanmagy bes ediň."
+          ]
+        }
+      },
+      "sources": [
+        {
+          "url": "https://hubislab.com/bbs/page.php?hid=en_item&category=pure_balance_line&it_id=RCG",
+          "title": "HUBISLAB — Refreshing Cleansing Gel"
+        }
+      ]
+    }
+  },
+  {
+    "slugs": [
+      "imported-osvezhayuschiy-ochischayuschiy-gel-pure-balance-1000-ml-20"
+    ],
+    "care": {
+      "schemaVersion": 1,
+      "skinTypes": [],
+      "concerns": [
+        "cleansing",
+        "hydration"
+      ],
+      "careType": "home",
+      "verification": "verified",
+      "locales": {
+        "ru": {
+          "description": "Мягкий гель Pure Balance образует лёгкую пену, смывает повседневные загрязнения и излишки себума. После умывания кожа остаётся мягкой. Большая упаковка, 1000 мл.",
+          "benefits": [
+            "Ежедневное очищение",
+            "Мягкость после умывания"
+          ],
+          "steps": [
+            "После снятия макияжа распределите гель по лицу.",
+            "Мягко очистите кожу и смойте тёплой водой."
+          ],
+          "precautions": [
+            "Только для наружного применения. При раздражении прекратите использование."
+          ]
+        },
+        "en": {
+          "description": "Pure Balance creates a light lather to wash away everyday buildup and excess oil. Skin feels soft after rinsing. Large size — 1000 ml.",
+          "benefits": [
+            "Daily cleansing",
+            "A soft after-wash feel"
+          ],
+          "steps": [
+            "After removing makeup, spread gel over the face.",
+            "Cleanse gently and rinse with lukewarm water."
+          ],
+          "precautions": [
+            "For external use. Stop using if irritation occurs."
+          ]
+        },
+        "tm": {
+          "description": "Pure Balance geli ýeňil köpürjik emele getirip, gündelik hapalary we artykmaç ýagy aýyrýar. Ýuwlandan soň deri ýumşak bolýar. Uly gaplama, 1000 ml.",
+          "benefits": [
+            "Gündelik arassalama",
+            "Ýuwlandan soň ýumşaklyk"
+          ],
+          "steps": [
+            "Makiýaž aýrylandan soň geli ýüzüňize paýlaň.",
+            "Ýuwaş arassalap, ýyly suw bilen ýuwuň."
+          ],
+          "precautions": [
+            "Diňe daşky ulanmak üçin. Gyjyndyrma ýüze çyksa, ulanmagy bes ediň."
+          ]
+        }
+      },
+      "sources": [
+        {
+          "url": "https://hubislab.com/bbs/page.php?hid=en_item&category=pure_balance_line&it_id=RCG",
+          "title": "HUBISLAB — Refreshing Cleansing Gel"
+        }
+      ]
+    }
+  },
+  {
+    "slugs": [
+      "imported-osvezhayuschiy-ochischayuschiy-gel-pure-balance-2-ml-27"
+    ],
+    "care": {
+      "schemaVersion": 1,
+      "skinTypes": [],
+      "concerns": [
+        "cleansing",
+        "hydration"
+      ],
+      "careType": "home",
+      "verification": "verified",
+      "locales": {
+        "ru": {
+          "description": "Мягкий гель Pure Balance образует лёгкую пену, смывает повседневные загрязнения и излишки себума. После умывания кожа остаётся мягкой. Пробник 2 мл.",
+          "benefits": [
+            "Ежедневное очищение",
+            "Мягкость после умывания"
+          ],
+          "steps": [
+            "После снятия макияжа распределите гель по лицу.",
+            "Мягко очистите кожу и смойте тёплой водой."
+          ],
+          "precautions": [
+            "Только для наружного применения. При раздражении прекратите использование."
+          ]
+        },
+        "en": {
+          "description": "Pure Balance creates a light lather to wash away everyday buildup and excess oil. Skin feels soft after rinsing. Sample size — 2 ml.",
+          "benefits": [
+            "Daily cleansing",
+            "A soft after-wash feel"
+          ],
+          "steps": [
+            "After removing makeup, spread gel over the face.",
+            "Cleanse gently and rinse with lukewarm water."
+          ],
+          "precautions": [
+            "For external use. Stop using if irritation occurs."
+          ]
+        },
+        "tm": {
+          "description": "Pure Balance geli ýeňil köpürjik emele getirip, gündelik hapalary we artykmaç ýagy aýyrýar. Ýuwlandan soň deri ýumşak bolýar. 2 ml göwrümli synag nusgasy.",
           "benefits": [
             "Gündelik arassalama",
             "Ýuwlandan soň ýumşaklyk"
@@ -485,7 +942,7 @@
       "verification": "partial",
       "locales": {
         "ru": {
-          "description": "Гель HUBISLAB в формате 15 мл. В исходном каталоге точное название не указано; назначение требует сверки с упаковкой.",
+          "description": "Гель HUBISLAB в компактном формате. Если вы подбираете гель из конкретной серии, уточните её у магазина перед заказом. Объём — 15 мл.",
           "benefits": [
             "Компактный формат",
             "Точный продукт уточняется"
@@ -499,7 +956,7 @@
           ]
         },
         "en": {
-          "description": "HUBISLAB gel in a 15 ml format. The source catalog omits the exact name; check the pack to confirm its purpose.",
+          "description": "HUBISLAB gel in a compact size. If you need a particular product line, check the exact version with the store before ordering. Pack size — 15 ml.",
           "benefits": [
             "Compact format",
             "Exact product awaiting confirmation"
@@ -513,7 +970,7 @@
           ]
         },
         "tm": {
-          "description": "15 ml görnüşli HUBISLAB geli. Başlangyç katalogda takyk ady ýok; maksadyny gapdan barlaň.",
+          "description": "Kiçi gaplamadaky HUBISLAB geli. Belli bir tapgyrdaky geli gözleýän bolsaňyz, sargyt etmezden öň görnüşini dükandan anyklaň. Göwrümi 15 ml.",
           "benefits": [
             "Ykjam görnüş",
             "Takyk önüm anyklanylýar"
@@ -549,7 +1006,7 @@
       "verification": "verified",
       "locales": {
         "ru": {
-          "description": "Гель для умывания с салициловой кислотой и зелёным чаем. Особенно ориентирован на жирную кожу и загрязнённые поры.",
+          "description": "Гель A.C Clearing с салициловой кислотой и зелёным чаем помогает смыть излишки себума и очистить поры. Подходит для кожи, склонной к жирному блеску. Большая упаковка, 500 мл.",
           "benefits": [
             "Очищение пор",
             "Удаление избытка себума"
@@ -564,7 +1021,7 @@
           "frequency": "Утром и вечером, с учётом переносимости."
         },
         "en": {
-          "description": "A cleanser with salicylic acid and green tea. Particularly suited to oily skin and congested-looking pores.",
+          "description": "A.C Clearing gel with salicylic acid and green tea helps wash away excess oil and clear buildup around the pores. Designed for skin prone to shine. Large size — 500 ml.",
           "benefits": [
             "Pore cleansing",
             "Removes excess oil"
@@ -579,7 +1036,7 @@
           "frequency": "Morning and evening, as tolerated."
         },
         "tm": {
-          "description": "Salisil turşuly we gök çaýly ýuwujy gel. Esasan ýagly deri we hapalanan öýjükler üçin.",
+          "description": "Salisil kislotasy we gök çaý goşulan A.C Clearing geli artykmaç ýagy aýyrmaga we deriniň öýjüklerini arassalamaga kömek edýär. Ýagly ýaldyrawuga meýilli deri üçin niýetlenendir. Uly gaplama, 500 ml.",
           "benefits": [
             "Öýjükleri arassalamak",
             "Artykmaç ýagy aýyrmak"
@@ -619,7 +1076,7 @@
       "verification": "verified",
       "locales": {
         "ru": {
-          "description": "Мицеллярное средство для снятия макияжа с губ и области глаз. Растительные компоненты поддерживают комфорт кожи.",
+          "description": "Мицеллярное средство Pure Balance бережно снимает макияж с губ и век. Подходит для первого этапа очищения перед умыванием. Объём — 200 мл.",
           "benefits": [
             "Снятие макияжа",
             "Бережное очищение"
@@ -633,7 +1090,7 @@
           ]
         },
         "en": {
-          "description": "A micellar remover for lip and eye makeup. Botanical ingredients help maintain skin comfort.",
+          "description": "Pure Balance micellar remover gently lifts makeup from the lips and eyelids. Use it as the first step in your cleansing routine. Pack size — 200 ml.",
           "benefits": [
             "Makeup removal",
             "Gentle cleansing"
@@ -647,7 +1104,7 @@
           ]
         },
         "tm": {
-          "description": "Dodaklaryň we göz töwereginiň makiýažyny aýyrýan miselýar serişde. Ösümlik düzümleri deriniň rahatlygyny goldaýar.",
+          "description": "Pure Balance misellýar serişdesi dodaklardaky we gabaklardaky makiýažy ýuwaşlyk bilen aýyrýar. Ýüzüňizi ýuwmazdan öň arassalamagyň ilkinji ädiminde ulanylýar. Göwrümi 200 ml.",
           "benefits": [
             "Makiýažy aýyrmak",
             "Ýumşak arassalama"
@@ -671,8 +1128,7 @@
   },
   {
     "slugs": [
-      "imported-chistoe-osvezhayuschee-ochischayuschee-moloko-balansa-200ml-37",
-      "imported-chistyaschee-moloko-pure-balance-refreshing-1000-ml-49"
+      "imported-chistoe-osvezhayuschee-ochischayuschee-moloko-balansa-200ml-37"
     ],
     "care": {
       "schemaVersion": 1,
@@ -688,7 +1144,7 @@
       "verification": "verified",
       "locales": {
         "ru": {
-          "description": "Очищающее молочко для снятия макияжа и загрязнений. Подходит для деликатного очищения, когда коже нужен мягкий уход.",
+          "description": "Молочко Pure Balance мягко удаляет макияж и повседневные загрязнения. Кремовая текстура легко распределяется по коже и оставляет её мягкой. Объём — 200 мл.",
           "benefits": [
             "Удаление макияжа",
             "Поддержка мягкости кожи"
@@ -702,7 +1158,7 @@
           ]
         },
         "en": {
-          "description": "A cleansing milk that removes makeup and impurities. Suitable for delicate cleansing when skin needs a gentle routine.",
+          "description": "Pure Balance cleansing milk lifts makeup and everyday buildup. Its creamy texture spreads easily and leaves skin feeling soft. Pack size — 200 ml.",
           "benefits": [
             "Makeup removal",
             "Supports skin softness"
@@ -716,7 +1172,7 @@
           ]
         },
         "tm": {
-          "description": "Makiýažy we hapalary aýyrýan arassalaýjy süýt. Derä ýumşak ideg gerek bolanda näzik arassalama üçin.",
+          "description": "Pure Balance arassalaýjy süýdi makiýažy we gündelik hapalary aýyrýar. Krem görnüşli serişde derä aňsat ýaýraýar we ony ýumşadýar. Göwrümi 200 ml.",
           "benefits": [
             "Makiýažy aýyrmak",
             "Deriniň ýumşaklygyny goldamak"
@@ -740,7 +1196,141 @@
   },
   {
     "slugs": [
-      "imported-ochischayuschaya-pena-moisture-max-150-ml-38",
+      "imported-chistyaschee-moloko-pure-balance-refreshing-1000-ml-49"
+    ],
+    "care": {
+      "schemaVersion": 1,
+      "skinTypes": [
+        "all"
+      ],
+      "concerns": [
+        "cleansing",
+        "makeup",
+        "hydration"
+      ],
+      "careType": "home",
+      "verification": "verified",
+      "locales": {
+        "ru": {
+          "description": "Молочко Pure Balance мягко удаляет макияж и повседневные загрязнения. Кремовая текстура легко распределяется по коже и оставляет её мягкой. Большая упаковка, 1000 мл.",
+          "benefits": [
+            "Удаление макияжа",
+            "Поддержка мягкости кожи"
+          ],
+          "steps": [
+            "Распределите по лицу и мягко помассируйте круговыми движениями.",
+            "Снимите остатки салфеткой или смойте тёплой водой."
+          ],
+          "precautions": [
+            "Только для наружного применения. При раздражении прекратите использование."
+          ]
+        },
+        "en": {
+          "description": "Pure Balance cleansing milk lifts makeup and everyday buildup. Its creamy texture spreads easily and leaves skin feeling soft. Large size — 1000 ml.",
+          "benefits": [
+            "Makeup removal",
+            "Supports skin softness"
+          ],
+          "steps": [
+            "Spread over the face and massage in gentle circles.",
+            "Wipe away residue or rinse with lukewarm water."
+          ],
+          "precautions": [
+            "For external use. Stop using if irritation occurs."
+          ]
+        },
+        "tm": {
+          "description": "Pure Balance arassalaýjy süýdi makiýažy we gündelik hapalary aýyrýar. Krem görnüşli serişde derä aňsat ýaýraýar we ony ýumşadýar. Uly gaplama, 1000 ml.",
+          "benefits": [
+            "Makiýažy aýyrmak",
+            "Deriniň ýumşaklygyny goldamak"
+          ],
+          "steps": [
+            "Ýüzüňize paýlap, tegelek hereketler bilen ýuwaş owkalaň.",
+            "Galyndylary salfetka bilen aýryň ýa-da ýyly suw bilen ýuwuň."
+          ],
+          "precautions": [
+            "Diňe daşky ulanmak üçin. Gyjyndyrma ýüze çyksa, ulanmagy bes ediň."
+          ]
+        }
+      },
+      "sources": [
+        {
+          "url": "https://hubislab.com/bbs/page.php?hid=en_item&category=pure_balance_line&it_id=RCM",
+          "title": "HUBISLAB — Refreshing Cleansing Milk"
+        }
+      ]
+    }
+  },
+  {
+    "slugs": [
+      "imported-ochischayuschaya-pena-moisture-max-150-ml-38"
+    ],
+    "care": {
+      "schemaVersion": 1,
+      "skinTypes": [
+        "dry"
+      ],
+      "concerns": [
+        "cleansing",
+        "hydration"
+      ],
+      "careType": "home",
+      "verification": "verified",
+      "locales": {
+        "ru": {
+          "description": "Пенка Moisture Max с гиалуроновым комплексом смывает загрязнения и помогает сохранить мягкость кожи после умывания. Объём — 150 мл.",
+          "benefits": [
+            "Очищение загрязнений",
+            "Уход без ощущения сухости"
+          ],
+          "steps": [
+            "Смочите лицо и вспеньте средство с водой.",
+            "Мягко помассируйте круговыми движениями и смойте тёплой водой."
+          ],
+          "precautions": [
+            "Только для наружного применения. При раздражении прекратите использование."
+          ]
+        },
+        "en": {
+          "description": "Moisture Max cleansing foam with a hyaluronic complex washes away buildup and helps skin stay soft after rinsing. Pack size — 150 ml.",
+          "benefits": [
+            "Removes impurities",
+            "Comfort for dry skin"
+          ],
+          "steps": [
+            "Wet the face and lather the product with water.",
+            "Massage gently in circles and rinse with lukewarm water."
+          ],
+          "precautions": [
+            "For external use. Stop using if irritation occurs."
+          ]
+        },
+        "tm": {
+          "description": "Gialuron toplumly Moisture Max köpürjigi hapalary aýyrýar we ýuwlandan soň deriniň ýumşaklygyny saklamaga kömek edýär. Göwrümi 150 ml.",
+          "benefits": [
+            "Hapalary aýyrmak",
+            "Gury derä rahatlyk"
+          ],
+          "steps": [
+            "Ýüzüňizi çygladyp, serişdäni suw bilen köpürjiklendiň.",
+            "Tegelek hereketler bilen ýuwaş owkalap, ýyly suw bilen ýuwuň."
+          ],
+          "precautions": [
+            "Diňe daşky ulanmak üçin. Gyjyndyrma ýüze çyksa, ulanmagy bes ediň."
+          ]
+        }
+      },
+      "sources": [
+        {
+          "url": "https://hubislab.com/bbs/page.php?hid=en_item&category=moisture_max_line&it_id=MMCF",
+          "title": "HUBISLAB — Moisture Max Cleansing Foam"
+        }
+      ]
+    }
+  },
+  {
+    "slugs": [
       "imported-ochischayuschaya-penka-moisture-max-1-5-ml-58"
     ],
     "care": {
@@ -756,7 +1346,7 @@
       "verification": "verified",
       "locales": {
         "ru": {
-          "description": "Пенка Moisture Max с гиалуроновым комплексом. Очищает кожу, сохраняя мягкое и комфортное ощущение после умывания.",
+          "description": "Пенка Moisture Max с гиалуроновым комплексом смывает загрязнения и помогает сохранить мягкость кожи после умывания. Пробник 1,5 мл.",
           "benefits": [
             "Очищение загрязнений",
             "Уход без ощущения сухости"
@@ -770,7 +1360,7 @@
           ]
         },
         "en": {
-          "description": "Moisture Max foam with a hyaluronic complex. Cleanses while maintaining a soft, comfortable after-wash feel.",
+          "description": "Moisture Max cleansing foam with a hyaluronic complex washes away buildup and helps skin stay soft after rinsing. Sample size — 1.5 ml.",
           "benefits": [
             "Removes impurities",
             "Comfort for dry skin"
@@ -784,7 +1374,7 @@
           ]
         },
         "tm": {
-          "description": "Gialuron toplumly Moisture Max köpürjigi. Arassalap, ýuwlandan soň ýumşak we rahat duýgyny saklaýar.",
+          "description": "Gialuron toplumly Moisture Max köpürjigi hapalary aýyrýar we ýuwlandan soň deriniň ýumşaklygyny saklamaga kömek edýär. 1.5 ml göwrümli synag nusgasy.",
           "benefits": [
             "Hapalary aýyrmak",
             "Gury derä rahatlyk"
@@ -822,7 +1412,7 @@
       "verification": "verified",
       "locales": {
         "ru": {
-          "description": "Увлажняющий мист для обновления ухода в течение дня. Можно использовать вместо тонера и поверх макияжа.",
+          "description": "Мелкодисперсный мист Moisture Max освежает кожу, когда в течение дня появляется сухость. Его можно использовать вместо тонера или распылять поверх макияжа. Объём — 120 мл.",
           "benefits": [
             "Дополнительная влага",
             "Освежающий уход"
@@ -836,7 +1426,7 @@
           ]
         },
         "en": {
-          "description": "A hydrating mist for refreshing skin through the day. Can replace toner or be used over makeup.",
+          "description": "Moisture Max delivers a fine, refreshing mist when skin feels dry during the day. It doubles as a toner and can be sprayed over makeup. Pack size — 120 ml.",
           "benefits": [
             "Extra hydration",
             "Refreshing care"
@@ -850,7 +1440,7 @@
           ]
         },
         "tm": {
-          "description": "Günüň dowamynda derini täzelemek üçin çyglandyryjy mist. Toneriň ýerine ýa-da makiýažyň üstünden ulanyp bolýar.",
+          "description": "Moisture Max ownuk damjalar görnüşinde pürkülip, günüň dowamynda guraýan derini tämizleýär. Toneriň ýerine ýa-da makiýažyň üstünden ulanyp bolýar. Göwrümi 120 ml.",
           "benefits": [
             "Goşmaça çyglylyk",
             "Täzeleýji ideg"
@@ -889,7 +1479,7 @@
       "verification": "verified",
       "locales": {
         "ru": {
-          "description": "Лёгкое увлажняющее средство с текстурой эмульсии. Гиалуроновый комплекс помогает сухой коже сохранять мягкость.",
+          "description": "Лёгкая эмульсия Moisture Max с гиалуроновым комплексом увлажняет сухую кожу. Мягкая текстура хорошо распределяется и помогает уменьшить ощущение стянутости. Объём — 120 мл.",
           "benefits": [
             "Увлажнение сухой кожи",
             "Лёгкая текстура"
@@ -903,7 +1493,7 @@
           ]
         },
         "en": {
-          "description": "A light moisturizer with an emulsion texture. Its hyaluronic complex helps dry skin stay soft.",
+          "description": "Moisture Max is a lightweight emulsion with a hyaluronic complex for dry skin. It spreads easily and helps relieve that tight feeling. Pack size — 120 ml.",
           "benefits": [
             "Hydrates dry skin",
             "Lightweight texture"
@@ -917,7 +1507,7 @@
           ]
         },
         "tm": {
-          "description": "Emulsiýa gurluşly ýeňil çyglandyryjy. Gialuron toplumy gury deriniň ýumşaklygyny saklamaga kömek edýär.",
+          "description": "Gialuron toplumly ýeňil Moisture Max emulsiýasy gury derini çyglandyrýar. Derä aňsat ýaýraýar we dartgynlylyk duýgusyny azaltmaga kömek edýär. Göwrümi 120 ml.",
           "benefits": [
             "Gury derini çyglandyrmak",
             "Ýeňil gurluş"
@@ -941,7 +1531,74 @@
   },
   {
     "slugs": [
-      "imported-reshenie-dlya-aktivnogo-kontrolya-ac-clearing-120-ml-42",
+      "imported-reshenie-dlya-aktivnogo-kontrolya-ac-clearing-120-ml-42"
+    ],
+    "care": {
+      "schemaVersion": 1,
+      "skinTypes": [
+        "oily"
+      ],
+      "concerns": [
+        "oil-control",
+        "blemishes",
+        "hydration"
+      ],
+      "careType": "home",
+      "verification": "verified",
+      "locales": {
+        "ru": {
+          "description": "Тонизирующий лосьон A.C Clearing дополняет очищение жирной кожи. Помогает поддерживать баланс влаги и себума перед нанесением увлажняющего средства. Объём — 120 мл.",
+          "benefits": [
+            "Контроль жирного блеска",
+            "Комфорт после очищения"
+          ],
+          "steps": [
+            "После умывания смочите средством ватный диск.",
+            "Мягко протрите лицо от центра к краям; можно нанести на шею."
+          ],
+          "precautions": [
+            "Только для наружного применения. При раздражении прекратите использование."
+          ]
+        },
+        "en": {
+          "description": "A.C Clearing toning lotion follows cleansing in an oily skin routine. It helps balance oil and moisture before you apply your moisturiser. Pack size — 120 ml.",
+          "benefits": [
+            "Helps manage oily shine",
+            "Comfort after cleansing"
+          ],
+          "steps": [
+            "After washing, wet a cotton pad with the lotion.",
+            "Sweep gently from the centre outward; it can also be applied to the neck."
+          ],
+          "precautions": [
+            "For external use. Stop using if irritation occurs."
+          ]
+        },
+        "tm": {
+          "description": "A.C Clearing losýony ýagly derini arassalandan soň ulanylýar. Çyglandyryjy serişdäni çalmazdan öň ýag bilen çyglylygyň deňagramlylygyny saklamaga kömek edýär. Göwrümi 120 ml.",
+          "benefits": [
+            "Ýagly ýalpyldyny azaltmak",
+            "Arassalamadan soň rahatlyk"
+          ],
+          "steps": [
+            "Ýuwlandan soň pagtany losýon bilen çygladyň.",
+            "Ýüzüň ortasyndan gyralaryna ýuwaş süpüriň; boýnuňyza hem çalyp bolýar."
+          ],
+          "precautions": [
+            "Diňe daşky ulanmak üçin. Gyjyndyrma ýüze çyksa, ulanmagy bes ediň."
+          ]
+        }
+      },
+      "sources": [
+        {
+          "url": "https://hubislab.com/bbs/page.php?hid=en_item&category=ac_clearing_line&it_id=ACS",
+          "title": "HUBISLAB — Active Control Solution"
+        }
+      ]
+    }
+  },
+  {
+    "slugs": [
       "imported-reshenie-dlya-aktivnogo-kontrolya-ac-clearing-500-ml-52"
     ],
     "care": {
@@ -958,7 +1615,7 @@
       "verification": "verified",
       "locales": {
         "ru": {
-          "description": "Тонизирующий лосьон для жирной кожи, склонной к несовершенствам. Поддерживает баланс влаги и себума после очищения.",
+          "description": "Тонизирующий лосьон A.C Clearing дополняет очищение жирной кожи. Помогает поддерживать баланс влаги и себума перед нанесением увлажняющего средства. Большая упаковка, 500 мл.",
           "benefits": [
             "Контроль жирного блеска",
             "Комфорт после очищения"
@@ -972,7 +1629,7 @@
           ]
         },
         "en": {
-          "description": "A toning lotion for oily, blemish-prone skin. Supports moisture and oil balance after cleansing.",
+          "description": "A.C Clearing toning lotion follows cleansing in an oily skin routine. It helps balance oil and moisture before you apply your moisturiser. Large size — 500 ml.",
           "benefits": [
             "Helps manage oily shine",
             "Comfort after cleansing"
@@ -986,7 +1643,7 @@
           ]
         },
         "tm": {
-          "description": "Ýagly, düwürtiklere meýilli deri üçin tonikleýji losýon. Arassalamadan soň çyglylyk we ýag deňagramlylygyny goldaýar.",
+          "description": "A.C Clearing losýony ýagly derini arassalandan soň ulanylýar. Çyglandyryjy serişdäni çalmazdan öň ýag bilen çyglylygyň deňagramlylygyny saklamaga kömek edýär. Uly gaplama, 500 ml.",
           "benefits": [
             "Ýagly ýalpyldyny azaltmak",
             "Arassalamadan soň rahatlyk"
@@ -1026,7 +1683,7 @@
       "verification": "verified",
       "locales": {
         "ru": {
-          "description": "Вечерний крем для ухода за неровным тоном и тусклостью. Масло ши дополняет формулу смягчающим действием.",
+          "description": "Вечерний крем Derma Max Brightening Clinic для тусклой кожи с неровным тоном. Масло ши смягчает сухие участки и делает кожу более гладкой на ощупь. Масса — 50 г.",
           "benefits": [
             "Более ровный вид тона",
             "Питание сухих участков"
@@ -1041,7 +1698,7 @@
           "frequency": "Вечером, последним этапом ухода."
         },
         "en": {
-          "description": "An evening cream for uneven tone and dullness. Shea butter adds softening care.",
+          "description": "Derma Max Brightening Clinic is an evening cream for a dull, uneven complexion. Shea butter softens dry areas for a smoother feel. Pack size — 50 g.",
           "benefits": [
             "More even-looking tone",
             "Care for dry patches"
@@ -1056,7 +1713,7 @@
           "frequency": "Evening, as the final skincare step."
         },
         "tm": {
-          "description": "Deň däl reňk we solgunlyk üçin agşam kremi. Şi ýagy ýumşadyjy ideg berýär.",
+          "description": "Agşamky ideg üçin Derma Max Brightening Clinic kremi reňki deň bolmadyk, öçügsi derä niýetlenendir. Şi ýagy gury ýerleri ýumşadyp, derini has tekiz edýär. Agramy 50 g.",
           "benefits": [
             "Has deň görünýän reňk",
             "Gury ýerlere ideg"
@@ -1096,7 +1753,7 @@
       "verification": "verified",
       "locales": {
         "ru": {
-          "description": "Увлажняющий флюид Bio Cell для кожи с нехваткой влаги. Поддерживает мягкость и комфорт сухих участков.",
+          "description": "Увлажняющий флюид Bio Cell для профессионального ухода за обезвоженной кожей. Помогает смягчить сухие участки и уменьшить ощущение стянутости. В упаковке 12 ампул по 2 мл.",
           "benefits": [
             "Увлажнение",
             "Мягкость кожи"
@@ -1110,7 +1767,7 @@
           ]
         },
         "en": {
-          "description": "A moisturizing Bio Cell fluid for dehydrated-feeling skin. Supports softness and comfort in dry areas.",
+          "description": "A hydrating Bio Cell fluid for professional care of moisture-depleted skin. It helps soften dry patches and ease tightness. Each pack contains 12 ampoules of 2 ml each.",
           "benefits": [
             "Hydration",
             "Skin softness"
@@ -1124,7 +1781,7 @@
           ]
         },
         "tm": {
-          "description": "Çyglylygy ýetmeýän deri üçin Bio Cell flýuidi. Gury ýerleriň ýumşaklygyny we rahatlygyny goldaýar.",
+          "description": "Çyglylygyny ýitiren deri üçin hünärmenleriň ulanýan Bio Cell flýuidi gury ýerleri ýumşatmaga we dartgynlylyk duýgusyny azaltmaga kömek edýär. Gaplamada hersi 2 ml bolan 12 ampula bar.",
           "benefits": [
             "Çyglylyk",
             "Deriniň ýumşaklygy"
@@ -1164,7 +1821,7 @@
       "verification": "verified",
       "locales": {
         "ru": {
-          "description": "Флюид Bio Cell с чайным деревом для жирной кожи с несовершенствами. Это несмываемый этап ухода, а не средство для умывания.",
+          "description": "Флюид Bio Cell с чайным деревом для профессионального ухода за жирной кожей с несовершенствами. Средство оставляют на коже после нанесения. В упаковке 12 ампул по 2 мл.",
           "benefits": [
             "Баланс себума",
             "Увлажнение кожи"
@@ -1178,7 +1835,7 @@
           ]
         },
         "en": {
-          "description": "A tea-tree Bio Cell fluid for oily, blemish-prone skin. This is a leave-on care step, not a face wash.",
+          "description": "A professional Bio Cell fluid with tea tree for oily, blemish-prone skin. The lightweight formula stays on the skin after application. Each pack contains 12 ampoules of 2 ml each.",
           "benefits": [
             "Oil-balancing care",
             "Skin hydration"
@@ -1192,7 +1849,7 @@
           ]
         },
         "tm": {
-          "description": "Ýagly, düwürtiklere meýilli deri üçin çaý agaçly Bio Cell flýuidi. Ýuwujy däl, deride galdyrylýan idegdir.",
+          "description": "Çaý agajy goşulan Bio Cell flýuidi ýagly, düwürtik döremäge meýilli derä hünärmen idegi üçin niýetlenendir. Çalnandan soň ýuwulmaýar. Gaplamada hersi 2 ml bolan 12 ampula bar.",
           "benefits": [
             "Ýag deňagramlylygy",
             "Deriniň çyglylygy"
@@ -1229,7 +1886,7 @@
       "verification": "verified",
       "locales": {
         "ru": {
-          "description": "Лёгкий флюид Bio Cell с арбутином и экстрактом зелёного чая. Уход для более ровного и сияющего вида кожи.",
+          "description": "Профессиональный флюид Bio Cell с арбутином и экстрактом зелёного чая. Помогает придать тусклой коже более ровный тон и естественное сияние. В упаковке 12 ампул по 2 мл.",
           "benefits": [
             "Уход за неровным тоном",
             "Сияние и увлажнение"
@@ -1243,7 +1900,7 @@
           ]
         },
         "en": {
-          "description": "A lightweight Bio Cell fluid with arbutin and green tea extract. For a more even, radiant-looking complexion.",
+          "description": "A professional Bio Cell fluid with arbutin and green tea extract. It helps give dull skin a more even tone and a natural glow. Each pack contains 12 ampoules of 2 ml each.",
           "benefits": [
             "Care for uneven tone",
             "Radiance and hydration"
@@ -1257,7 +1914,7 @@
           ]
         },
         "tm": {
-          "description": "Arbutinli we gök çaý ekstraktly ýeňil Bio Cell flýuidi. Deriniň has deň we şöhle saçýan görnüşi üçin.",
+          "description": "Arbutin we gök çaý ekstrakty goşulan Bio Cell flýuidi hünärmenler üçin niýetlenendir. Öçügsi deriniň reňkini deňleşdirmäge we tebigy öwüşginini dikeltmäge kömek edýär. Gaplamada hersi 2 ml bolan 12 ampula bar.",
           "benefits": [
             "Deň däl reňk üçin ideg",
             "Şöhle we çyglylyk"
@@ -1294,7 +1951,7 @@
       "verification": "verified",
       "locales": {
         "ru": {
-          "description": "Пептидный флюид Bio Cell для ухода за упругостью. Поддерживает увлажнённый, более гладкий вид кожи с мелкими линиями.",
+          "description": "Пептидный флюид Bio Cell для профессионального ухода за кожей с мелкими линиями. Увлажняет и помогает коже выглядеть более гладкой и упругой. В упаковке 12 ампул по 2 мл.",
           "benefits": [
             "Уход за упругостью",
             "Смягчение кожи"
@@ -1308,7 +1965,7 @@
           ]
         },
         "en": {
-          "description": "Bio Cell peptide fluid for firmness-focused care. Supports a hydrated, smoother appearance in skin with fine lines.",
+          "description": "A professional Bio Cell peptide fluid for skin with fine lines. It hydrates and helps skin look smoother and firmer. Each pack contains 12 ampoules of 2 ml each.",
           "benefits": [
             "Firmness-focused care",
             "Skin softening"
@@ -1322,7 +1979,7 @@
           ]
         },
         "tm": {
-          "description": "Maýyşgaklyk üçin Bio Cell peptid flýuidi. Ownuk çyzykly deriniň çygly we tekiz görnüşini goldaýar.",
+          "description": "Peptidli Bio Cell flýuidi ownuk ýygyrtly derä hünärmen idegi üçin niýetlenendir. Derini çyglandyryp, has tekiz we çeýe görünmegine ýardam edýär. Gaplamada hersi 2 ml bolan 12 ampula bar.",
           "benefits": [
             "Maýyşgaklyk üçin ideg",
             "Derini ýumşatmak"
@@ -1362,7 +2019,7 @@
       "verification": "verified",
       "locales": {
         "ru": {
-          "description": "Тонирующий бальзам Herb 8 сочетает уход и естественное покрытие. Помогает визуально выровнять кожу и поддержать её комфорт.",
+          "description": "Тонирующий бальзам Herb 8 даёт лёгкое покрытие с естественным финишем. Помогает визуально выровнять тон и смягчить кожу. Масса — 50 г.",
           "benefits": [
             "Естественное покрытие",
             "Комфорт чувствительной кожи"
@@ -1376,7 +2033,7 @@
           ]
         },
         "en": {
-          "description": "Herb 8 tinted balm combines skincare with natural-looking coverage. Helps even the skin’s appearance and maintain comfort.",
+          "description": "Herb 8 tinted balm offers light coverage with a natural finish. It softens skin and makes the complexion look more even. Pack size — 50 g.",
           "benefits": [
             "Natural-looking coverage",
             "Comfort for sensitive skin"
@@ -1390,7 +2047,7 @@
           ]
         },
         "tm": {
-          "description": "Herb 8 reňk beriji balzamy idegi we tebigy örtügi birleşdirýär. Deriniň görnüşini deňleşdirmäge we rahatlygy saklamaga kömek edýär.",
+          "description": "Herb 8 reňk beriji balzamy deride ýeňil, tebigy örtük döredýär. Derini ýumşadyp, ýüzüň reňkiniň has deň görünmegine kömek edýär. Agramy 50 g.",
           "benefits": [
             "Tebigy görünýän örtük",
             "Duýgur derä rahatlyk"
@@ -1429,7 +2086,7 @@
       "verification": "verified",
       "locales": {
         "ru": {
-          "description": "Успокаивающий гель с ромашкой, розой и ирисом. Для кожи, которой нужны увлажнение и комфорт при видимом покраснении.",
+          "description": "Гель Post Rays с ромашкой, розой и ирисом увлажняет и освежает кожу. Подходит для успокаивающего ухода, когда заметно покраснение. Большая упаковка, 500 мл.",
           "benefits": [
             "Успокаивающий уход",
             "Сохранение влаги"
@@ -1443,7 +2100,7 @@
           ]
         },
         "en": {
-          "description": "A soothing gel with chamomile, rose and iris. For skin needing hydration and comfort when redness is visible.",
+          "description": "Post Rays gel with chamomile, rose and iris hydrates and refreshes the skin. A soothing option for skin prone to visible redness. Large size — 500 ml.",
           "benefits": [
             "Soothing care",
             "Moisture support"
@@ -1457,7 +2114,7 @@
           ]
         },
         "tm": {
-          "description": "Çopantelpekli, bägülli we irisli rahatlandyryjy gel. Gyzarma görünende çyglylyk we rahatlyk gerek bolan deri üçin.",
+          "description": "Çopantelpek, bägül we iris goşulan Post Rays geli derini çyglandyrýar we tämizleýär. Gyzarmaga meýilli derini köşeşdirmek üçin amatlydyr. Uly gaplama, 500 ml.",
           "benefits": [
             "Rahatlandyryjy ideg",
             "Çyglylygy goldamak"
@@ -1481,8 +2138,140 @@
   },
   {
     "slugs": [
-      "imported-rastvor-derma-regener-k-posle-rays-1000-ml-51",
-      "imported-regeneriruyuschiy-rastvor-k-post-rays-derma-2-ml-57",
+      "imported-rastvor-derma-regener-k-posle-rays-1000-ml-51"
+    ],
+    "care": {
+      "schemaVersion": 1,
+      "skinTypes": [
+        "sensitive"
+      ],
+      "concerns": [
+        "soothing",
+        "hydration"
+      ],
+      "careType": "home",
+      "verification": "verified",
+      "locales": {
+        "ru": {
+          "description": "Тонизирующий раствор Post Rays Derma Regener K помогает увлажнить чувствительную кожу после очищения. Подготавливает её к нанесению эмульсии или крема. Большая упаковка, 1000 мл.",
+          "benefits": [
+            "Успокаивающий уход",
+            "Подготовка к дальнейшему уходу"
+          ],
+          "steps": [
+            "После очищения смочите ватный диск раствором.",
+            "Мягко проведите от центра лица к краям и по шее."
+          ],
+          "precautions": [
+            "После процедур согласуйте применение со специалистом."
+          ]
+        },
+        "en": {
+          "description": "Post Rays Derma Regener K toning solution helps hydrate sensitive skin after cleansing and prepares it for emulsion or cream. Large size — 1000 ml.",
+          "benefits": [
+            "Soothing care",
+            "Prepares skin for subsequent care"
+          ],
+          "steps": [
+            "After cleansing, dampen a cotton pad with solution.",
+            "Sweep gently from the centre outward and over the neck."
+          ],
+          "precautions": [
+            "After procedures, follow your practitioner’s advice."
+          ]
+        },
+        "tm": {
+          "description": "Post Rays Derma Regener K tonigi arassalanan duýgur derini çyglandyrmaga kömek edýär we ony emulsiýa ýa-da krem çalmaga taýýarlaýar. Uly gaplama, 1000 ml.",
+          "benefits": [
+            "Rahatlandyryjy ideg",
+            "Derini indiki idege taýýarlamak"
+          ],
+          "steps": [
+            "Arassalamadan soň pagtany ergin bilen çygladyň.",
+            "Ýüzüň ortasyndan gyralaryna we boýnuňyza ýuwaş sürtüň."
+          ],
+          "precautions": [
+            "Proseduralardan soň hünärmeniň maslahatyna eýeriň."
+          ]
+        }
+      },
+      "sources": [
+        {
+          "url": "https://hubislab.com/bbs/page.php?hid=en_item&category=post_rays_line&it_id=DRKS",
+          "title": "HUBISLAB — Derma Regener K Solution"
+        }
+      ]
+    }
+  },
+  {
+    "slugs": [
+      "imported-regeneriruyuschiy-rastvor-k-post-rays-derma-2-ml-57"
+    ],
+    "care": {
+      "schemaVersion": 1,
+      "skinTypes": [
+        "sensitive"
+      ],
+      "concerns": [
+        "soothing",
+        "hydration"
+      ],
+      "careType": "home",
+      "verification": "verified",
+      "locales": {
+        "ru": {
+          "description": "Тонизирующий раствор Post Rays Derma Regener K помогает увлажнить чувствительную кожу после очищения. Подготавливает её к нанесению эмульсии или крема. Пробник 2 мл.",
+          "benefits": [
+            "Успокаивающий уход",
+            "Подготовка к дальнейшему уходу"
+          ],
+          "steps": [
+            "После очищения смочите ватный диск раствором.",
+            "Мягко проведите от центра лица к краям и по шее."
+          ],
+          "precautions": [
+            "После процедур согласуйте применение со специалистом."
+          ]
+        },
+        "en": {
+          "description": "Post Rays Derma Regener K toning solution helps hydrate sensitive skin after cleansing and prepares it for emulsion or cream. Sample size — 2 ml.",
+          "benefits": [
+            "Soothing care",
+            "Prepares skin for subsequent care"
+          ],
+          "steps": [
+            "After cleansing, dampen a cotton pad with solution.",
+            "Sweep gently from the centre outward and over the neck."
+          ],
+          "precautions": [
+            "After procedures, follow your practitioner’s advice."
+          ]
+        },
+        "tm": {
+          "description": "Post Rays Derma Regener K tonigi arassalanan duýgur derini çyglandyrmaga kömek edýär we ony emulsiýa ýa-da krem çalmaga taýýarlaýar. 2 ml göwrümli synag nusgasy.",
+          "benefits": [
+            "Rahatlandyryjy ideg",
+            "Derini indiki idege taýýarlamak"
+          ],
+          "steps": [
+            "Arassalamadan soň pagtany ergin bilen çygladyň.",
+            "Ýüzüň ortasyndan gyralaryna we boýnuňyza ýuwaş sürtüň."
+          ],
+          "precautions": [
+            "Proseduralardan soň hünärmeniň maslahatyna eýeriň."
+          ]
+        }
+      },
+      "sources": [
+        {
+          "url": "https://hubislab.com/bbs/page.php?hid=en_item&category=post_rays_line&it_id=DRKS",
+          "title": "HUBISLAB — Derma Regener K Solution"
+        }
+      ]
+    }
+  },
+  {
+    "slugs": [
       "imported-posle-luchey-derma-regener-k-rastvor-120-ml-102"
     ],
     "care": {
@@ -1498,7 +2287,7 @@
       "verification": "verified",
       "locales": {
         "ru": {
-          "description": "Тонизирующий раствор для чувствительной кожи. Помогает вернуть комфорт после очищения и поддержать увлажнение.",
+          "description": "Тонизирующий раствор Post Rays Derma Regener K помогает увлажнить чувствительную кожу после очищения. Подготавливает её к нанесению эмульсии или крема. Объём — 120 мл.",
           "benefits": [
             "Успокаивающий уход",
             "Подготовка к дальнейшему уходу"
@@ -1512,7 +2301,7 @@
           ]
         },
         "en": {
-          "description": "A toning solution for sensitive skin. Helps restore comfort after cleansing and support hydration.",
+          "description": "Post Rays Derma Regener K toning solution helps hydrate sensitive skin after cleansing and prepares it for emulsion or cream. Pack size — 120 ml.",
           "benefits": [
             "Soothing care",
             "Prepares skin for subsequent care"
@@ -1526,7 +2315,7 @@
           ]
         },
         "tm": {
-          "description": "Duýgur deri üçin tonikleýji ergin. Arassalamadan soň rahatlygy we çyglylygy goldamaga kömek edýär.",
+          "description": "Post Rays Derma Regener K tonigi arassalanan duýgur derini çyglandyrmaga kömek edýär we ony emulsiýa ýa-da krem çalmaga taýýarlaýar. Göwrümi 120 ml.",
           "benefits": [
             "Rahatlandyryjy ideg",
             "Derini indiki idege taýýarlamak"
@@ -1567,7 +2356,7 @@
       "verification": "verified",
       "locales": {
         "ru": {
-          "description": "Профессиональный кислотный пилинг Alpha для обновляющего ухода. Производитель ориентирует его прежде всего на сухую и нормальную кожу.",
+          "description": "Dr. Lacto Peel Alpha — кислотный пилинг для профессионального ухода за нормальной и сухой кожей. Специалист подбирает интенсивность процедуры с учётом состояния кожи. Объём — 50 мл.",
           "benefits": [
             "Выравнивание текстуры",
             "Уход за тусклым тоном"
@@ -1581,7 +2370,7 @@
           ]
         },
         "en": {
-          "description": "Professional Alpha acid peel for resurfacing care. The manufacturer particularly recommends it for dry and normal skin.",
+          "description": "Dr. Lacto Peel Alpha is a professional acid peel for normal and dry skin. A trained practitioner tailors the treatment to the condition of the skin. Pack size — 50 ml.",
           "benefits": [
             "Texture refinement",
             "Care for dull tone"
@@ -1595,7 +2384,7 @@
           ]
         },
         "tm": {
-          "description": "Täzeleýji ideg üçin professional Alpha turşuly pilingi. Öndüriji esasan gury we kadaly deri üçin maslahat berýär.",
+          "description": "Dr. Lacto Peel Alpha kadaly we gury deri üçin professional kislotaly pilingdir. Hünärmen deriniň ýagdaýyna görä amalyň güýçlüligini saýlaýar. Göwrümi 50 ml.",
           "benefits": [
             "Gurluşy tekizlemek",
             "Solgun reňk üçin ideg"
@@ -1635,7 +2424,7 @@
       "verification": "verified",
       "locales": {
         "ru": {
-          "description": "Профессиональный пилинг Beta с AHA, BHA и PHA. Вариант линии Dr. Lacto Peel для жирной кожи.",
+          "description": "Профессиональный пилинг Dr. Lacto Peel Beta сочетает кислоты AHA, BHA и PHA. Формула ориентирована на жирную кожу с неровной текстурой. Объём — 50 мл.",
           "benefits": [
             "Отшелушивающий уход",
             "Более ровная текстура"
@@ -1649,7 +2438,7 @@
           ]
         },
         "en": {
-          "description": "Professional Beta peel with AHA, BHA and PHA. The Dr. Lacto Peel option for oily skin.",
+          "description": "Dr. Lacto Peel Beta combines AHAs, BHAs and PHAs in a professional exfoliating treatment for oily skin with uneven texture. Pack size — 50 ml.",
           "benefits": [
             "Exfoliating care",
             "More even texture"
@@ -1663,7 +2452,7 @@
           ]
         },
         "tm": {
-          "description": "AHA, BHA we PHA bolan professional Beta pilingi. Ýagly deri üçin Dr. Lacto Peel görnüşi.",
+          "description": "Dr. Lacto Peel Beta professional pilinginde AHA, BHA we PHA kislotalary birleşdirilendir. Bu görnüş ýagly, üsti tekiz bolmadyk deri üçin niýetlenendir. Göwrümi 50 ml.",
           "benefits": [
             "Öli öýjükleri aýyrýan ideg",
             "Has tekiz gurluş"
@@ -1699,7 +2488,7 @@
       "verification": "verified",
       "locales": {
         "ru": {
-          "description": "Профессиональный нейтрализатор системы Dr. Lacto Peel. Используется после пилинга Alpha или Beta в рамках протокола процедуры.",
+          "description": "Нейтрализатор Dr. Lacto Peel используют в профессиональном протоколе после пилинга Alpha или Beta. Специалист наносит его на этапе завершения действия кислот. Объём — 200 мл.",
           "benefits": [
             "Завершение этапа пилинга",
             "Поддержка pH-баланса"
@@ -1713,7 +2502,7 @@
           ]
         },
         "en": {
-          "description": "Professional neutralizer for the Dr. Lacto Peel system. Used after Alpha or Beta within the treatment protocol.",
+          "description": "Dr. Lacto Peel pH Neutralizer is used by a professional after the Alpha or Beta peel to bring the acid step of the treatment to a close. Pack size — 200 ml.",
           "benefits": [
             "Completes the peeling stage",
             "Supports pH balance"
@@ -1727,7 +2516,7 @@
           ]
         },
         "tm": {
-          "description": "Dr. Lacto Peel ulgamy üçin professional neýtrallaşdyryjy. Protokola görä Alpha ýa-da Beta pilinginden soň ulanylýar.",
+          "description": "Hünärmen Dr. Lacto Peel pH neýtrallaşdyryjysyny Alpha ýa-da Beta pilinginden soň kislotalaryň täsirini tamamlamak üçin ulanýar. Göwrümi 200 ml.",
           "benefits": [
             "Piling tapgyryny tamamlamak",
             "pH deňagramlylygyny goldamak"
@@ -1767,7 +2556,7 @@
       "verification": "verified",
       "locales": {
         "ru": {
-          "description": "Моделирующая маска с чайным деревом и портулаком. Уход за кожей с избыточным себумом и несовершенствами.",
+          "description": "Моделирующая маска e+ Epiderma с чайным деревом и портулаком для жирной кожи. В салонном уходе помогает освежить кожу и уменьшить видимый блеск. Большая упаковка, 1 кг.",
           "benefits": [
             "Баланс жирной кожи",
             "Успокаивающий уход"
@@ -1782,7 +2571,7 @@
           ]
         },
         "en": {
-          "description": "A modeling mask with tea tree and purslane. For skin with excess oil and blemishes.",
+          "description": "An e+ Epiderma modelling mask with tea tree and purslane for oily skin. Designed for salon care to refresh the complexion and reduce visible shine. Large size — 1 kg.",
           "benefits": [
             "Oil-balancing care",
             "Soothing care"
@@ -1797,7 +2586,7 @@
           ]
         },
         "tm": {
-          "description": "Çaý agaçly we portulakly modelirleýji maska. Artykmaç ýagly we düwürtikli deri üçin ideg.",
+          "description": "Çaý agajy we semzek goşulan e+ Epiderma modelirleýji maskasy ýagly deri üçin niýetlenendir. Salonda derini täzelemäge we ýagly ýaldyrawugy azaltmaga kömek edýär. Uly gaplama, 1 kg.",
           "benefits": [
             "Ýagly deriniň deňagramlylygy",
             "Rahatlandyryjy ideg"
@@ -1838,7 +2627,7 @@
       "verification": "verified",
       "locales": {
         "ru": {
-          "description": "Увлажняющий крем с гиалуроновым комплексом и лёгким финишем. Поддерживает гладкость кожи и помогает удерживать влагу.",
+          "description": "Крем Moisture Max с гиалуроновым комплексом помогает удерживать влагу. Лёгкая текстура смягчает кожу и оставляет её гладкой на ощупь. Масса — 40 г.",
           "benefits": [
             "Увлажнение",
             "Защита от потери влаги"
@@ -1852,7 +2641,7 @@
           ]
         },
         "en": {
-          "description": "A hyaluronic-complex cream with a lightweight finish. Supports smoother skin and moisture retention.",
+          "description": "Moisture Max cream uses a hyaluronic complex to help skin retain moisture. The light texture leaves skin feeling soft and smooth. Pack size — 40 g.",
           "benefits": [
             "Hydration",
             "Helps limit moisture loss"
@@ -1866,7 +2655,7 @@
           ]
         },
         "tm": {
-          "description": "Ýeňil tamamlaýjy duýguly gialuron toplumly krem. Deriniň tekizligini we çyglylygyň saklanmagyny goldaýar.",
+          "description": "Gialuron toplumly Moisture Max kremi deride çyglylygy saklamaga kömek edýär. Ýeňil gurluşly krem derini ýumşadýar we tekizleýär. Agramy 40 g.",
           "benefits": [
             "Çyglylyk",
             "Çyglylygyň ýitmegini azaltmak"
@@ -1890,8 +2679,7 @@
   },
   {
     "slugs": [
-      "imported-uvlazhnyayuschiy-krem-a-c-clearing-active-control-120-ml-68",
-      "imported-uvlazhnyayuschiy-krem-a-c-clearing-active-control-300-ml-75"
+      "imported-uvlazhnyayuschiy-krem-a-c-clearing-active-control-120-ml-68"
     ],
     "care": {
       "schemaVersion": 1,
@@ -1907,7 +2695,7 @@
       "verification": "verified",
       "locales": {
         "ru": {
-          "description": "Лёгкое увлажняющее средство для жирной кожи. Помогает контролировать избыточный себум и поддерживать комфорт.",
+          "description": "Лёгкая эмульсия A.C Clearing увлажняет кожу, склонную к жирному блеску. Подходит для ухода после тонера, когда хочется увлажнения без ощущения тяжести. Объём — 120 мл.",
           "benefits": [
             "Контроль жирного блеска",
             "Увлажняющий уход"
@@ -1922,7 +2710,7 @@
           "frequency": "Утром и вечером."
         },
         "en": {
-          "description": "A lightweight moisturizer for oily skin. Helps manage excess oil and maintain comfort.",
+          "description": "A.C Clearing is a lightweight moisturising emulsion for skin prone to shine. It adds moisture after toner without a heavy feel. Pack size — 120 ml.",
           "benefits": [
             "Helps manage oily shine",
             "Hydrating care"
@@ -1937,7 +2725,7 @@
           "frequency": "Morning and evening."
         },
         "tm": {
-          "description": "Ýagly deri üçin ýeňil çyglandyryjy. Artykmaç ýagy dolandyrmaga we rahatlygy saklamaga kömek edýär.",
+          "description": "A.C Clearing ýeňil emulsiýasy ýagly ýaldyrawuga meýilli derini çyglandyrýar. Tonerden soň ulanylanda deride agyrlyk duýgusyny döretmeýär. Göwrümi 120 ml.",
           "benefits": [
             "Ýagly ýalpyldyny azaltmak",
             "Çyglandyryjy ideg"
@@ -1962,8 +2750,7 @@
   },
   {
     "slugs": [
-      "imported-krem-dlya-aktivnogo-kontrolya-a-c-clearing-40-g-69",
-      "imported-krem-dlya-aktivnogo-kontrolya-a-c-clearing-300-ml-76"
+      "imported-uvlazhnyayuschiy-krem-a-c-clearing-active-control-300-ml-75"
     ],
     "care": {
       "schemaVersion": 1,
@@ -1979,7 +2766,78 @@
       "verification": "verified",
       "locales": {
         "ru": {
-          "description": "Завершающий крем для жирной кожи с несовершенствами. Увлажняющие компоненты помогают сохранять комфорт сухих участков.",
+          "description": "Лёгкая эмульсия A.C Clearing увлажняет кожу, склонную к жирному блеску. Подходит для ухода после тонера, когда хочется увлажнения без ощущения тяжести. Большая упаковка, 300 мл.",
+          "benefits": [
+            "Контроль жирного блеска",
+            "Увлажняющий уход"
+          ],
+          "steps": [
+            "После очищения и тонера нанесите на лицо.",
+            "Распределите, уделяя внимание особенно жирным участкам."
+          ],
+          "precautions": [
+            "Только для наружного применения. При раздражении прекратите использование."
+          ],
+          "frequency": "Утром и вечером."
+        },
+        "en": {
+          "description": "A.C Clearing is a lightweight moisturising emulsion for skin prone to shine. It adds moisture after toner without a heavy feel. Large size — 300 ml.",
+          "benefits": [
+            "Helps manage oily shine",
+            "Hydrating care"
+          ],
+          "steps": [
+            "Apply to the face after cleansing and toner.",
+            "Spread evenly, focusing on particularly oily areas."
+          ],
+          "precautions": [
+            "For external use. Stop using if irritation occurs."
+          ],
+          "frequency": "Morning and evening."
+        },
+        "tm": {
+          "description": "A.C Clearing ýeňil emulsiýasy ýagly ýaldyrawuga meýilli derini çyglandyrýar. Tonerden soň ulanylanda deride agyrlyk duýgusyny döretmeýär. Uly gaplama, 300 ml.",
+          "benefits": [
+            "Ýagly ýalpyldyny azaltmak",
+            "Çyglandyryjy ideg"
+          ],
+          "steps": [
+            "Arassalamadan we tonerden soň ýüzüňize çalyň.",
+            "Esasan ýagly ýerlere üns berip, deň paýlaň."
+          ],
+          "precautions": [
+            "Diňe daşky ulanmak üçin. Gyjyndyrma ýüze çyksa, ulanmagy bes ediň."
+          ],
+          "frequency": "Irden we agşam."
+        }
+      },
+      "sources": [
+        {
+          "url": "https://hubislab.com/bbs/page.php?hid=en_item&category=ac_clearing_line&it_id=ACM",
+          "title": "HUBISLAB — Active Control Moisturizer"
+        }
+      ]
+    }
+  },
+  {
+    "slugs": [
+      "imported-krem-dlya-aktivnogo-kontrolya-a-c-clearing-40-g-69"
+    ],
+    "care": {
+      "schemaVersion": 1,
+      "skinTypes": [
+        "oily"
+      ],
+      "concerns": [
+        "oil-control",
+        "blemishes",
+        "hydration"
+      ],
+      "careType": "home",
+      "verification": "verified",
+      "locales": {
+        "ru": {
+          "description": "Крем A.C Clearing завершает уход за жирной кожей, склонной к несовершенствам. Помогает смягчить сухие участки и сохранить ощущение увлажнённости. Масса — 40 г.",
           "benefits": [
             "Баланс себума",
             "Удержание влаги"
@@ -1993,7 +2851,7 @@
           ]
         },
         "en": {
-          "description": "A finishing cream for oily, blemish-prone skin. Hydrating ingredients help keep dry areas comfortable.",
+          "description": "A.C Clearing cream completes a routine for oily, blemish-prone skin. It softens dry patches and helps skin feel hydrated. Pack size — 40 g.",
           "benefits": [
             "Oil balance",
             "Moisture retention"
@@ -2007,7 +2865,7 @@
           ]
         },
         "tm": {
-          "description": "Ýagly, düwürtiklere meýilli deri üçin tamamlaýjy krem. Çyglandyryjy düzümler gury ýerleriň rahatlygyny goldaýar.",
+          "description": "A.C Clearing kremi ýagly, düwürtik döremäge meýilli derä idegiň soňky ädiminde ulanylýar. Gury ýerleri ýumşadyp, çyglylygy saklamaga kömek edýär. Agramy 40 g.",
           "benefits": [
             "Ýag deňagramlylygy",
             "Çyglylygy saklamak"
@@ -2031,8 +2889,75 @@
   },
   {
     "slugs": [
-      "imported-krem-derma-max-brilliance-40-g-70",
-      "imported-krem-derma-max-brilliance-300-g-77"
+      "imported-krem-dlya-aktivnogo-kontrolya-a-c-clearing-300-ml-76"
+    ],
+    "care": {
+      "schemaVersion": 1,
+      "skinTypes": [
+        "oily"
+      ],
+      "concerns": [
+        "oil-control",
+        "blemishes",
+        "hydration"
+      ],
+      "careType": "home",
+      "verification": "verified",
+      "locales": {
+        "ru": {
+          "description": "Крем A.C Clearing завершает уход за жирной кожей, склонной к несовершенствам. Помогает смягчить сухие участки и сохранить ощущение увлажнённости. Большая упаковка, 300 мл.",
+          "benefits": [
+            "Баланс себума",
+            "Удержание влаги"
+          ],
+          "steps": [
+            "Нанесите на завершающем этапе ухода.",
+            "Равномерно распределите по лицу и шее."
+          ],
+          "precautions": [
+            "Только для наружного применения. При раздражении прекратите использование."
+          ]
+        },
+        "en": {
+          "description": "A.C Clearing cream completes a routine for oily, blemish-prone skin. It softens dry patches and helps skin feel hydrated. Large size — 300 ml.",
+          "benefits": [
+            "Oil balance",
+            "Moisture retention"
+          ],
+          "steps": [
+            "Apply at the final step of skincare.",
+            "Spread evenly over the face and neck."
+          ],
+          "precautions": [
+            "For external use. Stop using if irritation occurs."
+          ]
+        },
+        "tm": {
+          "description": "A.C Clearing kremi ýagly, düwürtik döremäge meýilli derä idegiň soňky ädiminde ulanylýar. Gury ýerleri ýumşadyp, çyglylygy saklamaga kömek edýär. Uly gaplama, 300 ml.",
+          "benefits": [
+            "Ýag deňagramlylygy",
+            "Çyglylygy saklamak"
+          ],
+          "steps": [
+            "Idegiň soňky tapgyrynda çalyň.",
+            "Ýüzüňize we boýnuňyza deň paýlaň."
+          ],
+          "precautions": [
+            "Diňe daşky ulanmak üçin. Gyjyndyrma ýüze çyksa, ulanmagy bes ediň."
+          ]
+        }
+      },
+      "sources": [
+        {
+          "url": "https://hubislab.com/bbs/page.php?hid=en_item&category=ac_clearing_line&it_id=ACC",
+          "title": "HUBISLAB — Active Control Cream"
+        }
+      ]
+    }
+  },
+  {
+    "slugs": [
+      "imported-krem-derma-max-brilliance-40-g-70"
     ],
     "care": {
       "schemaVersion": 1,
@@ -2047,7 +2972,7 @@
       "verification": "verified",
       "locales": {
         "ru": {
-          "description": "Крем для тусклой кожи и визуально неровного тона. Смягчает сухие участки и создаёт более сияющий финиш.",
+          "description": "Крем Derma Max Brilliance смягчает сухие участки и придаёт коже естественное сияние. Подходит для ежедневного ухода, когда тон выглядит тусклым и неровным. Масса — 40 г.",
           "benefits": [
             "Сияющий вид кожи",
             "Смягчающий уход"
@@ -2061,7 +2986,7 @@
           ]
         },
         "en": {
-          "description": "A cream for dullness and uneven-looking tone. Softens dry areas and gives a more radiant finish.",
+          "description": "Derma Max Brilliance cream softens dry patches and leaves a natural glow. A daily option for dull skin with uneven tone. Pack size — 40 g.",
           "benefits": [
             "Radiant-looking skin",
             "Softening care"
@@ -2075,7 +3000,7 @@
           ]
         },
         "tm": {
-          "description": "Solgunlyk we deň däl görünýän reňk üçin krem. Gury ýerleri ýumşadyp, has şöhleli görnüş berýär.",
+          "description": "Derma Max Brilliance kremi gury ýerleri ýumşadýar we derä tebigy öwüşgin berýär. Reňki deň bolmadyk, öçügsi derä gündelik ideg etmek üçin amatlydyr. Agramy 40 g.",
           "benefits": [
             "Şöhle saçýan görnüş",
             "Ýumşadyjy ideg"
@@ -2099,8 +3024,74 @@
   },
   {
     "slugs": [
-      "imported-premialnyy-krem-dlya-glaz-i-litsa-active-eternal-40-g-71",
-      "imported-premialnyy-krem-dlya-glaz-i-litsa-active-eternal-300-g-78"
+      "imported-krem-derma-max-brilliance-300-g-77"
+    ],
+    "care": {
+      "schemaVersion": 1,
+      "skinTypes": [
+        "dry"
+      ],
+      "concerns": [
+        "brightening",
+        "hydration"
+      ],
+      "careType": "home",
+      "verification": "verified",
+      "locales": {
+        "ru": {
+          "description": "Крем Derma Max Brilliance смягчает сухие участки и придаёт коже естественное сияние. Подходит для ежедневного ухода, когда тон выглядит тусклым и неровным. Большая упаковка, 300 г.",
+          "benefits": [
+            "Сияющий вид кожи",
+            "Смягчающий уход"
+          ],
+          "steps": [
+            "Нанесите на завершающем этапе ухода.",
+            "Равномерно распределите по лицу и шее."
+          ],
+          "precautions": [
+            "Только для наружного применения. При раздражении прекратите использование."
+          ]
+        },
+        "en": {
+          "description": "Derma Max Brilliance cream softens dry patches and leaves a natural glow. A daily option for dull skin with uneven tone. Large size — 300 g.",
+          "benefits": [
+            "Radiant-looking skin",
+            "Softening care"
+          ],
+          "steps": [
+            "Apply at the final step of skincare.",
+            "Spread evenly over the face and neck."
+          ],
+          "precautions": [
+            "For external use. Stop using if irritation occurs."
+          ]
+        },
+        "tm": {
+          "description": "Derma Max Brilliance kremi gury ýerleri ýumşadýar we derä tebigy öwüşgin berýär. Reňki deň bolmadyk, öçügsi derä gündelik ideg etmek üçin amatlydyr. Uly gaplama, 300 g.",
+          "benefits": [
+            "Şöhle saçýan görnüş",
+            "Ýumşadyjy ideg"
+          ],
+          "steps": [
+            "Idegiň soňky tapgyrynda çalyň.",
+            "Ýüzüňize we boýnuňyza deň paýlaň."
+          ],
+          "precautions": [
+            "Diňe daşky ulanmak üçin. Gyjyndyrma ýüze çyksa, ulanmagy bes ediň."
+          ]
+        }
+      },
+      "sources": [
+        {
+          "url": "https://hubislab.com/bbs/page.php?hid=en_item&category=derma_max_line&it_id=DMBC",
+          "title": "HUBISLAB — Derma Max Brilliance Cream"
+        }
+      ]
+    }
+  },
+  {
+    "slugs": [
+      "imported-premialnyy-krem-dlya-glaz-i-litsa-active-eternal-40-g-71"
     ],
     "care": {
       "schemaVersion": 1,
@@ -2114,7 +3105,7 @@
       "verification": "verified",
       "locales": {
         "ru": {
-          "description": "Крем для лица и области вокруг глаз с Acmella oleracea. Уход за упругостью и кожей с мелкими линиями.",
+          "description": "Один крем для лица и области вокруг глаз. Формула Premium Active с экстрактом акмеллы помогает смягчить кожу и сделать мелкие линии менее заметными. Масса — 40 г.",
           "benefits": [
             "Уход за мелкими линиями",
             "Увлажнение и мягкость"
@@ -2129,7 +3120,7 @@
           "frequency": "Утром и вечером."
         },
         "en": {
-          "description": "A face and eye-area cream with Acmella oleracea. For firmness and skin showing fine lines.",
+          "description": "One cream for the face and eye area. This Premium Active formula with acmella extract softens the skin and helps smooth the look of fine lines. Pack size — 40 g.",
           "benefits": [
             "Fine-line care",
             "Hydration and softness"
@@ -2144,7 +3135,7 @@
           "frequency": "Morning and evening."
         },
         "tm": {
-          "description": "Acmella oleracea bilen ýüz we göz töweregi üçin krem. Maýyşgaklyk we ownuk çyzykly deri üçin ideg.",
+          "description": "Ýüz we gözüň töweregi üçin bir krem. Akmella ekstraktly Premium Active kremi derini ýumşadyp, ownuk ýygyrtlaryň az görünmegine kömek edýär. Agramy 40 g.",
           "benefits": [
             "Ownuk çyzyklar üçin ideg",
             "Çyglylyk we ýumşaklyk"
@@ -2169,9 +3160,76 @@
   },
   {
     "slugs": [
-      "imported-uvlazhnyayuschiy-krem-derma-regener-post-rays-500-ml-72",
-      "imported-regeneriruyuschiy-uvlazhnyayuschiy-krem-post-rays-derma-2-ml-80",
-      "imported-uvlazhnyayuschiy-krem-posle-oblucheniya-derma-regener-120-ml-119"
+      "imported-premialnyy-krem-dlya-glaz-i-litsa-active-eternal-300-g-78"
+    ],
+    "care": {
+      "schemaVersion": 1,
+      "skinTypes": [],
+      "concerns": [
+        "firmness",
+        "hydration",
+        "barrier"
+      ],
+      "careType": "home",
+      "verification": "verified",
+      "locales": {
+        "ru": {
+          "description": "Один крем для лица и области вокруг глаз. Формула Premium Active с экстрактом акмеллы помогает смягчить кожу и сделать мелкие линии менее заметными. Большая упаковка, 300 г.",
+          "benefits": [
+            "Уход за мелкими линиями",
+            "Увлажнение и мягкость"
+          ],
+          "steps": [
+            "В конце ухода равномерно нанесите на лицо.",
+            "Небольшое количество аккуратно распределите вокруг глаз."
+          ],
+          "precautions": [
+            "Только для наружного применения. При раздражении прекратите использование."
+          ],
+          "frequency": "Утром и вечером."
+        },
+        "en": {
+          "description": "One cream for the face and eye area. This Premium Active formula with acmella extract softens the skin and helps smooth the look of fine lines. Large size — 300 g.",
+          "benefits": [
+            "Fine-line care",
+            "Hydration and softness"
+          ],
+          "steps": [
+            "Apply evenly to the face at the end of skincare.",
+            "Gently spread a small amount around the eyes."
+          ],
+          "precautions": [
+            "For external use. Stop using if irritation occurs."
+          ],
+          "frequency": "Morning and evening."
+        },
+        "tm": {
+          "description": "Ýüz we gözüň töweregi üçin bir krem. Akmella ekstraktly Premium Active kremi derini ýumşadyp, ownuk ýygyrtlaryň az görünmegine kömek edýär. Uly gaplama, 300 g.",
+          "benefits": [
+            "Ownuk çyzyklar üçin ideg",
+            "Çyglylyk we ýumşaklyk"
+          ],
+          "steps": [
+            "Idegiň soňunda ýüzüňize deň çalyň.",
+            "Az mukdaryny gözleriň töweregine seresap paýlaň."
+          ],
+          "precautions": [
+            "Diňe daşky ulanmak üçin. Gyjyndyrma ýüze çyksa, ulanmagy bes ediň."
+          ],
+          "frequency": "Irden we agşam."
+        }
+      },
+      "sources": [
+        {
+          "url": "https://hubislab.com/bbs/page.php?hid=en_item&category=premium_active_line&it_id=PAEEFC",
+          "title": "HUBISLAB — Premium Active Eternal Eye & Face Cream"
+        }
+      ]
+    }
+  },
+  {
+    "slugs": [
+      "imported-uvlazhnyayuschiy-krem-derma-regener-post-rays-500-ml-72"
     ],
     "care": {
       "schemaVersion": 1,
@@ -2187,7 +3245,7 @@
       "verification": "verified",
       "locales": {
         "ru": {
-          "description": "Увлажняющее средство Post Rays с центеллой и смягчающими компонентами. Для сухой кожи, которой нужен комфортный уход.",
+          "description": "Эмульсия Post Rays с центеллой увлажняет и смягчает сухую кожу. Легко распределяется и помогает уменьшить ощущение стянутости после очищения. Большая упаковка, 500 мл.",
           "benefits": [
             "Увлажнение сухих участков",
             "Комфорт чувствительной кожи"
@@ -2201,7 +3259,7 @@
           ]
         },
         "en": {
-          "description": "Post Rays moisturizer with centella and emollient ingredients. For dry skin needing comforting care.",
+          "description": "Post Rays emulsion with centella hydrates and softens dry skin. It spreads easily and helps ease the tight feeling that can follow cleansing. Large size — 500 ml.",
           "benefits": [
             "Hydrates dry patches",
             "Comfort for sensitive skin"
@@ -2215,7 +3273,7 @@
           ]
         },
         "tm": {
-          "description": "Sentellaly we ýumşadyjy düzümlerli Post Rays çyglandyryjysy. Rahat ideg gerek bolan gury deri üçin.",
+          "description": "Sentellaly Post Rays emulsiýasy gury derini çyglandyrýar we ýumşadýar. Derä aňsat ýaýrap, arassalanandan soňky dartgynlylyk duýgusyny azaltmaga kömek edýär. Uly gaplama, 500 ml.",
           "benefits": [
             "Gury ýerleri çyglandyrmak",
             "Duýgur derä rahatlyk"
@@ -2239,9 +3297,143 @@
   },
   {
     "slugs": [
-      "imported-krem-derma-regener-k-cream-post-rays-500-ml-73",
-      "imported-regeneriruyuschiy-krem-k-post-rays-derma-2-ml-81",
-      "imported-posle-luchey-derma-regener-k-krem-40-g-120"
+      "imported-regeneriruyuschiy-uvlazhnyayuschiy-krem-post-rays-derma-2-ml-80"
+    ],
+    "care": {
+      "schemaVersion": 1,
+      "skinTypes": [
+        "dry",
+        "sensitive"
+      ],
+      "concerns": [
+        "hydration",
+        "soothing"
+      ],
+      "careType": "home",
+      "verification": "verified",
+      "locales": {
+        "ru": {
+          "description": "Эмульсия Post Rays с центеллой увлажняет и смягчает сухую кожу. Легко распределяется и помогает уменьшить ощущение стянутости после очищения. Пробник 2 мл.",
+          "benefits": [
+            "Увлажнение сухих участков",
+            "Комфорт чувствительной кожи"
+          ],
+          "steps": [
+            "После тонера распределите по лицу.",
+            "Мягко похлопайте до впитывания; при необходимости завершите кремом."
+          ],
+          "precautions": [
+            "После процедур согласуйте применение со специалистом."
+          ]
+        },
+        "en": {
+          "description": "Post Rays emulsion with centella hydrates and softens dry skin. It spreads easily and helps ease the tight feeling that can follow cleansing. Sample size — 2 ml.",
+          "benefits": [
+            "Hydrates dry patches",
+            "Comfort for sensitive skin"
+          ],
+          "steps": [
+            "Spread over the face after toner.",
+            "Pat gently until absorbed; follow with cream if needed."
+          ],
+          "precautions": [
+            "After procedures, follow your practitioner’s advice."
+          ]
+        },
+        "tm": {
+          "description": "Sentellaly Post Rays emulsiýasy gury derini çyglandyrýar we ýumşadýar. Derä aňsat ýaýrap, arassalanandan soňky dartgynlylyk duýgusyny azaltmaga kömek edýär. 2 ml göwrümli synag nusgasy.",
+          "benefits": [
+            "Gury ýerleri çyglandyrmak",
+            "Duýgur derä rahatlyk"
+          ],
+          "steps": [
+            "Tonerden soň ýüzüňize paýlaň.",
+            "Ýumşak kakyp siňdiriň; gerek bolsa soň krem çalyň."
+          ],
+          "precautions": [
+            "Proseduralardan soň hünärmeniň maslahatyna eýeriň."
+          ]
+        }
+      },
+      "sources": [
+        {
+          "url": "https://hubislab.com/bbs/page.php?hid=en_item&category=post_rays_line&it_id=DRM",
+          "title": "HUBISLAB — Derma Regener Moisturizer"
+        }
+      ]
+    }
+  },
+  {
+    "slugs": [
+      "imported-uvlazhnyayuschiy-krem-posle-oblucheniya-derma-regener-120-ml-119"
+    ],
+    "care": {
+      "schemaVersion": 1,
+      "skinTypes": [
+        "dry",
+        "sensitive"
+      ],
+      "concerns": [
+        "hydration",
+        "soothing"
+      ],
+      "careType": "home",
+      "verification": "verified",
+      "locales": {
+        "ru": {
+          "description": "Эмульсия Post Rays с центеллой увлажняет и смягчает сухую кожу. Легко распределяется и помогает уменьшить ощущение стянутости после очищения. Объём — 120 мл.",
+          "benefits": [
+            "Увлажнение сухих участков",
+            "Комфорт чувствительной кожи"
+          ],
+          "steps": [
+            "После тонера распределите по лицу.",
+            "Мягко похлопайте до впитывания; при необходимости завершите кремом."
+          ],
+          "precautions": [
+            "После процедур согласуйте применение со специалистом."
+          ]
+        },
+        "en": {
+          "description": "Post Rays emulsion with centella hydrates and softens dry skin. It spreads easily and helps ease the tight feeling that can follow cleansing. Pack size — 120 ml.",
+          "benefits": [
+            "Hydrates dry patches",
+            "Comfort for sensitive skin"
+          ],
+          "steps": [
+            "Spread over the face after toner.",
+            "Pat gently until absorbed; follow with cream if needed."
+          ],
+          "precautions": [
+            "After procedures, follow your practitioner’s advice."
+          ]
+        },
+        "tm": {
+          "description": "Sentellaly Post Rays emulsiýasy gury derini çyglandyrýar we ýumşadýar. Derä aňsat ýaýrap, arassalanandan soňky dartgynlylyk duýgusyny azaltmaga kömek edýär. Göwrümi 120 ml.",
+          "benefits": [
+            "Gury ýerleri çyglandyrmak",
+            "Duýgur derä rahatlyk"
+          ],
+          "steps": [
+            "Tonerden soň ýüzüňize paýlaň.",
+            "Ýumşak kakyp siňdiriň; gerek bolsa soň krem çalyň."
+          ],
+          "precautions": [
+            "Proseduralardan soň hünärmeniň maslahatyna eýeriň."
+          ]
+        }
+      },
+      "sources": [
+        {
+          "url": "https://hubislab.com/bbs/page.php?hid=en_item&category=post_rays_line&it_id=DRM",
+          "title": "HUBISLAB — Derma Regener Moisturizer"
+        }
+      ]
+    }
+  },
+  {
+    "slugs": [
+      "imported-krem-derma-regener-k-cream-post-rays-500-ml-73"
     ],
     "care": {
       "schemaVersion": 1,
@@ -2257,7 +3449,7 @@
       "verification": "verified",
       "locales": {
         "ru": {
-          "description": "Крем Post Rays для чувствительной кожи с покраснением. Поддерживает защитный барьер и более ровный вид тона.",
+          "description": "Крем Derma Regener K создан для чувствительной кожи, склонной к покраснению. Помогает поддерживать защитный барьер и придаёт коже более ровный вид. Большая упаковка, 500 мл.",
           "benefits": [
             "Успокаивающий уход",
             "Поддержка барьера"
@@ -2271,7 +3463,7 @@
           ]
         },
         "en": {
-          "description": "Post Rays cream for sensitive, redness-prone skin. Supports the moisture barrier and a more even-looking tone.",
+          "description": "Derma Regener K cream is designed for sensitive skin prone to redness. It helps support the skin barrier and promote a more even-looking complexion. Large size — 500 ml.",
           "benefits": [
             "Soothing care",
             "Barrier support"
@@ -2285,7 +3477,7 @@
           ]
         },
         "tm": {
-          "description": "Gyzarmaga meýilli duýgur deri üçin Post Rays kremi. Gorag gatlagyny we has deň görünýän reňki goldaýar.",
+          "description": "Derma Regener K kremi gyzarmaga meýilli duýgur deri üçin niýetlenendir. Deriniň gorag gatlagyny saklamaga we ýüzüň reňkiniň deň görünmegine kömek edýär. Uly gaplama, 500 ml.",
           "benefits": [
             "Rahatlandyryjy ideg",
             "Gorag gatlagyny goldamak"
@@ -2309,8 +3501,278 @@
   },
   {
     "slugs": [
-      "imported-krem-derma-regener-cell-post-rays-500-ml-74",
-      "imported-regeneriruyuschiy-kletochnyy-krem-post-rays-derma-2-ml-82",
+      "imported-regeneriruyuschiy-krem-k-post-rays-derma-2-ml-81"
+    ],
+    "care": {
+      "schemaVersion": 1,
+      "skinTypes": [
+        "sensitive"
+      ],
+      "concerns": [
+        "soothing",
+        "barrier",
+        "brightening"
+      ],
+      "careType": "home",
+      "verification": "verified",
+      "locales": {
+        "ru": {
+          "description": "Крем Derma Regener K создан для чувствительной кожи, склонной к покраснению. Помогает поддерживать защитный барьер и придаёт коже более ровный вид. Пробник 2 мл.",
+          "benefits": [
+            "Успокаивающий уход",
+            "Поддержка барьера"
+          ],
+          "steps": [
+            "После очищения и тонера нанесите на лицо.",
+            "Равномерно распределите, избегая попадания в глаза."
+          ],
+          "precautions": [
+            "После процедур согласуйте применение со специалистом."
+          ]
+        },
+        "en": {
+          "description": "Derma Regener K cream is designed for sensitive skin prone to redness. It helps support the skin barrier and promote a more even-looking complexion. Sample size — 2 ml.",
+          "benefits": [
+            "Soothing care",
+            "Barrier support"
+          ],
+          "steps": [
+            "Apply to the face after cleansing and toner.",
+            "Spread evenly, avoiding contact with the eyes."
+          ],
+          "precautions": [
+            "After procedures, follow your practitioner’s advice."
+          ]
+        },
+        "tm": {
+          "description": "Derma Regener K kremi gyzarmaga meýilli duýgur deri üçin niýetlenendir. Deriniň gorag gatlagyny saklamaga we ýüzüň reňkiniň deň görünmegine kömek edýär. 2 ml göwrümli synag nusgasy.",
+          "benefits": [
+            "Rahatlandyryjy ideg",
+            "Gorag gatlagyny goldamak"
+          ],
+          "steps": [
+            "Arassalamadan we tonerden soň ýüzüňize çalyň.",
+            "Gözüňize degirmezden deň paýlaň."
+          ],
+          "precautions": [
+            "Proseduralardan soň hünärmeniň maslahatyna eýeriň."
+          ]
+        }
+      },
+      "sources": [
+        {
+          "url": "https://hubislab.com/bbs/page.php?hid=en_item&category=post_rays_line&it_id=DRKC",
+          "title": "HUBISLAB — Derma Regener K Cream"
+        }
+      ]
+    }
+  },
+  {
+    "slugs": [
+      "imported-posle-luchey-derma-regener-k-krem-40-g-120"
+    ],
+    "care": {
+      "schemaVersion": 1,
+      "skinTypes": [
+        "sensitive"
+      ],
+      "concerns": [
+        "soothing",
+        "barrier",
+        "brightening"
+      ],
+      "careType": "home",
+      "verification": "verified",
+      "locales": {
+        "ru": {
+          "description": "Крем Derma Regener K создан для чувствительной кожи, склонной к покраснению. Помогает поддерживать защитный барьер и придаёт коже более ровный вид. Масса — 40 г.",
+          "benefits": [
+            "Успокаивающий уход",
+            "Поддержка барьера"
+          ],
+          "steps": [
+            "После очищения и тонера нанесите на лицо.",
+            "Равномерно распределите, избегая попадания в глаза."
+          ],
+          "precautions": [
+            "После процедур согласуйте применение со специалистом."
+          ]
+        },
+        "en": {
+          "description": "Derma Regener K cream is designed for sensitive skin prone to redness. It helps support the skin barrier and promote a more even-looking complexion. Pack size — 40 g.",
+          "benefits": [
+            "Soothing care",
+            "Barrier support"
+          ],
+          "steps": [
+            "Apply to the face after cleansing and toner.",
+            "Spread evenly, avoiding contact with the eyes."
+          ],
+          "precautions": [
+            "After procedures, follow your practitioner’s advice."
+          ]
+        },
+        "tm": {
+          "description": "Derma Regener K kremi gyzarmaga meýilli duýgur deri üçin niýetlenendir. Deriniň gorag gatlagyny saklamaga we ýüzüň reňkiniň deň görünmegine kömek edýär. Agramy 40 g.",
+          "benefits": [
+            "Rahatlandyryjy ideg",
+            "Gorag gatlagyny goldamak"
+          ],
+          "steps": [
+            "Arassalamadan we tonerden soň ýüzüňize çalyň.",
+            "Gözüňize degirmezden deň paýlaň."
+          ],
+          "precautions": [
+            "Proseduralardan soň hünärmeniň maslahatyna eýeriň."
+          ]
+        }
+      },
+      "sources": [
+        {
+          "url": "https://hubislab.com/bbs/page.php?hid=en_item&category=post_rays_line&it_id=DRKC",
+          "title": "HUBISLAB — Derma Regener K Cream"
+        }
+      ]
+    }
+  },
+  {
+    "slugs": [
+      "imported-krem-derma-regener-cell-post-rays-500-ml-74"
+    ],
+    "care": {
+      "schemaVersion": 1,
+      "skinTypes": [
+        "sensitive"
+      ],
+      "concerns": [
+        "barrier",
+        "hydration",
+        "soothing"
+      ],
+      "careType": "home",
+      "verification": "verified",
+      "locales": {
+        "ru": {
+          "description": "Derma Regener Cell Cream помогает чувствительной коже удерживать влагу. Подходит для смягчающего ухода после косметических процедур по рекомендации специалиста. Большая упаковка, 500 мл.",
+          "benefits": [
+            "Защита от сухости",
+            "Поддержка барьера"
+          ],
+          "steps": [
+            "Наносите на согласованные со специалистом участки.",
+            "Аккуратно распределяйте по коже в рамках назначенного ухода."
+          ],
+          "precautions": [
+            "После процедур согласуйте применение со специалистом."
+          ]
+        },
+        "en": {
+          "description": "Derma Regener Cell Cream helps sensitive skin hold on to moisture. A softening option after cosmetic treatments when recommended by your practitioner. Large size — 500 ml.",
+          "benefits": [
+            "Care against dryness",
+            "Barrier support"
+          ],
+          "steps": [
+            "Apply to areas agreed with your practitioner.",
+            "Spread gently as part of the advised aftercare routine."
+          ],
+          "precautions": [
+            "After procedures, follow your practitioner’s advice."
+          ]
+        },
+        "tm": {
+          "description": "Derma Regener Cell Cream duýgur deride çyglylygy saklamaga ýardam edýär. Hünärmeniň maslahaty bilen kosmetiki amallardan soň derini ýumşatmak üçin ulanyp bolýar. Uly gaplama, 500 ml.",
+          "benefits": [
+            "Guraklykdan ideg",
+            "Gorag gatlagyny goldamak"
+          ],
+          "steps": [
+            "Hünärmen bilen ylalaşylan ýerlere çalyň.",
+            "Maslahat berlen soňky idegiň çäginde ýuwaş paýlaň."
+          ],
+          "precautions": [
+            "Proseduralardan soň hünärmeniň maslahatyna eýeriň."
+          ]
+        }
+      },
+      "sources": [
+        {
+          "url": "https://hubislab.com/bbs/page.php?hid=en_item&category=post_rays_line&it_id=DRCC",
+          "title": "HUBISLAB — Derma Regener Cell Cream"
+        }
+      ]
+    }
+  },
+  {
+    "slugs": [
+      "imported-regeneriruyuschiy-kletochnyy-krem-post-rays-derma-2-ml-82"
+    ],
+    "care": {
+      "schemaVersion": 1,
+      "skinTypes": [
+        "sensitive"
+      ],
+      "concerns": [
+        "barrier",
+        "hydration",
+        "soothing"
+      ],
+      "careType": "home",
+      "verification": "verified",
+      "locales": {
+        "ru": {
+          "description": "Derma Regener Cell Cream помогает чувствительной коже удерживать влагу. Подходит для смягчающего ухода после косметических процедур по рекомендации специалиста. Пробник 2 мл.",
+          "benefits": [
+            "Защита от сухости",
+            "Поддержка барьера"
+          ],
+          "steps": [
+            "Наносите на согласованные со специалистом участки.",
+            "Аккуратно распределяйте по коже в рамках назначенного ухода."
+          ],
+          "precautions": [
+            "После процедур согласуйте применение со специалистом."
+          ]
+        },
+        "en": {
+          "description": "Derma Regener Cell Cream helps sensitive skin hold on to moisture. A softening option after cosmetic treatments when recommended by your practitioner. Sample size — 2 ml.",
+          "benefits": [
+            "Care against dryness",
+            "Barrier support"
+          ],
+          "steps": [
+            "Apply to areas agreed with your practitioner.",
+            "Spread gently as part of the advised aftercare routine."
+          ],
+          "precautions": [
+            "After procedures, follow your practitioner’s advice."
+          ]
+        },
+        "tm": {
+          "description": "Derma Regener Cell Cream duýgur deride çyglylygy saklamaga ýardam edýär. Hünärmeniň maslahaty bilen kosmetiki amallardan soň derini ýumşatmak üçin ulanyp bolýar. 2 ml göwrümli synag nusgasy.",
+          "benefits": [
+            "Guraklykdan ideg",
+            "Gorag gatlagyny goldamak"
+          ],
+          "steps": [
+            "Hünärmen bilen ylalaşylan ýerlere çalyň.",
+            "Maslahat berlen soňky idegiň çäginde ýuwaş paýlaň."
+          ],
+          "precautions": [
+            "Proseduralardan soň hünärmeniň maslahatyna eýeriň."
+          ]
+        }
+      },
+      "sources": [
+        {
+          "url": "https://hubislab.com/bbs/page.php?hid=en_item&category=post_rays_line&it_id=DRCC",
+          "title": "HUBISLAB — Derma Regener Cell Cream"
+        }
+      ]
+    }
+  },
+  {
+    "slugs": [
       "imported-posle-luchey-derma-regener-kletochnyy-krem-40-g-121"
     ],
     "care": {
@@ -2327,7 +3789,7 @@
       "verification": "verified",
       "locales": {
         "ru": {
-          "description": "Крем для поддерживающего ухода за чувствительной кожей после процедур. Помогает сохранять влагу и мягкость кожи.",
+          "description": "Derma Regener Cell Cream помогает чувствительной коже удерживать влагу. Подходит для смягчающего ухода после косметических процедур по рекомендации специалиста. Масса — 40 г.",
           "benefits": [
             "Защита от сухости",
             "Поддержка барьера"
@@ -2341,7 +3803,7 @@
           ]
         },
         "en": {
-          "description": "A supportive cream for sensitive skin after procedures. Helps maintain moisture and softness.",
+          "description": "Derma Regener Cell Cream helps sensitive skin hold on to moisture. A softening option after cosmetic treatments when recommended by your practitioner. Pack size — 40 g.",
           "benefits": [
             "Care against dryness",
             "Barrier support"
@@ -2355,7 +3817,7 @@
           ]
         },
         "tm": {
-          "description": "Proseduralardan soň duýgur deri üçin goldaýjy krem. Çyglylygy we ýumşaklygy saklamaga kömek edýär.",
+          "description": "Derma Regener Cell Cream duýgur deride çyglylygy saklamaga ýardam edýär. Hünärmeniň maslahaty bilen kosmetiki amallardan soň derini ýumşatmak üçin ulanyp bolýar. Agramy 40 g.",
           "benefits": [
             "Guraklykdan ideg",
             "Gorag gatlagyny goldamak"
@@ -2392,7 +3854,7 @@
       "verification": "verified",
       "locales": {
         "ru": {
-          "description": "Массажный крем с гидролизованным коллагеном. Обеспечивает скольжение для массажа и оставляет кожу мягкой и увлажнённой.",
+          "description": "Массажный крем с гидролизованным коллагеном обеспечивает плавное скольжение рук. Плотная кремовая текстура помогает смягчить кожу во время массажа. Большая упаковка, 500 мл.",
           "benefits": [
             "Комфортное скольжение",
             "Мягкость и увлажнение"
@@ -2406,7 +3868,7 @@
           ]
         },
         "en": {
-          "description": "A massage cream with hydrolyzed collagen. Provides glide for massage and leaves skin soft and hydrated.",
+          "description": "This massage cream with hydrolysed collagen gives hands a smooth glide. Its rich texture helps soften skin during massage. Large size — 500 ml.",
           "benefits": [
             "Comfortable massage glide",
             "Softness and hydration"
@@ -2420,7 +3882,7 @@
           ]
         },
         "tm": {
-          "description": "Gidrolizlenen kollagenli massaž kremi. Massaž üçin süýşmegi üpjün edip, derini ýumşak we çygly galdyrýar.",
+          "description": "Gidrolizlenen kollagenli massaž kremi elleriň deriniň üstünden ýeňil typmagyna mümkinçilik berýär. Goýy krem massaž wagtynda derini ýumşadýar. Uly gaplama, 500 ml.",
           "benefits": [
             "Massaž üçin rahat süýşmek",
             "Ýumşaklyk we çyglylyk"
@@ -2461,7 +3923,7 @@
       "verification": "verified",
       "locales": {
         "ru": {
-          "description": "Охлаждающая моделирующая маска с экстрактом мяты. Застывая, образует плотный слой для освежающего и увлажняющего ухода.",
+          "description": "Моделирующая маска e+ Epiderma с экстрактом мяты создаёт ощущение прохлады. Во время салонной процедуры застывает на коже, образуя эластичный слой. Большая упаковка, 1 кг.",
           "benefits": [
             "Ощущение прохлады",
             "Увлажнение и комфорт"
@@ -2476,7 +3938,7 @@
           ]
         },
         "en": {
-          "description": "A cooling modeling mask with peppermint extract. Sets into a skin-hugging layer for refreshing, hydrating care.",
+          "description": "An e+ Epiderma modelling mask with mint extract for a cooling sensation. During a salon treatment it sets into a flexible layer on the skin. Large size — 1 kg.",
           "benefits": [
             "Cooling sensation",
             "Hydration and comfort"
@@ -2491,7 +3953,7 @@
           ]
         },
         "tm": {
-          "description": "Narpyz ekstraktly sowadyjy modelirleýji maska. Gatap, täzeleýji we çyglandyryjy ideg üçin gatlak emele getirýär.",
+          "description": "Narpyz ekstraktly e+ Epiderma modelirleýji maskasy salkynlyk duýgusyny döredýär. Salondaky amalyň dowamynda deriniň üstünde çeýe gatlaga öwrülýär. Uly gaplama, 1 kg.",
           "benefits": [
             "Salkynlyk duýgusy",
             "Çyglylyk we rahatlyk"
@@ -2531,7 +3993,7 @@
       "verification": "verified",
       "locales": {
         "ru": {
-          "description": "Моделирующая маска с витамином C и экстрактом киви. Для ухода за сухой, тусклой кожей и более свежего вида лица.",
+          "description": "Моделирующая маска e+ Epiderma с витамином C и экстрактом киви для сухой, тусклой кожи. Помогает освежить цвет лица в рамках салонного ухода. Большая упаковка, 1 кг.",
           "benefits": [
             "Сияющий вид кожи",
             "Увлажнение сухой кожи"
@@ -2546,7 +4008,7 @@
           ]
         },
         "en": {
-          "description": "A modeling mask with vitamin C and kiwi extract. For dry, dull-looking skin and a fresher complexion.",
+          "description": "An e+ Epiderma modelling mask with vitamin C and kiwi extract for dry, dull skin. It refreshes the look of the complexion during a salon treatment. Large size — 1 kg.",
           "benefits": [
             "Radiant-looking skin",
             "Hydration for dry skin"
@@ -2561,7 +4023,7 @@
           ]
         },
         "tm": {
-          "description": "C witaminli we kiwi ekstraktly modelirleýji maska. Gury, solgun deri we ýüzüň has täze görnüşi üçin.",
+          "description": "C witamini we kiwi ekstrakty goşulan e+ Epiderma modelirleýji maskasy gury, öçügsi deri üçin niýetlenendir. Salondaky ideg wagtynda ýüzüň reňkini täzelemäge kömek edýär. Uly gaplama, 1 kg.",
           "benefits": [
             "Şöhle saçýan görnüş",
             "Gury deriniň çyglylygy"
@@ -2602,7 +4064,7 @@
       "verification": "verified",
       "locales": {
         "ru": {
-          "description": "Кремовая маска с азуленом и смягчающими компонентами. Даёт увлажняющий уход коже, которой нужны спокойствие и комфорт.",
+          "description": "Кремовая маска Moisture Max с азуленом смягчает кожу и помогает восполнить недостаток влаги. Подходит, когда после очищения ощущается сухость. Объём — 230 мл.",
           "benefits": [
             "Успокаивающий уход",
             "Поддержка увлажнения"
@@ -2616,7 +4078,7 @@
           ]
         },
         "en": {
-          "description": "A cream mask with azulene and emollient ingredients. Provides hydrating care when skin needs soothing comfort.",
+          "description": "Moisture Max cream mask with azulene softens skin and helps replenish moisture. A comforting choice when skin feels dry after cleansing. Pack size — 230 ml.",
           "benefits": [
             "Soothing care",
             "Hydration support"
@@ -2630,7 +4092,7 @@
           ]
         },
         "tm": {
-          "description": "Azulenli we ýumşadyjy düzümlerli krem maskasy. Derä rahatlyk gerek bolanda çyglandyryjy ideg berýär.",
+          "description": "Azulenli Moisture Max krem-maskasy derini ýumşadýar we çyglylygyny dikeltmäge kömek edýär. Arassalanandan soň guraklyk duýulýan deri üçin amatlydyr. Göwrümi 230 ml.",
           "benefits": [
             "Rahatlandyryjy ideg",
             "Çyglylygy goldamak"
@@ -2670,7 +4132,7 @@
       "verification": "verified",
       "locales": {
         "ru": {
-          "description": "Маска A.C Clearing для кожи с жирным блеском и несовершенствами. Помогает поддерживать спокойный, более свежий вид кожи.",
+          "description": "Очищающая маска A.C Clearing для кожи с жирным блеском и заметными порами. Дополняет регулярное очищение и помогает придать лицу более свежий вид. Объём — 230 мл.",
           "benefits": [
             "Уход за жирным блеском",
             "Комфорт кожи"
@@ -2684,7 +4146,7 @@
           ]
         },
         "en": {
-          "description": "A.C Clearing mask for shine and blemish-prone skin. Helps maintain a calm, fresher-looking complexion.",
+          "description": "A.C Clearing purifying mask targets visible shine and the look of enlarged pores. It complements regular cleansing and leaves the complexion looking fresher. Pack size — 230 ml.",
           "benefits": [
             "Care for oily shine",
             "Skin comfort"
@@ -2698,7 +4160,7 @@
           ]
         },
         "tm": {
-          "description": "Ýagly ýalpyldy we düwürtiklere meýilli deri üçin A.C Clearing maskasy. Rahat we täze görnüşi goldaýar.",
+          "description": "A.C Clearing arassalaýjy maskasy ýagly ýaldyrawukly, öýjükleri göze ilýän deri üçin niýetlenendir. Gündelik arassalaýyş ideginiň üstüni ýetirip, ýüze ter görnüş berýär. Göwrümi 230 ml.",
           "benefits": [
             "Ýagly ýalpyldy üçin ideg",
             "Derä rahatlyk"
@@ -2737,7 +4199,7 @@
       "verification": "verified",
       "locales": {
         "ru": {
-          "description": "Маска Premium Active для ухода за упругостью и сухостью. Смягчает кожу и помогает ей выглядеть более свежей.",
+          "description": "Кремовая маска Premium Active смягчает сухие участки и помогает коже выглядеть более гладкой. Подходит для дополнительного ухода при потере упругости. Объём — 230 мл.",
           "benefits": [
             "Уход за упругостью",
             "Увлажнение и мягкость"
@@ -2751,7 +4213,7 @@
           ]
         },
         "en": {
-          "description": "Premium Active mask for firmness and dryness care. Softens the skin and helps it look refreshed.",
+          "description": "Premium Active cream mask softens dry areas and smooths the look of skin. A supplementary treatment for skin that feels less firm. Pack size — 230 ml.",
           "benefits": [
             "Firmness-focused care",
             "Hydration and softness"
@@ -2765,7 +4227,7 @@
           ]
         },
         "tm": {
-          "description": "Maýyşgaklyk we guraklyk üçin Premium Active maskasy. Derini ýumşadyp, täze görünmegine kömek edýär.",
+          "description": "Premium Active krem-maskasy gury ýerleri ýumşadyp, deriniň has tekiz görünmegine kömek edýär. Çeýeligini ýitirýän derä goşmaça ideg üçin amatlydyr. Göwrümi 230 ml.",
           "benefits": [
             "Maýyşgaklyk üçin ideg",
             "Çyglylyk we ýumşaklyk"
@@ -2803,7 +4265,7 @@
       "verification": "verified",
       "locales": {
         "ru": {
-          "description": "Энзимная пудра для умывания с папаином. Помогает очищать кожу и мягко удалять поверхностные ороговевшие клетки.",
+          "description": "Энзимная пудра Pure Balance с папаином при контакте с водой превращается в пену. Помогает смыть загрязнения и мягко отшелушить поверхность кожи. Масса — 70 г.",
           "benefits": [
             "Энзимное отшелушивание",
             "Более гладкая кожа"
@@ -2817,7 +4279,7 @@
           ]
         },
         "en": {
-          "description": "An enzyme cleansing powder with papain. Helps cleanse the skin and gently lift surface dead cells.",
+          "description": "Pure Balance enzyme powder with papain turns into a foam when mixed with water. It lifts impurities and gently exfoliates the surface of the skin. Pack size — 70 g.",
           "benefits": [
             "Enzyme exfoliation",
             "Smoother-feeling skin"
@@ -2831,7 +4293,7 @@
           ]
         },
         "tm": {
-          "description": "Papainli ferment ýuwujy tozy. Derini arassalamaga we üstki öli öýjükleri ýumşak aýyrmaga kömek edýär.",
+          "description": "Papainli Pure Balance ferment pudrasy suw bilen garyşanda köpürjige öwrülýär. Hapalary we deriniň üstündäki öli öýjükleri ýuwaşlyk bilen aýyrmaga kömek edýär. Agramy 70 g.",
           "benefits": [
             "Fermentli arassalama",
             "Has tekiz duýulýan deri"
@@ -2855,8 +4317,7 @@
   },
   {
     "slugs": [
-      "imported-idealnyy-solntsezaschitnyy-krem-post-rays-derma-50-g-122",
-      "imported-solntsezaschitnyy-krem-post-rays-derma-perfect-1-ml-124"
+      "imported-idealnyy-solntsezaschitnyy-krem-post-rays-derma-50-g-122"
     ],
     "care": {
       "schemaVersion": 1,
@@ -2869,7 +4330,7 @@
       "verification": "verified",
       "locales": {
         "ru": {
-          "description": "Солнцезащитный крем Derma Perfect для завершающего этапа ухода. Помогает защищать кожу от UVA- и UVB-излучения.",
+          "description": "Солнцезащитный крем Post Rays Derma Perfect для завершающего этапа утреннего ухода. Помогает защитить кожу от UVA- и UVB-излучения. Масса — 50 г.",
           "benefits": [
             "Защита от солнца",
             "Комфортный кремовый финиш"
@@ -2883,7 +4344,7 @@
           ]
         },
         "en": {
-          "description": "Derma Perfect sunscreen for the finishing skincare step. Helps protect the skin from UVA and UVB exposure.",
+          "description": "Post Rays Derma Perfect sunscreen completes your morning routine and helps protect skin from UVA and UVB rays. Pack size — 50 g.",
           "benefits": [
             "Sun protection",
             "Comfortable cream finish"
@@ -2897,7 +4358,72 @@
           ]
         },
         "tm": {
-          "description": "Idegi tamamlamak üçin Derma Perfect gün gorag kremi. Derini UVA we UVB şöhlelerinden goramaga kömek edýär.",
+          "description": "Post Rays Derma Perfect gün kremi ertirki idegiň soňky ädiminde ulanylýar. Derini UVA we UVB şöhlelerinden goramaga kömek edýär. Agramy 50 g.",
+          "benefits": [
+            "Günden goramak",
+            "Rahat krem gurluşy"
+          ],
+          "steps": [
+            "Makiýaždan we güne çykmazdan öň idegiň soňky tapgyrynda deň çalyň.",
+            "Gapdaky görkezmä görä, aýratyn-da suw ýa-da derlemeden soň täzeläň."
+          ],
+          "precautions": [
+            "SPF we PA derejesini öz gabyňyzdan barlaň; ýeterlik mukdarda çalyň."
+          ]
+        }
+      },
+      "sources": [
+        {
+          "url": "https://hubislab.com/bbs/page.php?hid=en_item&category=protect_line&it_id=PRUPSBSP",
+          "title": "HUBISLAB — Post Rays Derma Perfect Sunscreen"
+        }
+      ]
+    }
+  },
+  {
+    "slugs": [
+      "imported-solntsezaschitnyy-krem-post-rays-derma-perfect-1-ml-124"
+    ],
+    "care": {
+      "schemaVersion": 1,
+      "skinTypes": [],
+      "concerns": [
+        "sun-protection",
+        "soothing"
+      ],
+      "careType": "home",
+      "verification": "verified",
+      "locales": {
+        "ru": {
+          "description": "Солнцезащитный крем Post Rays Derma Perfect для завершающего этапа утреннего ухода. Помогает защитить кожу от UVA- и UVB-излучения. Пробник 1 мл.",
+          "benefits": [
+            "Защита от солнца",
+            "Комфортный кремовый финиш"
+          ],
+          "steps": [
+            "Нанесите равномерно завершающим этапом ухода, перед макияжем и выходом на солнце.",
+            "Обновляйте защиту по инструкции упаковки, особенно после воды или потоотделения."
+          ],
+          "precautions": [
+            "SPF и PA проверяйте на своей упаковке; не сокращайте количество нанесения."
+          ]
+        },
+        "en": {
+          "description": "Post Rays Derma Perfect sunscreen completes your morning routine and helps protect skin from UVA and UVB rays. Sample size — 1 ml.",
+          "benefits": [
+            "Sun protection",
+            "Comfortable cream finish"
+          ],
+          "steps": [
+            "Apply evenly as the final skincare step, before makeup and sun exposure.",
+            "Reapply as labelled, especially after water exposure or sweating."
+          ],
+          "precautions": [
+            "Check SPF and PA on your pack; do not under-apply."
+          ]
+        },
+        "tm": {
+          "description": "Post Rays Derma Perfect gün kremi ertirki idegiň soňky ädiminde ulanylýar. Derini UVA we UVB şöhlelerinden goramaga kömek edýär. 1 ml göwrümli synag nusgasy.",
           "benefits": [
             "Günden goramak",
             "Rahat krem gurluşy"
@@ -2933,7 +4459,7 @@
       "verification": "partial",
       "locales": {
         "ru": {
-          "description": "Солнцезащитное средство Post Rays UV Protect. Название есть в протоколах HUBISLAB; состав и степень защиты этой версии уточняются по упаковке.",
+          "description": "Post Rays UV Protect — солнцезащитное средство для дневного ухода. Проверьте обозначения SPF и PA на упаковке выбранной версии перед покупкой. Масса — 50 г.",
           "benefits": [
             "Завершающий солнцезащитный этап",
             "Применение перед макияжем"
@@ -2947,7 +4473,7 @@
           ]
         },
         "en": {
-          "description": "Post Rays UV Protect sunscreen. HUBISLAB protocols list this name; check your pack for this version’s formula and protection rating.",
+          "description": "Post Rays UV Protect is a sunscreen for daytime use. Check the SPF and PA ratings on the pack of the version you are buying. Pack size — 50 g.",
           "benefits": [
             "Final sun-protection step",
             "Use before makeup"
@@ -2961,7 +4487,7 @@
           ]
         },
         "tm": {
-          "description": "Post Rays UV Protect gün gorag serişdesi. Ady HUBISLAB protokollarynda bar; şu görnüşiň düzümini we gorag derejesini gapdan barlaň.",
+          "description": "Post Rays UV Protect gündizki ideg üçin gün şöhlelerinden goraýjy serişdedir. Satyn almazdan öň saýlan görnüşiňiziň gaplamasyndaky SPF we PA görkezijilerini barlaň. Agramy 50 g.",
           "benefits": [
             "Soňky gün gorag tapgyry",
             "Makiýaždan öň ulanmak"
@@ -2985,8 +4511,7 @@
   },
   {
     "slugs": [
-      "imported-syvorotka-derma-max-brilliance-50-ml-126",
-      "imported-syvorotka-derma-max-brilliance-300-ml-127"
+      "imported-syvorotka-derma-max-brilliance-50-ml-126"
     ],
     "care": {
       "schemaVersion": 1,
@@ -2999,7 +4524,7 @@
       "verification": "verified",
       "locales": {
         "ru": {
-          "description": "Сыворотка с производным витамина C и осветляющим комплексом. Помогает коже с тусклостью выглядеть более ровной и сияющей.",
+          "description": "Сыворотка Derma Max Brilliance с производным витамина C помогает выровнять видимый тон. Подходит для ухода за тусклой кожей перед нанесением крема. Объём — 50 мл.",
           "benefits": [
             "Уход за неровным тоном",
             "Поддержка увлажнения"
@@ -3013,7 +4538,7 @@
           ]
         },
         "en": {
-          "description": "A serum with a vitamin C derivative and brightening complex. Helps dull skin look more even and radiant.",
+          "description": "Derma Max Brilliance serum with a vitamin C derivative helps even the look of skin tone. Apply before moisturiser to bring a fresh glow to dull skin. Pack size — 50 ml.",
           "benefits": [
             "Care for uneven tone",
             "Hydration support"
@@ -3027,7 +4552,7 @@
           ]
         },
         "tm": {
-          "description": "C witamin önümi we reňki deňleşdiriji toplumly serum. Solgun deriniň has deň we şöhleli görünmegine kömek edýär.",
+          "description": "C witamininiň önümi goşulan Derma Max Brilliance syworotkasy ýüzüň reňkiniň deň görünmegine kömek edýär. Öçügsi derä öwüşgin bermek üçin kremden öň ulanylýar. Göwrümi 50 ml.",
           "benefits": [
             "Deň däl reňk üçin ideg",
             "Çyglylygy goldamak"
@@ -3051,8 +4576,203 @@
   },
   {
     "slugs": [
-      "imported-premialnaya-aktivnaya-essentsiya-vozrozhdeniya-50-ml-133",
-      "imported-premialnaya-aktivnaya-essentsiya-vozrozhdeniya-300-ml-134",
+      "imported-syvorotka-derma-max-brilliance-300-ml-127"
+    ],
+    "care": {
+      "schemaVersion": 1,
+      "skinTypes": [],
+      "concerns": [
+        "brightening",
+        "hydration"
+      ],
+      "careType": "home",
+      "verification": "verified",
+      "locales": {
+        "ru": {
+          "description": "Сыворотка Derma Max Brilliance с производным витамина C помогает выровнять видимый тон. Подходит для ухода за тусклой кожей перед нанесением крема. Большая упаковка, 300 мл.",
+          "benefits": [
+            "Уход за неровным тоном",
+            "Поддержка увлажнения"
+          ],
+          "steps": [
+            "После очищения и тонера нанесите на лицо и шею.",
+            "Мягко похлопайте до впитывания."
+          ],
+          "precautions": [
+            "Только для наружного применения. При раздражении прекратите использование."
+          ]
+        },
+        "en": {
+          "description": "Derma Max Brilliance serum with a vitamin C derivative helps even the look of skin tone. Apply before moisturiser to bring a fresh glow to dull skin. Large size — 300 ml.",
+          "benefits": [
+            "Care for uneven tone",
+            "Hydration support"
+          ],
+          "steps": [
+            "Apply to face and neck after cleansing and toner.",
+            "Pat gently until absorbed."
+          ],
+          "precautions": [
+            "For external use. Stop using if irritation occurs."
+          ]
+        },
+        "tm": {
+          "description": "C witamininiň önümi goşulan Derma Max Brilliance syworotkasy ýüzüň reňkiniň deň görünmegine kömek edýär. Öçügsi derä öwüşgin bermek üçin kremden öň ulanylýar. Uly gaplama, 300 ml.",
+          "benefits": [
+            "Deň däl reňk üçin ideg",
+            "Çyglylygy goldamak"
+          ],
+          "steps": [
+            "Arassalamadan we tonerden soň ýüzüňize we boýnuňyza çalyň.",
+            "Siňýänçä ýumşak kakyp siňdiriň."
+          ],
+          "precautions": [
+            "Diňe daşky ulanmak üçin. Gyjyndyrma ýüze çyksa, ulanmagy bes ediň."
+          ]
+        }
+      },
+      "sources": [
+        {
+          "url": "https://hubislab.com/bbs/page.php?hid=en_item&category=derma_max_line&it_id=DMBS",
+          "title": "HUBISLAB — Derma Max Brilliance Serum"
+        }
+      ]
+    }
+  },
+  {
+    "slugs": [
+      "imported-premialnaya-aktivnaya-essentsiya-vozrozhdeniya-50-ml-133"
+    ],
+    "care": {
+      "schemaVersion": 1,
+      "skinTypes": [],
+      "concerns": [
+        "firmness",
+        "hydration",
+        "soothing"
+      ],
+      "careType": "home",
+      "verification": "verified",
+      "locales": {
+        "ru": {
+          "description": "Эссенция Premium Active с пептидами и гидролизованным коллагеном увлажняет кожу. Помогает сделать её более гладкой и упругой на вид. Объём — 50 мл.",
+          "benefits": [
+            "Уход за упругостью",
+            "Мягкость и комфорт"
+          ],
+          "steps": [
+            "После очищения и тонера нанесите на лицо и шею.",
+            "Мягко похлопайте до впитывания."
+          ],
+          "precautions": [
+            "Только для наружного применения. При раздражении прекратите использование."
+          ]
+        },
+        "en": {
+          "description": "Premium Active essence pairs peptides with hydrolysed collagen to hydrate skin and give it a smoother, firmer appearance. Pack size — 50 ml.",
+          "benefits": [
+            "Firmness-focused care",
+            "Softness and comfort"
+          ],
+          "steps": [
+            "Apply to face and neck after cleansing and toner.",
+            "Pat gently until absorbed."
+          ],
+          "precautions": [
+            "For external use. Stop using if irritation occurs."
+          ]
+        },
+        "tm": {
+          "description": "Peptidler we gidrolizlenen kollagen goşulan Premium Active essensiýasy derini çyglandyrýar. Deriniň has tekiz we çeýe görünmegine kömek edýär. Göwrümi 50 ml.",
+          "benefits": [
+            "Maýyşgaklyk üçin ideg",
+            "Ýumşaklyk we rahatlyk"
+          ],
+          "steps": [
+            "Arassalamadan we tonerden soň ýüzüňize we boýnuňyza çalyň.",
+            "Siňýänçä ýumşak kakyp siňdiriň."
+          ],
+          "precautions": [
+            "Diňe daşky ulanmak üçin. Gyjyndyrma ýüze çyksa, ulanmagy bes ediň."
+          ]
+        }
+      },
+      "sources": [
+        {
+          "url": "https://hubislab.com/bbs/page.php?hid=en_item&category=premium_active_line&it_id=PARE",
+          "title": "HUBISLAB — Premium Active Revival Essence"
+        }
+      ]
+    }
+  },
+  {
+    "slugs": [
+      "imported-premialnaya-aktivnaya-essentsiya-vozrozhdeniya-300-ml-134"
+    ],
+    "care": {
+      "schemaVersion": 1,
+      "skinTypes": [],
+      "concerns": [
+        "firmness",
+        "hydration",
+        "soothing"
+      ],
+      "careType": "home",
+      "verification": "verified",
+      "locales": {
+        "ru": {
+          "description": "Эссенция Premium Active с пептидами и гидролизованным коллагеном увлажняет кожу. Помогает сделать её более гладкой и упругой на вид. Большая упаковка, 300 мл.",
+          "benefits": [
+            "Уход за упругостью",
+            "Мягкость и комфорт"
+          ],
+          "steps": [
+            "После очищения и тонера нанесите на лицо и шею.",
+            "Мягко похлопайте до впитывания."
+          ],
+          "precautions": [
+            "Только для наружного применения. При раздражении прекратите использование."
+          ]
+        },
+        "en": {
+          "description": "Premium Active essence pairs peptides with hydrolysed collagen to hydrate skin and give it a smoother, firmer appearance. Large size — 300 ml.",
+          "benefits": [
+            "Firmness-focused care",
+            "Softness and comfort"
+          ],
+          "steps": [
+            "Apply to face and neck after cleansing and toner.",
+            "Pat gently until absorbed."
+          ],
+          "precautions": [
+            "For external use. Stop using if irritation occurs."
+          ]
+        },
+        "tm": {
+          "description": "Peptidler we gidrolizlenen kollagen goşulan Premium Active essensiýasy derini çyglandyrýar. Deriniň has tekiz we çeýe görünmegine kömek edýär. Uly gaplama, 300 ml.",
+          "benefits": [
+            "Maýyşgaklyk üçin ideg",
+            "Ýumşaklyk we rahatlyk"
+          ],
+          "steps": [
+            "Arassalamadan we tonerden soň ýüzüňize we boýnuňyza çalyň.",
+            "Siňýänçä ýumşak kakyp siňdiriň."
+          ],
+          "precautions": [
+            "Diňe daşky ulanmak üçin. Gyjyndyrma ýüze çyksa, ulanmagy bes ediň."
+          ]
+        }
+      },
+      "sources": [
+        {
+          "url": "https://hubislab.com/bbs/page.php?hid=en_item&category=premium_active_line&it_id=PARE",
+          "title": "HUBISLAB — Premium Active Revival Essence"
+        }
+      ]
+    }
+  },
+  {
+    "slugs": [
       "imported-vosstanavlivayuschaya-essentsiya-premium-active-2-ml-135"
     ],
     "care": {
@@ -3067,7 +4787,7 @@
       "verification": "verified",
       "locales": {
         "ru": {
-          "description": "Эссенция с пептидами и гидролизованным коллагеном. Для увлажняющего ухода при потере упругости и усталом виде кожи.",
+          "description": "Эссенция Premium Active с пептидами и гидролизованным коллагеном увлажняет кожу. Помогает сделать её более гладкой и упругой на вид. Пробник 2 мл.",
           "benefits": [
             "Уход за упругостью",
             "Мягкость и комфорт"
@@ -3081,7 +4801,7 @@
           ]
         },
         "en": {
-          "description": "An essence with peptides and hydrolyzed collagen. For hydrating care when skin looks tired or loses firmness.",
+          "description": "Premium Active essence pairs peptides with hydrolysed collagen to hydrate skin and give it a smoother, firmer appearance. Sample size — 2 ml.",
           "benefits": [
             "Firmness-focused care",
             "Softness and comfort"
@@ -3095,7 +4815,7 @@
           ]
         },
         "tm": {
-          "description": "Peptidli we gidrolizlenen kollagenli essensiýa. Ýadaw görünýän ýa-da maýyşgaklygyny ýitirýän derä çyglandyryjy ideg üçin.",
+          "description": "Peptidler we gidrolizlenen kollagen goşulan Premium Active essensiýasy derini çyglandyrýar. Deriniň has tekiz we çeýe görünmegine kömek edýär. 2 ml göwrümli synag nusgasy.",
           "benefits": [
             "Maýyşgaklyk üçin ideg",
             "Ýumşaklyk we rahatlyk"
@@ -3134,7 +4854,7 @@
       "verification": "partial",
       "locales": {
         "ru": {
-          "description": "Ампула с комплексом ромашки для успокаивающего ухода. Помогает поддерживать мягкость и увлажнённость чувствительной кожи.",
+          "description": "Ампула с 70% комплекса ромашки для чувствительной кожи. Помогает удерживать влагу и смягчает сухие участки, когда после умывания ощущается стянутость. Пробник 2 мл.",
           "benefits": [
             "Комфорт чувствительной кожи",
             "Мягкость и увлажнение"
@@ -3149,7 +4869,7 @@
           ]
         },
         "en": {
-          "description": "A chamomile-complex ampoule for soothing care. Helps sensitive skin stay soft and hydrated.",
+          "description": "This ampoule with 70% chamomile complex helps sensitive skin retain moisture and softens dry patches when skin feels tight after cleansing. Sample size — 2 ml.",
           "benefits": [
             "Comfort for sensitive skin",
             "Softness and hydration"
@@ -3164,7 +4884,7 @@
           ]
         },
         "tm": {
-          "description": "Ýumşadyjy ideg üçin çopantelpek toplumly ampula. Duýgur deriniň ýumşak we çygly bolmagyna kömek edýär.",
+          "description": "Düzüminde 70% çopantelpek toplumy bolan ampula duýgur deride çyglylygy saklamaga kömek edýär. Ýuwlandan soň dartgynlylyk duýulýan gury ýerleri ýumşadýar. 2 ml göwrümli synag nusgasy.",
           "benefits": [
             "Duýgur derä rahatlyk",
             "Ýumşaklyk we çyglylyk"
@@ -3205,7 +4925,7 @@
       "verification": "partial",
       "locales": {
         "ru": {
-          "description": "Ампула с гиалуроновым комплексом для сухой кожи. Поддерживает увлажнение и делает шелушащиеся участки мягче.",
+          "description": "Ампула с 65% гиалуронового комплекса помогает сухой коже удерживать влагу. Особенно удобна, когда кожа шелушится и хочется смягчить её перед кремом. Пробник 2 мл.",
           "benefits": [
             "Уход при сухости",
             "Поддержка защитного барьера"
@@ -3220,7 +4940,7 @@
           ]
         },
         "en": {
-          "description": "A hyaluronic-complex ampoule for dry skin. Supports hydration and softens flaky areas.",
+          "description": "An ampoule with 65% hyaluronic complex that helps dry skin hold on to moisture. It softens flaky areas before you apply your cream. Sample size — 2 ml.",
           "benefits": [
             "Care for dryness",
             "Moisture-barrier support"
@@ -3235,7 +4955,7 @@
           ]
         },
         "tm": {
-          "description": "Gury deri üçin gialuron toplumly ampula. Çyglylygy saklamaga we guraýan ýerleri ýumşatmaga kömek edýär.",
+          "description": "65% gialuron toplumly ampula gury deriniň çyglylygyny saklamaga ýardam edýär. Krem çalmazdan öň deriniň guraýan we gabyklanýan ýerlerini ýumşadýar. 2 ml göwrümli synag nusgasy.",
           "benefits": [
             "Guraklyk üçin ideg",
             "Gorag gatlagyny goldamak"
@@ -3276,7 +4996,7 @@
       "verification": "partial",
       "locales": {
         "ru": {
-          "description": "Ампула с комплексом чайного дерева для жирной кожи, склонной к несовершенствам. Сочетает себорегулирующий и увлажняющий уход.",
+          "description": "Ампула с 60% комплекса чайного дерева для жирной кожи, склонной к несовершенствам. Помогает уменьшить блеск, сохраняя ощущение увлажнённости. Пробник 2 мл.",
           "benefits": [
             "Контроль жирного блеска",
             "Увлажнение и комфорт"
@@ -3291,7 +5011,7 @@
           ]
         },
         "en": {
-          "description": "A tea-tree-complex ampoule for oily, blemish-prone skin. Combines oil-balancing care with hydration.",
+          "description": "An ampoule with 60% tea tree complex for oily, blemish-prone skin. It helps reduce visible shine while keeping skin feeling hydrated. Sample size — 2 ml.",
           "benefits": [
             "Helps manage oily shine",
             "Hydration and comfort"
@@ -3306,7 +5026,7 @@
           ]
         },
         "tm": {
-          "description": "Ýagly, düwürtiklere meýilli deri üçin çaý agajy toplumly ampula. Ýag deňagramlylygyny we çyglylygy goldaýar.",
+          "description": "60% çaý agajy toplumly ampula ýagly we düwürtik döremäge meýilli deri üçin niýetlenendir. Deriniň çyglylygyny saklap, artykmaç ýaldyrawugy azaltmaga kömek edýär. 2 ml göwrümli synag nusgasy.",
           "benefits": [
             "Ýagly ýalpyldyny azaltmak",
             "Çyglylyk we rahatlyk"
@@ -3344,7 +5064,7 @@
       "verification": "partial",
       "locales": {
         "ru": {
-          "description": "Ампула с комплексом витамина C и ниацинамидом. Уход за тусклым и неоднородным тоном кожи.",
+          "description": "Ампула с 50% комплекса витамина C и ниацинамидом для тусклой кожи. Помогает выровнять видимый тон и вернуть лицу свежее сияние. Пробник 2 мл.",
           "benefits": [
             "Более ровный тон",
             "Сияние и увлажнение"
@@ -3359,7 +5079,7 @@
           ]
         },
         "en": {
-          "description": "An ampoule with a vitamin C complex and niacinamide. For dullness and uneven-looking skin tone.",
+          "description": "An ampoule with 50% vitamin C complex and niacinamide for dull skin. It helps even the look of the complexion and restore a fresh glow. Sample size — 2 ml.",
           "benefits": [
             "More even-looking tone",
             "Radiance and hydration"
@@ -3374,7 +5094,7 @@
           ]
         },
         "tm": {
-          "description": "C witamin toplumy we niasinamidli ampula. Solgun we deň däl görünýän deri reňki üçin ideg.",
+          "description": "Düzüminde 50% C witamini toplumy we niasinamid bolan ampula öçügsi derä niýetlenendir. Ýüzüň reňkini deňleşdirmäge we tebigy öwüşginini dikeltmäge ýardam edýär. 2 ml göwrümli synag nusgasy.",
           "benefits": [
             "Has deň görünýän reňk",
             "Şöhle we çyglylyk"
@@ -3413,7 +5133,7 @@
       "verification": "partial",
       "locales": {
         "ru": {
-          "description": "Пептидная ампула MineExo для ухода при потере упругости. Поддерживает увлажнение и гладкий вид кожи.",
+          "description": "Пептидная ампула MineExo увлажняет кожу и смягчает сухие участки. Подходит для ухода, когда коже не хватает упругости и гладкости. Пробник 2 мл.",
           "benefits": [
             "Уход за упругостью",
             "Поддержка барьера"
@@ -3428,7 +5148,7 @@
           ]
         },
         "en": {
-          "description": "MineExo peptide ampoule for skin losing firmness. Supports hydration and a smoother appearance.",
+          "description": "MineExo peptide ampoule hydrates the skin and softens dry patches. A good choice when skin feels less firm or its texture looks uneven. Sample size — 2 ml.",
           "benefits": [
             "Firmness-focused care",
             "Moisture-barrier support"
@@ -3443,7 +5163,7 @@
           ]
         },
         "tm": {
-          "description": "Maýyşgaklygyny ýitirýän deri üçin MineExo peptid ampulasy. Çyglylygy we tekiz görnüşi goldaýar.",
+          "description": "Peptidli MineExo ampulasy derini çyglandyrýar we gury ýerlerini ýumşadýar. Çeýeligini ýitirýän we üsti büdür-südür görünýän deri üçin amatlydyr. 2 ml göwrümli synag nusgasy.",
           "benefits": [
             "Maýyşgaklyk üçin ideg",
             "Gorag gatlagyny goldamak"

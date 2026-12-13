@@ -17,7 +17,7 @@
       "verification": "verified",
       "locales": {
         "ru": {
-          "description": "Лёгкая ампула для кожи с жирным блеском и несовершенствами. Дополняет уход увлажнением.",
+          "description": "Ампула AXCNE Booster для кожи, которая одновременно блестит и ощущается стянутой. Лёгкая текстура помогает восполнить недостаток влаги и сбалансировать уход за жирной кожей.",
           "benefits": [
             "Баланс влаги и себума",
             "Комфорт кожи"
@@ -31,7 +31,7 @@
           ]
         },
         "en": {
-          "description": "A light ampoule for oily, blemish-prone skin. Adds moisture to a balancing routine.",
+          "description": "AXCNE Booster is a lightweight ampoule for skin that feels tight yet looks shiny. It replenishes moisture and helps balance an oily skin routine.",
           "benefits": [
             "Moisture and sebum balance",
             "Skin comfort"
@@ -45,7 +45,7 @@
           ]
         },
         "tm": {
-          "description": "Ýagly we kemçiliklere ýykgyn edýän deri üçin ýeňil ampula. Idege çyglylyk goşýar.",
+          "description": "AXCNE Booster ampulasy bir wagtyň özünde ýagly ýaldyraýan we dartgynlylyk duýulýan deri üçin niýetlenendir. Ýeňil gurluşly serişde deriniň çyglylygyny dikeltmäge kömek edýär.",
           "benefits": [
             "Çyglylyk we ýag deňagramlylygy",
             "Deriniň rahatlygy"
@@ -162,7 +162,7 @@
       "verification": "verified",
       "locales": {
         "ru": {
-          "description": "Увлажняющая ампула с лёгкой водянистой текстурой. Подходит для ухода при сухости и стянутости.",
+          "description": "Увлажняющая ампула HyCCINE с лёгкой водянистой текстурой быстро распределяется по коже. Её удобно наносить между тонером и кремом, когда коже не хватает влаги.",
           "benefits": [
             "Восполнение влаги",
             "Подготовка к крему"
@@ -176,7 +176,7 @@
           ]
         },
         "en": {
-          "description": "A light, watery hydrating ampoule. Designed for dryness and tight-feeling skin.",
+          "description": "HyCCINE Booster Ampoule has a light, watery texture that spreads quickly. Layer it between toner and cream when your skin needs extra moisture.",
           "benefits": [
             "Replenishes moisture",
             "Prepares for cream"
@@ -190,7 +190,7 @@
           ]
         },
         "tm": {
-          "description": "Ýeňil suwuk gurluşly çyglandyryjy ampula. Gurak we çekilýän deri üçin niýetlenýär.",
+          "description": "Suwuk we ýeňil HyCCINE Booster ampulasy derä çalt ýaýraýar. Goşmaça çyglylyk gerek bolanda tonerden soň, kremden öň çalmak amatlydyr.",
           "benefits": [
             "Çyglylygy doldurýar",
             "Kreme taýýarlaýar"
@@ -311,7 +311,7 @@
       "verification": "partial",
       "locales": {
         "ru": {
-          "description": "Пептидная ампула Senolin для ухода за упругостью и сиянием. Используется на ампульном этапе.",
+          "description": "Пептидная ампула Exogar Senolin дополняет уход за кожей, потерявшей упругость и сияние. Лёгкую сыворотку удобно наносить перед кремом.",
           "benefits": [
             "Уход за упругостью",
             "Увлажнение и сияние"
@@ -325,7 +325,7 @@
           ]
         },
         "en": {
-          "description": "A Senolin peptide ampoule for firmness and radiance care. Used at the ampoule step.",
+          "description": "Exogar Senolin is a peptide ampoule for skin that has lost some firmness and radiance. Its light texture layers easily under cream.",
           "benefits": [
             "Firmness care",
             "Moisture and glow"
@@ -339,7 +339,7 @@
           ]
         },
         "tm": {
-          "description": "Çeýelik we ýaldyrawuklyk idegi üçin Senolin peptidli ampula. Ampula tapgyrynda ulanylýar.",
+          "description": "Peptidli Exogar Senolin ampulasy çeýeligini we öwüşginini ýitiren derä ideg etmek üçin niýetlenendir. Ýeňil gurluşy sebäpli kremden öň çalmak amatlydyr.",
           "benefits": [
             "Çeýelik idegi",
             "Çyglylyk we ýaldyrawuklyk"
@@ -384,7 +384,7 @@
       "verification": "verified",
       "locales": {
         "ru": {
-          "description": "Гель, превращающийся в пену, для мягкого очищения. Помогает убрать загрязнения без ощущения стянутости.",
+          "description": "Очищающий гель Phyderma при контакте с водой превращается в мягкую пену. Смывает повседневные загрязнения, не оставляя ощущения стянутости.",
           "benefits": [
             "Ежедневное очищение",
             "Комфорт после умывания"
@@ -399,7 +399,7 @@
           ]
         },
         "en": {
-          "description": "A gel-to-foam cleanser for gentle washing. Removes impurities while maintaining a comfortable finish.",
+          "description": "Phyderma cleansing gel turns into a soft foam with water. It washes away everyday buildup without leaving skin feeling tight.",
           "benefits": [
             "Daily cleansing",
             "Post-wash comfort"
@@ -414,7 +414,7 @@
           ]
         },
         "tm": {
-          "description": "Ýumşak arassalamak üçin köpürjige öwrülýän gel. Ýuwlandan soň deriniň rahatlygyny saklamaga kömek edýär.",
+          "description": "Phyderma arassalaýjy geli suw bilen garyşanda ýumşak köpürjige öwrülýär. Gündelik hapalary aýyrýar we deride dartgynlylyk duýgusyny galdyrmaýar.",
           "benefits": [
             "Gündelik arassalama",
             "Ýuwlandan soň rahatlyk"
@@ -455,7 +455,7 @@
       "verification": "verified",
       "locales": {
         "ru": {
-          "description": "Гигиеническое средство для подготовки к уходу. Protosan не заменяет увлажняющий тонер.",
+          "description": "AXCNE Protosan — подготовительный этап профессионального ухода. Специалист использует его в начале процедуры, перед следующими средствами линии AXCNE.",
           "benefits": [
             "Локальная гигиеническая подготовка",
             "Уход за чистотой инструментов"
@@ -469,7 +469,7 @@
           ]
         },
         "en": {
-          "description": "A hygiene preparation product. Protosan is not a moisturizing toner.",
+          "description": "AXCNE Protosan is the preparation step in a professional facial. The practitioner uses it at the start of the AXCNE routine, before the other products in the line.",
           "benefits": [
             "Targeted hygiene preparation",
             "Tool hygiene"
@@ -483,7 +483,7 @@
           ]
         },
         "tm": {
-          "description": "Idegden öň arassaçylyk üçin taýýarlyk serişdesi. Protosan çyglandyryjy toner däl.",
+          "description": "AXCNE Protosan hünärmen ideginiň taýýarlyk tapgyrynda ulanylýar. Hünärmen ony amalyň başynda, AXCNE tapgyrynyň beýleki serişdelerinden öň ulanýar.",
           "benefits": [
             "Ýerli arassaçylyk taýýarlygy",
             "Gurallaryň arassaçylygy"
@@ -591,7 +591,81 @@
   },
   {
     "slugs": [
-      "imported-hyonic-film-pad-pouch-30",
+      "imported-hyonic-film-pad-pouch-30"
+    ],
+    "care": {
+      "schemaVersion": 1,
+      "skinTypes": [
+        "dry",
+        "sensitive"
+      ],
+      "concerns": [
+        "hydration",
+        "exfoliation"
+      ],
+      "careType": "home",
+      "verification": "verified",
+      "locales": {
+        "ru": {
+          "description": "Пропитанные тонером пэды Hyonic Film Pad в компактном саше удобно взять с собой. Они увлажняют кожу и мягко разглаживают её поверхность после очищения.",
+          "benefits": [
+            "Мягкое отшелушивание",
+            "Равномерное увлажнение"
+          ],
+          "steps": [
+            "После умывания проведите рельефной стороной по коже без нажима.",
+            "Повторите гладкой стороной.",
+            "Продолжите уход сывороткой и кремом."
+          ],
+          "precautions": [
+            "Не трите раздражённые участки и область глаз."
+          ]
+        },
+        "en": {
+          "description": "Hyonic Film Pad toner pads come in a portable pouch. They hydrate and gently smooth the surface of the skin after cleansing.",
+          "benefits": [
+            "Gentle exfoliation",
+            "Even hydration"
+          ],
+          "steps": [
+            "After cleansing, sweep the textured side gently over skin.",
+            "Repeat with the smooth side.",
+            "Continue with serum and cream."
+          ],
+          "precautions": [
+            "Do not rub irritated areas or the eye area."
+          ]
+        },
+        "tm": {
+          "description": "Toner siňdirilen Hyonic Film Pad diskleriniň kiçi gaplamasyny ýanyňa alyp gitmek amatly. Olar arassalanan derini çyglandyrýar we ýuwaşlyk bilen tekizleýär.",
+          "benefits": [
+            "Ýumşak öýjük aýyrmak",
+            "Deň çyglandyrmak"
+          ],
+          "steps": [
+            "Ýuwlandan soň relýefli tarapy bilen basman süpüriň.",
+            "Soň ýylmanak tarapyny ulanyň.",
+            "Serum we krem bilen dowam ediň."
+          ],
+          "precautions": [
+            "Gyjynan ýerleri ýa-da gözüň töweregini sürtmäň."
+          ]
+        }
+      },
+      "sources": [
+        {
+          "url": "https://vemontes.com/product/하이오닉-필름-패드-용기형-20매/332/category/126/display/1/",
+          "title": "VEMONTES — Hyonic Film Pad"
+        },
+        {
+          "url": "https://www.vemontes.com/line/hyccine.html",
+          "title": "VEMONTES — HYCCINE line"
+        }
+      ]
+    }
+  },
+  {
+    "slugs": [
       "imported-hyonic-film-pad-31"
     ],
     "care": {
@@ -608,7 +682,7 @@
       "verification": "verified",
       "locales": {
         "ru": {
-          "description": "Пропитанные тонером пэды для увлажнения и мягкого выравнивания текстуры. Подходят для сухой, чувствительной кожи.",
+          "description": "Пэды Hyonic Film Pad в баночке уже пропитаны тонером. После очищения они помогают смягчить сухую кожу и подготовить её к ампуле или крему.",
           "benefits": [
             "Мягкое отшелушивание",
             "Равномерное увлажнение"
@@ -623,7 +697,7 @@
           ]
         },
         "en": {
-          "description": "Toner-soaked pads for moisture and gentle texture care. Intended for dry, sensitive skin.",
+          "description": "Hyonic Film Pad comes in a jar of toner-soaked pads. After cleansing, they soften dry skin and prepare it for an ampoule or cream.",
           "benefits": [
             "Gentle exfoliation",
             "Even hydration"
@@ -638,7 +712,7 @@
           ]
         },
         "tm": {
-          "description": "Çyglandyrmak we deriniň gurluşyny ýumşak tekizlemek üçin tonerli diskler. Gurak, duýgur deri üçin.",
+          "description": "Bankadaky Hyonic Film Pad disklerine öňünden toner siňdirilendir. Olar arassalanan gury derini ýumşadyp, ampula ýa-da krem çalmaga taýýarlaýar.",
           "benefits": [
             "Ýumşak öýjük aýyrmak",
             "Deň çyglandyrmak"
@@ -680,7 +754,7 @@
       "verification": "partial",
       "locales": {
         "ru": {
-          "description": "Профессиональная система Orthomin C Vitaplant. Предназначена для салонного витаминного ухода.",
+          "description": "Orthomin C Vitaplant — набор для профессионального витаминного ухода. Специалист подбирает этапы процедуры с учётом состояния кожи и комплектации набора.",
           "benefits": [
             "Уход за тоном",
             "Профессиональное обновление"
@@ -694,7 +768,7 @@
           ]
         },
         "en": {
-          "description": "The professional Orthomin C Vitaplant system. Intended for salon vitamin care.",
+          "description": "Orthomin C Vitaplant is a professional vitamin care kit. A practitioner selects the treatment steps according to your skin and the components in the kit.",
           "benefits": [
             "Tone care",
             "Professional renewal"
@@ -708,7 +782,7 @@
           ]
         },
         "tm": {
-          "description": "Professional Orthomin C Vitaplant ulgamy. Salonda witaminli ideg üçin niýetlenýär.",
+          "description": "Orthomin C Vitaplant hünärmenleriň ulanýan witaminli ideg toplumydyr. Hünärmen deriniň ýagdaýyna we toplumyň düzümine görä amalyň tapgyrlaryny saýlaýar.",
           "benefits": [
             "Reňk idegi",
             "Professional täzelenme"
@@ -813,8 +887,7 @@
   },
   {
     "slugs": [
-      "imported-axcne-cream-25-ml-60",
-      "imported-axcne-cream-sample-65"
+      "imported-axcne-cream-25-ml-60"
     ],
     "care": {
       "schemaVersion": 1,
@@ -831,7 +904,7 @@
       "verification": "verified",
       "locales": {
         "ru": {
-          "description": "Балансирующий крем AXCNE для кожи с несовершенствами. Завершает уход и помогает сохранять комфорт.",
+          "description": "Крем AXCNE в компактном формате 25 мл для кожи с жирным блеском и несовершенствами. Завершает уход после сыворотки и помогает сохранить влагу.",
           "benefits": [
             "Поддержка кожного барьера",
             "Баланс влаги и себума"
@@ -845,7 +918,7 @@
           ]
         },
         "en": {
-          "description": "An AXCNE balancing cream for blemish-prone skin. Finishes the routine with comfort care.",
+          "description": "AXCNE cream in a compact 25 ml size for oily, blemish-prone skin. It follows serum to help lock in moisture at the end of your routine.",
           "benefits": [
             "Barrier support",
             "Moisture and sebum balance"
@@ -859,7 +932,7 @@
           ]
         },
         "tm": {
-          "description": "Kemçiliklere ýykgyn edýän deri üçin AXCNE deňagramlylyk kremi. Idegi rahatlyk bilen tamamlaýar.",
+          "description": "Ýagly we düwürtik döremäge meýilli deri üçin 25 ml göwrümli AXCNE kremi. Syworotkadan soň idegiň soňky ädiminde ulanylýar we çyglylygy saklamaga kömek edýär.",
           "benefits": [
             "Deri päsgelçiligini goldamak",
             "Çyglylyk we ýag deňagramlylygy"
@@ -887,7 +960,150 @@
   },
   {
     "slugs": [
-      "imported-hyccine-cream-61",
+      "imported-axcne-cream-sample-65"
+    ],
+    "care": {
+      "schemaVersion": 1,
+      "skinTypes": [
+        "oily"
+      ],
+      "concerns": [
+        "blemishes",
+        "oil-control",
+        "barrier",
+        "soothing"
+      ],
+      "careType": "home",
+      "verification": "verified",
+      "locales": {
+        "ru": {
+          "description": "Пробник балансирующего крема AXCNE для кожи с жирным блеском. Позволяет оценить, как крем распределяется и ощущается поверх сыворотки.",
+          "benefits": [
+            "Поддержка кожного барьера",
+            "Баланс влаги и себума"
+          ],
+          "steps": [
+            "Нанесите на этапе крема после сыворотки.",
+            "Распределите тонким слоем и дайте впитаться."
+          ],
+          "precautions": [
+            "Может ощущаться матовым: при сухости сначала нанесите увлажняющий крем."
+          ]
+        },
+        "en": {
+          "description": "A sample of AXCNE balancing cream for skin prone to shine. Try its texture and see how it feels when layered over serum.",
+          "benefits": [
+            "Barrier support",
+            "Moisture and sebum balance"
+          ],
+          "steps": [
+            "Apply at the cream step after serum.",
+            "Spread a thin layer and let absorb."
+          ],
+          "precautions": [
+            "The finish can feel matte; apply moisturizer first if skin feels dry."
+          ]
+        },
+        "tm": {
+          "description": "Ýagly ýaldyrawuga meýilli deri üçin AXCNE kreminiň synag nusgasy. Kremiň syworotkanyň üstünden nähili ýaýraýandygyny duýup bilersiňiz.",
+          "benefits": [
+            "Deri päsgelçiligini goldamak",
+            "Çyglylyk we ýag deňagramlylygy"
+          ],
+          "steps": [
+            "Serumdan soň krem tapgyrynda çalyň.",
+            "Ýuka gatlak paýlap siňdiriň."
+          ],
+          "precautions": [
+            "Mat duýulmagy mümkin; guraklykda öňünden çyglandyryjy krem çalyň."
+          ]
+        }
+      },
+      "sources": [
+        {
+          "url": "https://vemontes.com/product/악신-부스터-크림-25ml-50ml/284/",
+          "title": "VEMONTES — AXCNE Cream"
+        },
+        {
+          "url": "https://vemontes.com/FAQ.html",
+          "title": "VEMONTES — official product FAQ"
+        }
+      ]
+    }
+  },
+  {
+    "slugs": [
+      "imported-hyccine-cream-61"
+    ],
+    "care": {
+      "schemaVersion": 1,
+      "skinTypes": [
+        "dry"
+      ],
+      "concerns": [
+        "hydration",
+        "barrier"
+      ],
+      "careType": "home",
+      "verification": "verified",
+      "locales": {
+        "ru": {
+          "description": "Увлажняющий крем HyCCINE образует тонкий защитный слой, который помогает коже удерживать влагу. Подходит для завершения ухода при сухости и стянутости.",
+          "benefits": [
+            "Сохранение влаги",
+            "Поддержка защитного барьера"
+          ],
+          "steps": [
+            "Нанесите после тонера и ампулы.",
+            "Равномерно распределите по лицу."
+          ],
+          "precautions": [
+            "Не наносите вокруг глаз и на повреждённые участки."
+          ]
+        },
+        "en": {
+          "description": "HyCCINE cream creates a thin protective layer to help skin hold on to moisture. A comforting final step when skin feels dry or tight.",
+          "benefits": [
+            "Moisture retention",
+            "Barrier support"
+          ],
+          "steps": [
+            "Apply after toner and ampoule.",
+            "Spread evenly over the face."
+          ],
+          "precautions": [
+            "Avoid the eye area and damaged skin."
+          ]
+        },
+        "tm": {
+          "description": "HyCCINE kremi deride çyglylygy saklamaga kömek edýän ýuka gorag gatlagyny döredýär. Gury we dartgynly deri üçin idegiň soňky ädiminde ulanylýar.",
+          "benefits": [
+            "Çyglylygy saklamak",
+            "Deri päsgelçiligini goldamak"
+          ],
+          "steps": [
+            "Tonerden we ampuladan soň çalyň.",
+            "Ýüzüňize deň paýlaň."
+          ],
+          "precautions": [
+            "Gözüň töweregine we zeperlenen derä çalmaň."
+          ]
+        }
+      },
+      "sources": [
+        {
+          "url": "https://vemontes.com/product/detail.html?product_no=72",
+          "title": "VEMONTES — HyCCINE Cream"
+        },
+        {
+          "url": "https://www.vemontes.com/line/hyccine.html",
+          "title": "VEMONTES — HYCCINE line"
+        }
+      ]
+    }
+  },
+  {
+    "slugs": [
       "imported-hyccine-cream-sample-66"
     ],
     "care": {
@@ -903,7 +1119,7 @@
       "verification": "verified",
       "locales": {
         "ru": {
-          "description": "Увлажняющий крем для сухой и стянутой кожи. Создаёт комфортный завершающий слой ухода.",
+          "description": "Пробник увлажняющего крема HyCCINE для сухой кожи. Помогает оценить текстуру и ощущение на коже перед выбором полноразмерного крема.",
           "benefits": [
             "Сохранение влаги",
             "Поддержка защитного барьера"
@@ -917,7 +1133,7 @@
           ]
         },
         "en": {
-          "description": "A moisturizer for dry, tight-feeling skin. Creates a comfortable finishing layer.",
+          "description": "A sample of HyCCINE moisturising cream for dry skin. Try its texture and finish before choosing the full-size cream.",
           "benefits": [
             "Moisture retention",
             "Barrier support"
@@ -931,7 +1147,7 @@
           ]
         },
         "tm": {
-          "description": "Gurak we çekilýän deri üçin çyglandyryjy krem. Idegi rahat gatlak bilen tamamlaýar.",
+          "description": "Gury deri üçin HyCCINE çyglandyryjy kreminiň synag nusgasy. Doly ölçegli kremi saýlamazdan öň onuň gurluşyny we deride nähili duýulýandygyny synap bilersiňiz.",
           "benefits": [
             "Çyglylygy saklamak",
             "Deri päsgelçiligini goldamak"
@@ -975,7 +1191,7 @@
       "verification": "partial",
       "locales": {
         "ru": {
-          "description": "Крем с витамином E для завершающего увлажняющего ухода. Дополняет витаминную линию Orthomin.",
+          "description": "Крем Orthomin E Liporex с витамином E смягчает кожу и помогает сохранить влагу. В витаминной линии Orthomin его наносят после более лёгких текстур.",
           "benefits": [
             "Сохранение влаги",
             "Уход за защитным барьером"
@@ -989,7 +1205,7 @@
           ]
         },
         "en": {
-          "description": "A vitamin E cream for the finishing moisturizing step. Complements the Orthomin vitamin routine.",
+          "description": "Orthomin E Liporex cream with vitamin E softens skin and helps retain moisture. It follows lighter textures in the Orthomin routine.",
           "benefits": [
             "Moisture retention",
             "Barrier care"
@@ -1003,7 +1219,7 @@
           ]
         },
         "tm": {
-          "description": "Soňky çyglandyryjy tapgyr üçin E witaminli krem. Orthomin witaminli idegini doldurýar.",
+          "description": "E witaminli Orthomin E Liporex kremi derini ýumşadýar we çyglylygy saklamaga kömek edýär. Orthomin ideginde ýeňil gurluşly serişdelerden soň çalynýar.",
           "benefits": [
             "Çyglylygy saklamak",
             "Deri päsgelçiliginiň idegi"
@@ -1031,8 +1247,7 @@
   },
   {
     "slugs": [
-      "imported-veloof-super-varriel-63",
-      "imported-veloof-cream-sample-64"
+      "imported-veloof-super-varriel-63"
     ],
     "care": {
       "schemaVersion": 1,
@@ -1049,7 +1264,7 @@
       "verification": "verified",
       "locales": {
         "ru": {
-          "description": "Насыщенный крем для барьерного ухода. Помогает сухой коже удерживать влагу и ощущать комфорт.",
+          "description": "Насыщенный крем Veloof Super Varriel помогает укрепить защитный барьер и удержать влагу. Особенно приятен на сухих участках кожи в конце ухода.",
           "benefits": [
             "Защита от потери влаги",
             "Смягчение кожи"
@@ -1063,7 +1278,7 @@
           ]
         },
         "en": {
-          "description": "A rich cream for barrier care. Helps dry skin retain moisture and feel comfortable.",
+          "description": "Veloof Super Varriel is a rich cream that supports the skin barrier and helps retain moisture. It gives dry areas a soft, comfortable finish.",
           "benefits": [
             "Moisture-loss protection",
             "Skin softening"
@@ -1077,7 +1292,7 @@
           ]
         },
         "tm": {
-          "description": "Deri päsgelçiliginiň idegi üçin baý krem. Gurak deriniň çyglylygyny we rahatlygyny saklamaga kömek edýär.",
+          "description": "Goýy Veloof Super Varriel kremi deriniň gorag gatlagyny goldaýar we çyglylygy saklamaga kömek edýär. Idegiň ahyrynda deriniň gury ýerlerini ýumşadýar.",
           "benefits": [
             "Çyg ýitgisinden goramak",
             "Derini ýumşatmak"
@@ -1105,14 +1320,80 @@
   },
   {
     "slugs": [
-      "imported-glow-pot-mirror-83",
-      "imported-glow-pot-white-84",
-      "imported-glow-pot-the-black-85",
-      "imported-glow-pot-mirror-refill-86",
-      "imported-glow-pot-white-refill-87",
-      "imported-glow-pot-the-black-refill-88",
-      "imported-glow-pot-white-sample-91",
-      "imported-glow-pot-mirror-sample-92"
+      "imported-veloof-cream-sample-64"
+    ],
+    "care": {
+      "schemaVersion": 1,
+      "skinTypes": [
+        "dry",
+        "sensitive"
+      ],
+      "concerns": [
+        "hydration",
+        "barrier",
+        "soothing"
+      ],
+      "careType": "home",
+      "verification": "verified",
+      "locales": {
+        "ru": {
+          "description": "Пробник Veloof Super Varriel позволяет оценить насыщенную текстуру крема и то, как он ощущается на сухих участках кожи. В заказ входит пробный формат.",
+          "benefits": [
+            "Защита от потери влаги",
+            "Смягчение кожи"
+          ],
+          "steps": [
+            "Нанесите на завершающем этапе ухода.",
+            "На сухих участках распределите более плотный слой."
+          ],
+          "precautions": [
+            "После косметологических процедур используйте только по рекомендации специалиста; не наносите на раны."
+          ]
+        },
+        "en": {
+          "description": "This Veloof Super Varriel sample lets you try the rich texture of the cream on dry areas before choosing a full size. The item sold here is a sample.",
+          "benefits": [
+            "Moisture-loss protection",
+            "Skin softening"
+          ],
+          "steps": [
+            "Apply at the final skincare step.",
+            "Use a fuller layer on dry areas."
+          ],
+          "precautions": [
+            "After procedures, follow professional advice; do not apply to wounds."
+          ]
+        },
+        "tm": {
+          "description": "Veloof Super Varriel kreminiň synag nusgasy onuň goýy gurluşyny gury deride synap görmäge mümkinçilik berýär. Bu sargyda synag nusgasy girýär.",
+          "benefits": [
+            "Çyg ýitgisinden goramak",
+            "Derini ýumşatmak"
+          ],
+          "steps": [
+            "Idegiň soňky tapgyrynda çalyň.",
+            "Gurak ýerlere has galyň gatlak paýlaň."
+          ],
+          "precautions": [
+            "Proseduralardan soň diňe hünärmeniň maslahaty bilen ulanyň; ýaralara çalmaň."
+          ]
+        }
+      },
+      "sources": [
+        {
+          "url": "https://vemontes.com/product/11월-프로모션-벨루프-수퍼-베리어-크림-50ml-40-할인/25/category/44/display/1/",
+          "title": "VEMONTES — Veloof Super Varriel"
+        },
+        {
+          "url": "https://www.vemontes.com/line/collagen.html",
+          "title": "VEMONTES — COLLAGEN line"
+        }
+      ]
+    }
+  },
+  {
+    "slugs": [
+      "imported-glow-pot-mirror-83"
     ],
     "care": {
       "schemaVersion": 1,
@@ -1126,7 +1407,7 @@
       "verification": "verified",
       "locales": {
         "ru": {
-          "description": "Тональный кушон Glow Pot для ровного покрытия с сиянием. Оттенок и формат указаны в названии выбранного товара.",
+          "description": "Кушон Glow Pot Mirror создаёт ровное покрытие с естественным сиянием. Спонжем удобно наносить средство тонкими слоями и обновлять макияж в течение дня.",
           "benefits": [
             "Визуальное выравнивание тона",
             "Сияющий финиш"
@@ -1141,7 +1422,7 @@
           ]
         },
         "en": {
-          "description": "Glow Pot cushion makeup for even, luminous coverage. The selected name identifies shade and format.",
+          "description": "Glow Pot Mirror cushion foundation gives even coverage with a natural glow. Use a puff to build thin layers or touch up your makeup during the day.",
           "benefits": [
             "Even-looking tone",
             "Radiant finish"
@@ -1156,7 +1437,7 @@
           ]
         },
         "tm": {
-          "description": "Reňki deň we ýaldyrawuk görkezýän Glow Pot kuşony. Saýlanan at kölegäni we görnüşi görkezýär.",
+          "description": "Glow Pot Mirror tonal kuşony tebigy öwüşginli, deň örtük döredýär. Sponž bilen ýuka gatlak edip çalmak we günüň dowamynda makiýažy täzelemek amatlydyr.",
           "benefits": [
             "Deň görünýän reňk",
             "Ýaldyrawuk örtük"
@@ -1185,8 +1466,518 @@
   },
   {
     "slugs": [
-      "imported-glow-pot-puff-89",
-      "imported-glow-pot-black-puff-90"
+      "imported-glow-pot-white-84"
+    ],
+    "care": {
+      "schemaVersion": 1,
+      "skinTypes": [
+        "all"
+      ],
+      "concerns": [
+        "makeup"
+      ],
+      "careType": "home",
+      "verification": "verified",
+      "locales": {
+        "ru": {
+          "description": "Кушон Glow Pot White создаёт ровное покрытие с естественным сиянием. Спонжем удобно наносить средство тонкими слоями и обновлять макияж в течение дня.",
+          "benefits": [
+            "Визуальное выравнивание тона",
+            "Сияющий финиш"
+          ],
+          "steps": [
+            "Рефил установите в совместимый футляр до щелчка.",
+            "Откройте дозатор и наберите немного средства на чистый спонж.",
+            "Распределите похлопываниями; закройте дозатор после использования."
+          ],
+          "precautions": [
+            "Пробник наносите чистым аппликатором. Подбирайте оттенок по коже, не по цвету футляра."
+          ]
+        },
+        "en": {
+          "description": "Glow Pot White cushion foundation gives even coverage with a natural glow. Use a puff to build thin layers or touch up your makeup during the day.",
+          "benefits": [
+            "Even-looking tone",
+            "Radiant finish"
+          ],
+          "steps": [
+            "Fit refills into a compatible case until they click.",
+            "Unlock the dispenser and take a little onto a clean puff.",
+            "Pat onto skin; lock after use."
+          ],
+          "precautions": [
+            "Apply samples with a clean applicator. Match shade to skin, not case colour."
+          ]
+        },
+        "tm": {
+          "description": "Glow Pot White tonal kuşony tebigy öwüşginli, deň örtük döredýär. Sponž bilen ýuka gatlak edip çalmak we günüň dowamynda makiýažy täzelemek amatlydyr.",
+          "benefits": [
+            "Deň görünýän reňk",
+            "Ýaldyrawuk örtük"
+          ],
+          "steps": [
+            "Çalşyrylýan blogy gabat gelýän gaba ýerleşdiriň.",
+            "Dozatory açyp, arassa sponga azajyk serişde alyň.",
+            "Ýeňil kakyp çalyň; soň dozatory ýapyň."
+          ],
+          "precautions": [
+            "Synag görnüşini arassa gural bilen çalyň. Kölegäni gabyň reňkine däl, deriňize görä saýlaň."
+          ]
+        }
+      },
+      "sources": [
+        {
+          "url": "https://vemontes.com/product/detail.html?product_no=79",
+          "title": "VEMONTES — Glow Pot cushion"
+        },
+        {
+          "url": "https://en.vemontes.com/product/glowpot-cushion-pact-refill-16g/217/category/23/display/1/",
+          "title": "VEMONTES — Glow Pot refill"
+        }
+      ]
+    }
+  },
+  {
+    "slugs": [
+      "imported-glow-pot-the-black-85"
+    ],
+    "care": {
+      "schemaVersion": 1,
+      "skinTypes": [
+        "all"
+      ],
+      "concerns": [
+        "makeup"
+      ],
+      "careType": "home",
+      "verification": "verified",
+      "locales": {
+        "ru": {
+          "description": "Кушон Glow Pot The Black создаёт ровное покрытие с естественным сиянием. Спонжем удобно наносить средство тонкими слоями и обновлять макияж в течение дня.",
+          "benefits": [
+            "Визуальное выравнивание тона",
+            "Сияющий финиш"
+          ],
+          "steps": [
+            "Рефил установите в совместимый футляр до щелчка.",
+            "Откройте дозатор и наберите немного средства на чистый спонж.",
+            "Распределите похлопываниями; закройте дозатор после использования."
+          ],
+          "precautions": [
+            "Пробник наносите чистым аппликатором. Подбирайте оттенок по коже, не по цвету футляра."
+          ]
+        },
+        "en": {
+          "description": "Glow Pot The Black cushion foundation gives even coverage with a natural glow. Use a puff to build thin layers or touch up your makeup during the day.",
+          "benefits": [
+            "Even-looking tone",
+            "Radiant finish"
+          ],
+          "steps": [
+            "Fit refills into a compatible case until they click.",
+            "Unlock the dispenser and take a little onto a clean puff.",
+            "Pat onto skin; lock after use."
+          ],
+          "precautions": [
+            "Apply samples with a clean applicator. Match shade to skin, not case colour."
+          ]
+        },
+        "tm": {
+          "description": "Glow Pot The Black tonal kuşony tebigy öwüşginli, deň örtük döredýär. Sponž bilen ýuka gatlak edip çalmak we günüň dowamynda makiýažy täzelemek amatlydyr.",
+          "benefits": [
+            "Deň görünýän reňk",
+            "Ýaldyrawuk örtük"
+          ],
+          "steps": [
+            "Çalşyrylýan blogy gabat gelýän gaba ýerleşdiriň.",
+            "Dozatory açyp, arassa sponga azajyk serişde alyň.",
+            "Ýeňil kakyp çalyň; soň dozatory ýapyň."
+          ],
+          "precautions": [
+            "Synag görnüşini arassa gural bilen çalyň. Kölegäni gabyň reňkine däl, deriňize görä saýlaň."
+          ]
+        }
+      },
+      "sources": [
+        {
+          "url": "https://vemontes.com/product/detail.html?product_no=79",
+          "title": "VEMONTES — Glow Pot cushion"
+        },
+        {
+          "url": "https://en.vemontes.com/product/glowpot-cushion-pact-refill-16g/217/category/23/display/1/",
+          "title": "VEMONTES — Glow Pot refill"
+        }
+      ]
+    }
+  },
+  {
+    "slugs": [
+      "imported-glow-pot-mirror-refill-86"
+    ],
+    "care": {
+      "schemaVersion": 1,
+      "skinTypes": [
+        "all"
+      ],
+      "concerns": [
+        "makeup"
+      ],
+      "careType": "home",
+      "verification": "verified",
+      "locales": {
+        "ru": {
+          "description": "Сменный блок Glow Pot Mirror позволяет обновить тональный кушон, сохранив любимый футляр. Перед заказом сверьте вариант Mirror с маркировкой своего кушона.",
+          "benefits": [
+            "Визуальное выравнивание тона",
+            "Сияющий финиш"
+          ],
+          "steps": [
+            "Рефил установите в совместимый футляр до щелчка.",
+            "Откройте дозатор и наберите немного средства на чистый спонж.",
+            "Распределите похлопываниями; закройте дозатор после использования."
+          ],
+          "precautions": [
+            "Пробник наносите чистым аппликатором. Подбирайте оттенок по коже, не по цвету футляра."
+          ]
+        },
+        "en": {
+          "description": "Glow Pot Mirror is a refill for your cushion compact. Keep your case and replace the insert. Check the Mirror label against your current cushion before ordering.",
+          "benefits": [
+            "Even-looking tone",
+            "Radiant finish"
+          ],
+          "steps": [
+            "Fit refills into a compatible case until they click.",
+            "Unlock the dispenser and take a little onto a clean puff.",
+            "Pat onto skin; lock after use."
+          ],
+          "precautions": [
+            "Apply samples with a clean applicator. Match shade to skin, not case colour."
+          ]
+        },
+        "tm": {
+          "description": "Glow Pot Mirror kuşonynyň çalşylýan blogy öňki gabyňyzy ulanmagy dowam etdirmäge mümkinçilik berýär. Sargyt etmezden öň kuşonyňyzdaky Mirror belligini barlaň.",
+          "benefits": [
+            "Deň görünýän reňk",
+            "Ýaldyrawuk örtük"
+          ],
+          "steps": [
+            "Çalşyrylýan blogy gabat gelýän gaba ýerleşdiriň.",
+            "Dozatory açyp, arassa sponga azajyk serişde alyň.",
+            "Ýeňil kakyp çalyň; soň dozatory ýapyň."
+          ],
+          "precautions": [
+            "Synag görnüşini arassa gural bilen çalyň. Kölegäni gabyň reňkine däl, deriňize görä saýlaň."
+          ]
+        }
+      },
+      "sources": [
+        {
+          "url": "https://vemontes.com/product/detail.html?product_no=79",
+          "title": "VEMONTES — Glow Pot cushion"
+        },
+        {
+          "url": "https://en.vemontes.com/product/glowpot-cushion-pact-refill-16g/217/category/23/display/1/",
+          "title": "VEMONTES — Glow Pot refill"
+        }
+      ]
+    }
+  },
+  {
+    "slugs": [
+      "imported-glow-pot-white-refill-87"
+    ],
+    "care": {
+      "schemaVersion": 1,
+      "skinTypes": [
+        "all"
+      ],
+      "concerns": [
+        "makeup"
+      ],
+      "careType": "home",
+      "verification": "verified",
+      "locales": {
+        "ru": {
+          "description": "Сменный блок Glow Pot White позволяет обновить тональный кушон, сохранив любимый футляр. Перед заказом сверьте вариант White с маркировкой своего кушона.",
+          "benefits": [
+            "Визуальное выравнивание тона",
+            "Сияющий финиш"
+          ],
+          "steps": [
+            "Рефил установите в совместимый футляр до щелчка.",
+            "Откройте дозатор и наберите немного средства на чистый спонж.",
+            "Распределите похлопываниями; закройте дозатор после использования."
+          ],
+          "precautions": [
+            "Пробник наносите чистым аппликатором. Подбирайте оттенок по коже, не по цвету футляра."
+          ]
+        },
+        "en": {
+          "description": "Glow Pot White is a refill for your cushion compact. Keep your case and replace the insert. Check the White label against your current cushion before ordering.",
+          "benefits": [
+            "Even-looking tone",
+            "Radiant finish"
+          ],
+          "steps": [
+            "Fit refills into a compatible case until they click.",
+            "Unlock the dispenser and take a little onto a clean puff.",
+            "Pat onto skin; lock after use."
+          ],
+          "precautions": [
+            "Apply samples with a clean applicator. Match shade to skin, not case colour."
+          ]
+        },
+        "tm": {
+          "description": "Glow Pot White kuşonynyň çalşylýan blogy öňki gabyňyzy ulanmagy dowam etdirmäge mümkinçilik berýär. Sargyt etmezden öň kuşonyňyzdaky White belligini barlaň.",
+          "benefits": [
+            "Deň görünýän reňk",
+            "Ýaldyrawuk örtük"
+          ],
+          "steps": [
+            "Çalşyrylýan blogy gabat gelýän gaba ýerleşdiriň.",
+            "Dozatory açyp, arassa sponga azajyk serişde alyň.",
+            "Ýeňil kakyp çalyň; soň dozatory ýapyň."
+          ],
+          "precautions": [
+            "Synag görnüşini arassa gural bilen çalyň. Kölegäni gabyň reňkine däl, deriňize görä saýlaň."
+          ]
+        }
+      },
+      "sources": [
+        {
+          "url": "https://vemontes.com/product/detail.html?product_no=79",
+          "title": "VEMONTES — Glow Pot cushion"
+        },
+        {
+          "url": "https://en.vemontes.com/product/glowpot-cushion-pact-refill-16g/217/category/23/display/1/",
+          "title": "VEMONTES — Glow Pot refill"
+        }
+      ]
+    }
+  },
+  {
+    "slugs": [
+      "imported-glow-pot-the-black-refill-88"
+    ],
+    "care": {
+      "schemaVersion": 1,
+      "skinTypes": [
+        "all"
+      ],
+      "concerns": [
+        "makeup"
+      ],
+      "careType": "home",
+      "verification": "verified",
+      "locales": {
+        "ru": {
+          "description": "Сменный блок Glow Pot The Black позволяет обновить тональный кушон, сохранив любимый футляр. Перед заказом сверьте вариант The Black с маркировкой своего кушона.",
+          "benefits": [
+            "Визуальное выравнивание тона",
+            "Сияющий финиш"
+          ],
+          "steps": [
+            "Рефил установите в совместимый футляр до щелчка.",
+            "Откройте дозатор и наберите немного средства на чистый спонж.",
+            "Распределите похлопываниями; закройте дозатор после использования."
+          ],
+          "precautions": [
+            "Пробник наносите чистым аппликатором. Подбирайте оттенок по коже, не по цвету футляра."
+          ]
+        },
+        "en": {
+          "description": "Glow Pot The Black is a refill for your cushion compact. Keep your case and replace the insert. Check the The Black label against your current cushion before ordering.",
+          "benefits": [
+            "Even-looking tone",
+            "Radiant finish"
+          ],
+          "steps": [
+            "Fit refills into a compatible case until they click.",
+            "Unlock the dispenser and take a little onto a clean puff.",
+            "Pat onto skin; lock after use."
+          ],
+          "precautions": [
+            "Apply samples with a clean applicator. Match shade to skin, not case colour."
+          ]
+        },
+        "tm": {
+          "description": "Glow Pot The Black kuşonynyň çalşylýan blogy öňki gabyňyzy ulanmagy dowam etdirmäge mümkinçilik berýär. Sargyt etmezden öň kuşonyňyzdaky The Black belligini barlaň.",
+          "benefits": [
+            "Deň görünýän reňk",
+            "Ýaldyrawuk örtük"
+          ],
+          "steps": [
+            "Çalşyrylýan blogy gabat gelýän gaba ýerleşdiriň.",
+            "Dozatory açyp, arassa sponga azajyk serişde alyň.",
+            "Ýeňil kakyp çalyň; soň dozatory ýapyň."
+          ],
+          "precautions": [
+            "Synag görnüşini arassa gural bilen çalyň. Kölegäni gabyň reňkine däl, deriňize görä saýlaň."
+          ]
+        }
+      },
+      "sources": [
+        {
+          "url": "https://vemontes.com/product/detail.html?product_no=79",
+          "title": "VEMONTES — Glow Pot cushion"
+        },
+        {
+          "url": "https://en.vemontes.com/product/glowpot-cushion-pact-refill-16g/217/category/23/display/1/",
+          "title": "VEMONTES — Glow Pot refill"
+        }
+      ]
+    }
+  },
+  {
+    "slugs": [
+      "imported-glow-pot-white-sample-91"
+    ],
+    "care": {
+      "schemaVersion": 1,
+      "skinTypes": [
+        "all"
+      ],
+      "concerns": [
+        "makeup"
+      ],
+      "careType": "home",
+      "verification": "verified",
+      "locales": {
+        "ru": {
+          "description": "Пробник кушона Glow Pot White позволяет оценить покрытие и финиш на своей коже при дневном свете. Полноразмерный футляр в эту позицию не входит.",
+          "benefits": [
+            "Визуальное выравнивание тона",
+            "Сияющий финиш"
+          ],
+          "steps": [
+            "Рефил установите в совместимый футляр до щелчка.",
+            "Откройте дозатор и наберите немного средства на чистый спонж.",
+            "Распределите похлопываниями; закройте дозатор после использования."
+          ],
+          "precautions": [
+            "Пробник наносите чистым аппликатором. Подбирайте оттенок по коже, не по цвету футляра."
+          ]
+        },
+        "en": {
+          "description": "Try the coverage and finish of Glow Pot White on your own skin in daylight. This sample does not include a full-size compact.",
+          "benefits": [
+            "Even-looking tone",
+            "Radiant finish"
+          ],
+          "steps": [
+            "Fit refills into a compatible case until they click.",
+            "Unlock the dispenser and take a little onto a clean puff.",
+            "Pat onto skin; lock after use."
+          ],
+          "precautions": [
+            "Apply samples with a clean applicator. Match shade to skin, not case colour."
+          ]
+        },
+        "tm": {
+          "description": "Glow Pot White kuşonynyň örtügini we öwüşginini gündizki ýagtylykda öz deriňizde synap görüň. Synag nusgasyna doly ölçegli gap girmeýär.",
+          "benefits": [
+            "Deň görünýän reňk",
+            "Ýaldyrawuk örtük"
+          ],
+          "steps": [
+            "Çalşyrylýan blogy gabat gelýän gaba ýerleşdiriň.",
+            "Dozatory açyp, arassa sponga azajyk serişde alyň.",
+            "Ýeňil kakyp çalyň; soň dozatory ýapyň."
+          ],
+          "precautions": [
+            "Synag görnüşini arassa gural bilen çalyň. Kölegäni gabyň reňkine däl, deriňize görä saýlaň."
+          ]
+        }
+      },
+      "sources": [
+        {
+          "url": "https://vemontes.com/product/detail.html?product_no=79",
+          "title": "VEMONTES — Glow Pot cushion"
+        },
+        {
+          "url": "https://en.vemontes.com/product/glowpot-cushion-pact-refill-16g/217/category/23/display/1/",
+          "title": "VEMONTES — Glow Pot refill"
+        }
+      ]
+    }
+  },
+  {
+    "slugs": [
+      "imported-glow-pot-mirror-sample-92"
+    ],
+    "care": {
+      "schemaVersion": 1,
+      "skinTypes": [
+        "all"
+      ],
+      "concerns": [
+        "makeup"
+      ],
+      "careType": "home",
+      "verification": "verified",
+      "locales": {
+        "ru": {
+          "description": "Пробник кушона Glow Pot Mirror позволяет оценить покрытие и финиш на своей коже при дневном свете. Полноразмерный футляр в эту позицию не входит.",
+          "benefits": [
+            "Визуальное выравнивание тона",
+            "Сияющий финиш"
+          ],
+          "steps": [
+            "Рефил установите в совместимый футляр до щелчка.",
+            "Откройте дозатор и наберите немного средства на чистый спонж.",
+            "Распределите похлопываниями; закройте дозатор после использования."
+          ],
+          "precautions": [
+            "Пробник наносите чистым аппликатором. Подбирайте оттенок по коже, не по цвету футляра."
+          ]
+        },
+        "en": {
+          "description": "Try the coverage and finish of Glow Pot Mirror on your own skin in daylight. This sample does not include a full-size compact.",
+          "benefits": [
+            "Even-looking tone",
+            "Radiant finish"
+          ],
+          "steps": [
+            "Fit refills into a compatible case until they click.",
+            "Unlock the dispenser and take a little onto a clean puff.",
+            "Pat onto skin; lock after use."
+          ],
+          "precautions": [
+            "Apply samples with a clean applicator. Match shade to skin, not case colour."
+          ]
+        },
+        "tm": {
+          "description": "Glow Pot Mirror kuşonynyň örtügini we öwüşginini gündizki ýagtylykda öz deriňizde synap görüň. Synag nusgasyna doly ölçegli gap girmeýär.",
+          "benefits": [
+            "Deň görünýän reňk",
+            "Ýaldyrawuk örtük"
+          ],
+          "steps": [
+            "Çalşyrylýan blogy gabat gelýän gaba ýerleşdiriň.",
+            "Dozatory açyp, arassa sponga azajyk serişde alyň.",
+            "Ýeňil kakyp çalyň; soň dozatory ýapyň."
+          ],
+          "precautions": [
+            "Synag görnüşini arassa gural bilen çalyň. Kölegäni gabyň reňkine däl, deriňize görä saýlaň."
+          ]
+        }
+      },
+      "sources": [
+        {
+          "url": "https://vemontes.com/product/detail.html?product_no=79",
+          "title": "VEMONTES — Glow Pot cushion"
+        },
+        {
+          "url": "https://en.vemontes.com/product/glowpot-cushion-pact-refill-16g/217/category/23/display/1/",
+          "title": "VEMONTES — Glow Pot refill"
+        }
+      ]
+    }
+  },
+  {
+    "slugs": [
+      "imported-glow-pot-puff-89"
     ],
     "care": {
       "schemaVersion": 1,
@@ -1198,7 +1989,7 @@
       "verification": "verified",
       "locales": {
         "ru": {
-          "description": "Сменный спонж для нанесения кушона. Каплевидная форма удобна для больших и узких участков лица.",
+          "description": "Сменная пуховка для кушона Glow Pot. Широкой частью удобно распределять тон по щекам и лбу, узким краем — возле носа и в уголках глаз.",
           "benefits": [
             "Равномерное нанесение",
             "Точность вокруг носа"
@@ -1213,7 +2004,7 @@
           ]
         },
         "en": {
-          "description": "A replacement cushion puff. Its teardrop shape reaches broad areas and facial contours.",
+          "description": "A replacement puff for Glow Pot cushion foundation. Use the broad side on the cheeks and forehead and the narrow tip around the nose and eyes.",
           "benefits": [
             "Even application",
             "Precise contour work"
@@ -1228,7 +2019,74 @@
           ]
         },
         "tm": {
-          "description": "Kuşon çalmak üçin çalşyrylýan spong. Damja görnüşi ýüzüň giň we dar ýerlerine ýetýär.",
+          "description": "Glow Pot kuşony üçin çalşylýan sponž. Giň tarapy bilen ýaňaklara we maňlaýa, inçe ujy bilen burnuň we gözüň töweregine tonal serişde çalmak amatlydyr.",
+          "benefits": [
+            "Deň çalmak",
+            "Burun töwereginde takyklyk"
+          ],
+          "steps": [
+            "Azajyk tonal serişde alyň.",
+            "Ýaňaklarda tegelek, egrem ýerlerde inçe tarapyny ulanyň.",
+            "Ýeňil kakyp çalyň."
+          ],
+          "precautions": [
+            "Spongy arassa saklaň; könelse çalşyň."
+          ]
+        }
+      },
+      "sources": [
+        {
+          "url": "https://vemontes.com/product/detail.html?product_no=84",
+          "title": "VEMONTES — Glow Pot Puff"
+        }
+      ]
+    }
+  },
+  {
+    "slugs": [
+      "imported-glow-pot-black-puff-90"
+    ],
+    "care": {
+      "schemaVersion": 1,
+      "skinTypes": [],
+      "concerns": [
+        "makeup"
+      ],
+      "careType": "accessory",
+      "verification": "verified",
+      "locales": {
+        "ru": {
+          "description": "Чёрная пуховка Glow Pot Puff Black для нанесения кушона. Каплевидная форма позволяет равномерно распределить тон и аккуратно проработать область вокруг носа.",
+          "benefits": [
+            "Равномерное нанесение",
+            "Точность вокруг носа"
+          ],
+          "steps": [
+            "Наберите небольшое количество тонального средства.",
+            "Круглой стороной обработайте щёки, узким краем — изгибы.",
+            "Наносите лёгкими похлопываниями."
+          ],
+          "precautions": [
+            "Используйте чистый спонж; при износе замените."
+          ]
+        },
+        "en": {
+          "description": "Glow Pot Puff Black is a black, teardrop-shaped cushion applicator. Its rounded side blends foundation evenly and the tip reaches the contours of the nose.",
+          "benefits": [
+            "Even application",
+            "Precise contour work"
+          ],
+          "steps": [
+            "Pick up a little foundation.",
+            "Use the rounded side on cheeks and the tip around contours.",
+            "Apply with light pats."
+          ],
+          "precautions": [
+            "Keep the puff clean; replace when worn."
+          ]
+        },
+        "tm": {
+          "description": "Glow Pot Puff Black kuşon üçin damja şekilli gara sponždyr. Tegelek tarapy tonal serişdäni deň ýaýradýar, inçe ujy bilen burnuň töweregine çalmak amatlydyr.",
           "benefits": [
             "Deň çalmak",
             "Burun töwereginde takyklyk"
@@ -1267,7 +2125,7 @@
       "verification": "partial",
       "locales": {
         "ru": {
-          "description": "Очищающая маска Phyball для удаления загрязнений и ухода за текстурой. Существуют пузырьковая и обновлённая липкая версии.",
+          "description": "Очищающая маска Phyball помогает удалить загрязнения и сделать поверхность кожи более гладкой. У маски есть пузырьковая и вязкая версии с разными способами нанесения. Уточните версию перед заказом.",
           "benefits": [
             "Очищение кожи",
             "Уход за неровной текстурой"
@@ -1281,7 +2139,7 @@
           ]
         },
         "en": {
-          "description": "A Phyball cleansing mask for impurities and texture care. Bubble and renewed sticky versions exist.",
+          "description": "Phyball cleansing mask helps lift impurities and smooth the feel of the skin. The bubbling and sticky versions have different application methods. Check the version before ordering.",
           "benefits": [
             "Skin cleansing",
             "Texture care"
@@ -1295,7 +2153,7 @@
           ]
         },
         "tm": {
-          "description": "Hapalary aýyrmak we deriniň gurluşy üçin Phyball arassalaýjy maskasy. Köpürjikli we täzelenen ýelmeşýän görnüşleri bar.",
+          "description": "Phyball arassalaýjy maskasy hapalary aýyrmaga we derini tekizlemäge kömek edýär. Köpürjikleýän we şepbeşik görnüşleriniň ulanylyşy tapawutlanýar. Sargyt etmezden öň görnüşini anyklaň.",
           "benefits": [
             "Derini arassalamak",
             "Gurluş idegi"
@@ -1340,7 +2198,7 @@
       "verification": "verified",
       "locales": {
         "ru": {
-          "description": "Кремовая маска AXCNE для успокаивающего ухода. Помогает поддерживать комфорт и защитный барьер.",
+          "description": "Кремовая маска AXCNE Booster мягко распределяется по коже и помогает уменьшить ощущение сухости. Подходит для дополнительного успокаивающего ухода за кожей с несовершенствами.",
           "benefits": [
             "Успокаивающий уход",
             "Смягчение кожи"
@@ -1355,7 +2213,7 @@
           ]
         },
         "en": {
-          "description": "An AXCNE cream mask for soothing care. Supports comfort and the skin barrier.",
+          "description": "AXCNE Booster Cream Mask spreads smoothly and helps ease dryness. It adds a soothing step to a routine for blemish-prone skin.",
           "benefits": [
             "Soothing care",
             "Skin softening"
@@ -1370,7 +2228,7 @@
           ]
         },
         "tm": {
-          "description": "Köşeşdiriji ideg üçin AXCNE krem-maskasy. Rahatlygy we deri päsgelçiligini goldaýar.",
+          "description": "AXCNE Booster krem-maskasy derä aňsat ýaýraýar we guraklyk duýgusyny azaltmaga kömek edýär. Düwürtik döremäge meýilli derä goşmaça köşeşdiriji ideg üçin amatlydyr.",
           "benefits": [
             "Köşeşdiriji ideg",
             "Derini ýumşatmak"
@@ -1416,7 +2274,7 @@
       "verification": "verified",
       "locales": {
         "ru": {
-          "description": "Двухкомпонентная моделирующая маска AXCNE. Предназначена для успокаивающего ухода за проблемной кожей.",
+          "description": "Моделирующая маска AXCNE из двух компонентов для кожи, склонной к жирному блеску и несовершенствам. После смешивания образует плотный слой для успокаивающего ухода.",
           "benefits": [
             "Комфорт кожи",
             "Увлажняющий уход"
@@ -1432,7 +2290,7 @@
           ]
         },
         "en": {
-          "description": "A two-part AXCNE modeling mask. Intended for soothing blemish-prone skin.",
+          "description": "A two-part AXCNE modelling mask for oily, blemish-prone skin. The components blend into a thick layer for a soothing facial treatment.",
           "benefits": [
             "Skin comfort",
             "Moisturizing care"
@@ -1448,7 +2306,7 @@
           ]
         },
         "tm": {
-          "description": "Iki düzümli AXCNE modelirleýji maskasy. Meseleli derini köşeşdirýän ideg üçin.",
+          "description": "Iki bölekli AXCNE modelirleýji maskasy ýagly we düwürtik döremäge meýilli deri üçin niýetlenendir. Garyşdyrylanda derini köşeşdirýän galyň gatlak emele getirýär.",
           "benefits": [
             "Deriniň rahatlygy",
             "Çyglandyryjy ideg"
@@ -1489,7 +2347,7 @@
       "verification": "verified",
       "locales": {
         "ru": {
-          "description": "Гелевая моделирующая маска HyCCINE из двух компонентов. Предназначена для сухой, обезвоженной кожи.",
+          "description": "Двухкомпонентная гелевая маска HyCCINE мягко облегает контуры лица. Помогает увлажнить сухую кожу и вернуть ощущение комфорта при стянутости.",
           "benefits": [
             "Восполнение влаги",
             "Ощущение прохлады"
@@ -1505,7 +2363,7 @@
           ]
         },
         "en": {
-          "description": "A two-part HyCCINE gel modeling mask. Designed for dry, dehydrated skin.",
+          "description": "HyCCINE is a two-part gel modelling mask that follows the contours of the face. It hydrates dry skin and helps ease tightness.",
           "benefits": [
             "Moisture replenishment",
             "Cooling feel"
@@ -1521,7 +2379,7 @@
           ]
         },
         "tm": {
-          "description": "Iki düzümli HyCCINE gel modelirleýji maskasy. Gurak, çygsyz deri üçin niýetlenýär.",
+          "description": "Iki bölekli HyCCINE gel-maskasy ýüzüň şekiline görä ýapyşýar. Gury derini çyglandyrmaga we dartgynlylyk duýgusyny azaltmaga kömek edýär.",
           "benefits": [
             "Çyglylygy doldurmak",
             "Salkynlyk duýgusy"
@@ -1560,7 +2418,7 @@
       "verification": "verified",
       "locales": {
         "ru": {
-          "description": "Двухкомпонентная гелевая маска Exogar для интенсивного ухода. Помогает придать коже более упругий и свежий вид.",
+          "description": "Двухкомпонентная моделирующая маска Exogar образует на коже гелевый слой. Подходит для дополнительного ухода, когда коже не хватает упругости и свежести.",
           "benefits": [
             "Уход за упругостью",
             "Увлажнение"
@@ -1576,7 +2434,7 @@
           ]
         },
         "en": {
-          "description": "A two-part Exogar gel mask for intensive care. Helps skin look firmer and fresher.",
+          "description": "This two-part Exogar modelling mask sets into a gel layer on the skin. A targeted care step for skin that has lost some firmness and freshness.",
           "benefits": [
             "Firmness care",
             "Hydration"
@@ -1592,7 +2450,7 @@
           ]
         },
         "tm": {
-          "description": "Güýçli ideg üçin iki düzümli Exogar gel maskasy. Deriniň çeýe we täze görünmegine kömek edýär.",
+          "description": "Iki bölekli Exogar modelirleýji maskasy deride gel gatlagyny emele getirýär. Çeýeligini we terligini ýitiren derä goşmaça ideg üçin amatlydyr.",
           "benefits": [
             "Çeýelik idegi",
             "Çyglandyrmak"
@@ -1803,7 +2661,7 @@
       "verification": "partial",
       "locales": {
         "ru": {
-          "description": "Детская версия гидрогелевой маски Collamelt. Производитель описывает её как охлаждающий и увлажняющий уход.",
+          "description": "Collamelt Kids — детская гидрогелевая маска с охлаждающим эффектом для увлажнения кожи. Перед применением взрослому следует проверить возрастные указания на упаковке.",
           "benefits": [
             "Увлажнение",
             "Ощущение прохлады"
@@ -1817,7 +2675,7 @@
           ]
         },
         "en": {
-          "description": "The children’s version of the Collamelt hydrogel mask. The brand describes cooling, moisturizing care.",
+          "description": "Collamelt Kids is a cooling, moisturising hydrogel mask for children. An adult should check the age guidance on the pack before use.",
           "benefits": [
             "Hydration",
             "Cooling feel"
@@ -1831,7 +2689,7 @@
           ]
         },
         "tm": {
-          "description": "Collamelt gidrogel maskasynyň çagalar görnüşi. Öndüriji ony salkynladyjy we çyglandyryjy ideg hökmünde görkezýär.",
+          "description": "Collamelt Kids çagalar üçin derini çyglandyrýan we salkynlyk berýän gidrogel maskasydyr. Ulanmazdan öň ulular gaplamada görkezilen ýaş çägini barlamalydyr.",
           "benefits": [
             "Çyglandyrmak",
             "Salkynlyk duýgusy"
@@ -1875,7 +2733,7 @@
       "verification": "verified",
       "locales": {
         "ru": {
-          "description": "Биоцеллюлозная маска Exogar Traser для плотного прилегания. Дополняет уход увлажнением и поддержкой упругости.",
+          "description": "Биоцеллюлозная маска Exogar Traser плотно прилегает к контурам лица. Помогает увлажнить кожу и сделать её более гладкой и упругой на вид.",
           "benefits": [
             "Увлажнение",
             "Уход за упругостью"
@@ -1891,7 +2749,7 @@
           "frequency": "1–2 раза в неделю, утром или вечером."
         },
         "en": {
-          "description": "An Exogar Traser biocellulose mask with a close fit. Adds moisture and firmness care.",
+          "description": "The Exogar Traser biocellulose mask fits closely along the contours of the face. It hydrates the skin and helps it look smoother and firmer.",
           "benefits": [
             "Hydration",
             "Firmness care"
@@ -1907,7 +2765,7 @@
           "frequency": "Once or twice weekly, morning or evening."
         },
         "tm": {
-          "description": "Ýakyn birleşýän Exogar Traser biosellýuloza maskasy. Çyglylyk we çeýelik idegini goşýar.",
+          "description": "Biosellýulozaly Exogar Traser maskasy ýüzüň şekiline görä berk ýapyşýar. Derini çyglandyryp, onuň has tekiz we çeýe görünmegine ýardam edýär.",
           "benefits": [
             "Çyglandyrmak",
             "Çeýelik idegi"
@@ -2035,7 +2893,7 @@
       "verification": "verified",
       "locales": {
         "ru": {
-          "description": "Успокаивающий гель-серум Phyton для кожи, которой не хватает влаги и комфорта. Лёгкая текстура даёт ощущение прохлады.",
+          "description": "Гель-сыворотка Phyton с лёгкой прохладной текстурой увлажняет и освежает кожу. Подходит для успокаивающего ухода между тонером и кремом.",
           "benefits": [
             "Увлажнение",
             "Успокаивающий уход"
@@ -2050,7 +2908,7 @@
           ]
         },
         "en": {
-          "description": "A soothing Phyton gel serum for skin that needs moisture and comfort. Its light texture provides a cooling feel.",
+          "description": "Phyton is a cooling gel serum that hydrates and refreshes the skin. Its light texture adds a soothing step between toner and cream.",
           "benefits": [
             "Hydration",
             "Soothing care"
@@ -2065,7 +2923,7 @@
           ]
         },
         "tm": {
-          "description": "Çyglylyga we rahat idege mätäç deri üçin Phyton gel-serumy. Ýeňil gurluşy salkynlyk duýgusyny berýär.",
+          "description": "Salkynlyk berýän ýeňil Phyton gel-syworotkasy derini çyglandyrýar we oňa terlik berýär. Toner bilen kremiň arasynda köşeşdiriji ideg hökmünde ulanmak amatlydyr.",
           "benefits": [
             "Çyglandyrmak",
             "Köşeşdiriji ideg"
@@ -2100,7 +2958,7 @@
       "verification": "verified",
       "locales": {
         "ru": {
-          "description": "Сухие пэды для нанесения совместимого тонера. Тонер Normalizing Booster в комплект не входит.",
+          "description": "Сухие пэды Normalizing Pad позволяют самостоятельно выбрать тонер и количество средства. В упаковке только пэды. Тонер Normalizing Booster приобретается отдельно.",
           "benefits": [],
           "steps": [
             "Смочите пэд подходящим тонером.",
@@ -2112,7 +2970,7 @@
           ]
         },
         "en": {
-          "description": "Dry pads for applying a compatible toner. Normalizing Booster toner is not included.",
+          "description": "Normalizing Pad dry pads let you choose your toner and how much to use. The pack contains dry pads only. Normalizing Booster toner is sold separately.",
           "benefits": [],
           "steps": [
             "Moisten a pad with a suitable toner.",
@@ -2124,7 +2982,7 @@
           ]
         },
         "tm": {
-          "description": "Laýyk toneri çalmak üçin gury padlar. Normalizing Booster toneri topluma girmeýär.",
+          "description": "Gury Normalizing Pad diskleri toneri we onuň mukdaryny özüňiz saýlamaga mümkinçilik berýär. Gaplamada diňe gury diskler bar. Normalizing Booster toneri aýratyn satylýar.",
           "benefits": [],
           "steps": [
             "Pady laýyk toner bilen nemläň.",
@@ -2167,7 +3025,7 @@
       "verification": "verified",
       "locales": {
         "ru": {
-          "description": "Увлажняющий тонер Normalizing Booster для сухой и чувствительной кожи. Подготавливает кожу к последующему уходу и помогает уменьшить ощущение стянутости.",
+          "description": "Увлажняющий тонер Normalizing Booster смягчает сухую, чувствительную кожу и подготавливает её к сыворотке. Его можно распределить ладонями или нанести с помощью сухого пэда.",
           "benefits": [
             "Поддержание влаги",
             "Комфорт кожи"
@@ -2182,7 +3040,7 @@
           ]
         },
         "en": {
-          "description": "Normalizing Booster is a moisturizing toner for dry, sensitive skin. Prepares skin for following care and helps with a tight feeling.",
+          "description": "Normalizing Booster toner softens dry, sensitive skin and prepares it for serum. Pat it on with your hands or apply it with a dry toner pad.",
           "benefits": [
             "Moisture support",
             "Skin comfort"
@@ -2197,7 +3055,7 @@
           ]
         },
         "tm": {
-          "description": "Normalizing Booster gurak we duýgur deri üçin çyglandyryjy tonerdir. Derini soňky idege taýýarlaýar we dartylma duýgusyny azaltmaga kömek edýär.",
+          "description": "Çyglandyryjy Normalizing Booster toneri gury, duýgur derini ýumşadýar we syworotka çalmaga taýýarlaýar. Ony eliňiz bilen ýa-da gury disk arkaly çalyp bilersiňiz.",
           "benefits": [
             "Çyglylygy goldamak",
             "Deriniň rahatlygy"
@@ -2239,7 +3097,7 @@
       "verification": "verified",
       "locales": {
         "ru": {
-          "description": "Тонер AXCNE Sebafix для ухода при избытке себума и жирном блеске. Поддерживает баланс влаги и помогает успокоить чувствительную кожу.",
+          "description": "Тонер AXCNE Sebafix помогает сбалансировать влагу и себум после очищения. Подходит для кожи, которая быстро начинает блестеть и при этом чувствительна к уходу.",
           "benefits": [
             "Уход за жирной кожей",
             "Успокаивающее действие"
@@ -2254,7 +3112,7 @@
           ]
         },
         "en": {
-          "description": "AXCNE Sebafix is a toner for excess sebum and shine. Supports moisture balance and helps soothe sensitive skin.",
+          "description": "AXCNE Sebafix toner helps balance moisture and oil after cleansing. It suits skin that becomes shiny quickly but also feels sensitive.",
           "benefits": [
             "Oily-skin care",
             "Soothing effect"
@@ -2269,7 +3127,7 @@
           ]
         },
         "tm": {
-          "description": "AXCNE Sebafix artykmaç ýag we ýagly ýaldyrawuklyk üçin tonerdir. Çyglylyk deňagramlylygyny goldaýar we duýgur derini köşeşdirmäge kömek edýär.",
+          "description": "AXCNE Sebafix toneri arassalanandan soň deriniň ýag we çyglylyk deňagramlylygyny saklamaga kömek edýär. Çalt ýaglanyp ýaldyraýan duýgur deri üçin amatlydyr.",
           "benefits": [
             "Ýagly deriniň idegi",
             "Köşeşdiriji täsir"
@@ -2313,7 +3171,7 @@
       "verification": "partial",
       "locales": {
         "ru": {
-          "description": "Жидкий тонер Hyonic Liquid Film с PHA для увлажнения и ухода за текстурой кожи. В линейке HyCCINE занимает этап перед ампулой и кремом.",
+          "description": "Жидкий тонер Hyonic Liquid Film с PHA увлажняет кожу и мягко разглаживает её поверхность. В уходе HyCCINE его используют после очищения, перед ампулой и кремом.",
           "benefits": [
             "Увлажнение",
             "Более гладкая текстура"
@@ -2327,7 +3185,7 @@
           ]
         },
         "en": {
-          "description": "Hyonic Liquid Film is a PHA toner for moisture and texture care. In the HyCCINE routine it precedes ampoule and cream.",
+          "description": "Hyonic Liquid Film is a fluid PHA toner that hydrates and gently smooths skin texture. In the HyCCINE routine it follows cleansing and comes before ampoule and cream.",
           "benefits": [
             "Hydration",
             "Smoother texture"
@@ -2341,7 +3199,7 @@
           ]
         },
         "tm": {
-          "description": "Hyonic Liquid Film çyglylyk we deri gurluşy üçin PHA toneridir. HyCCINE ideginde ampuladan we kremden öň ulanylýar.",
+          "description": "PHA goşulan Hyonic Liquid Film suwuk toneri derini çyglandyrýar we ýuwaşlyk bilen tekizleýär. HyCCINE ideginde arassalanandan soň, ampuladan we kremden öň ulanylýar.",
           "benefits": [
             "Çyglandyrmak",
             "Has tekiz gurluş"
@@ -2385,7 +3243,7 @@
       "verification": "verified",
       "locales": {
         "ru": {
-          "description": "Пенящийся тонер Hyonic Aero Film превращается на коже в тонкий увлажняющий слой. Это несмываемый этап ухода после очищения.",
+          "description": "Тонер Hyonic Aero Film ложится лёгкой пеной, которая превращается в тонкий увлажняющий слой. Его наносят после очищения и оставляют на коже.",
           "benefits": [
             "Увлажнение",
             "Уход за гладкостью кожи"
@@ -2401,7 +3259,7 @@
           ]
         },
         "en": {
-          "description": "Hyonic Aero Film is a foaming toner that becomes a thin moisturizing layer on skin. It is a leave-on care step after cleansing.",
+          "description": "Hyonic Aero Film toner dispenses as a light foam that settles into a thin layer of moisture. Apply after cleansing and leave it on the skin.",
           "benefits": [
             "Hydration",
             "Skin-smoothing care"
@@ -2417,7 +3275,7 @@
           ]
         },
         "tm": {
-          "description": "Hyonic Aero Film deride ýuka çyglandyryjy gatlaga öwrülýän köpürjikli tonerdir. Arassalamadan soň ýuwulman galdyrylýan ideg tapgyry.",
+          "description": "Hyonic Aero Film toneri ýeňil köpürjik görnüşinde çykýar we deride ýuka çyglandyryjy gatlak döredýär. Arassalanandan soň çalynýar we ýuwulmaýar.",
           "benefits": [
             "Çyglandyrmak",
             "Derini tekizleýji ideg"
@@ -2609,7 +3467,7 @@
       "verification": "verified",
       "locales": {
         "ru": {
-          "description": "Крем Dermaton UV Sun Shield для защиты кожи от солнечного ультрафиолета. Кремовая текстура подходит для лица и шеи.",
+          "description": "Солнцезащитный крем Dermaton UV Sun Shield для лица и шеи завершает дневной уход. Объём и тип упаковки выбранной версии уточните у магазина.",
           "benefits": [
             "Защита от солнца",
             "Комфорт кожи"
@@ -2624,7 +3482,7 @@
           ]
         },
         "en": {
-          "description": "Dermaton UV Sun Shield is a cream for protection against solar ultraviolet radiation. Its creamy texture is suitable for face and neck.",
+          "description": "Dermaton UV Sun Shield is a face and neck sunscreen for the end of your daytime routine. Check the size and packaging of the available version with the store.",
           "benefits": [
             "Sun protection",
             "Skin comfort"
@@ -2639,7 +3497,7 @@
           ]
         },
         "tm": {
-          "description": "Dermaton UV Sun Shield gün ultramelewşe şöhlelerinden goramak üçin kremdir. Krem gurluşy ýüz we boýun üçin laýyk.",
+          "description": "Dermaton UV Sun Shield ýüz we boýun üçin gün kremidir. Gündizki idegiň soňunda ulanylýar. Satuwdaky görnüşiniň göwrümini we gaplamasyny dükandan anyklaň.",
           "benefits": [
             "Günden goramak",
             "Deriniň rahatlygy"
@@ -2680,7 +3538,7 @@
       "verification": "partial",
       "locales": {
         "ru": {
-          "description": "Пробный набор Trial Code AC для знакомства с уходом AXCNE. Перед применением проверьте названия и объёмы средств именно в вашей комплектации.",
+          "description": "Пробный набор Trial Code AC в дорожной косметичке знакомит с уходом VEMONTES для кожи с несовершенствами. В этой карточке выбран вариант AC. На дополнительных фото показаны отдельные средства линии.",
           "benefits": [],
           "steps": [
             "Разложите средства и сверьте комплект с упаковкой.",
@@ -2692,7 +3550,7 @@
           ]
         },
         "en": {
-          "description": "Trial Code AC is an introductory AXCNE care kit. Check the product names and sizes in your particular set before use.",
+          "description": "Trial Code AC is a travel kit introducing VEMONTES care for blemish-prone skin. This listing is for the AC version. Additional photos show individual products from the range.",
           "benefits": [],
           "steps": [
             "Check the contents against the kit packaging.",
@@ -2704,7 +3562,7 @@
           ]
         },
         "tm": {
-          "description": "Trial Code AC AXCNE idegi bilen tanyşmak üçin synag toplumydyr. Ulanmazdan öň öz toplumyňyzdaky serişdeleriň atlaryny we göwrümlerini barlaň.",
+          "description": "Ýol üçin kosmetika sumkasyndaky Trial Code AC synag toplumy düwürtik döremäge meýilli derä VEMONTES idegi bilen tanyşdyrýar. Bu ýerde AC görnüşi hödürlenýär. Goşmaça suratlarda aýratyn önümler görkezilýär.",
           "benefits": [],
           "steps": [
             "Serişdeleri gaplamadaky sanaw bilen deňeşdiriň.",
@@ -2736,7 +3594,7 @@
       "verification": "partial",
       "locales": {
         "ru": {
-          "description": "Пробные средства линии Phypolvo в четырёх вариантах. Точные названия внутри этого набора нужно сверить с упаковкой.",
+          "description": "Четыре пробника Phypolvo для знакомства с линией. На упаковке указаны очищающий гель Phyderma, тонер Normalizing Booster, сыворотка Phyton и солнцезащитное средство Physun Guard.",
           "benefits": [],
           "steps": [
             "Прочитайте название на каждом саше.",
@@ -2748,7 +3606,7 @@
           ]
         },
         "en": {
-          "description": "A four-variant Phypolvo sample set. The exact products inside must be checked on the packaging.",
+          "description": "Four samples introduce the Phypolvo range. The pack lists Phyderma cleansing gel, Normalizing Booster toner, Phyton serum and Physun Guard sunscreen.",
           "benefits": [],
           "steps": [
             "Read the name on each sachet.",
@@ -2760,7 +3618,7 @@
           ]
         },
         "tm": {
-          "description": "Dört görnüşli Phypolvo synag toplumy. Içindäki takyk serişdeleri gaplamadan barlamaly.",
+          "description": "Phypolvo tapgyry bilen tanyşmak üçin dört synag nusgasy. Gaplamada Phyderma arassalaýjy geli, Normalizing Booster toneri, Phyton syworotkasy we Physun Guard gün kremi görkezilen.",
           "benefits": [],
           "steps": [
             "Her paketiň adyny okaň.",
@@ -2792,7 +3650,7 @@
       "verification": "partial",
       "locales": {
         "ru": {
-          "description": "Ознакомительный набор VEMONTES Experience Kit. Комплектация в доступном каталоге не раскрыта, поэтому состав ухода уточняется.",
+          "description": "Набор Experience Kit для знакомства с уходом VEMONTES. Перед покупкой уточните у магазина перечень средств и объём каждого из них, чтобы подобрать подходящий комплект.",
           "benefits": [],
           "steps": [
             "Проверьте список средств на коробке и вкладыше.",
@@ -2804,7 +3662,7 @@
           ]
         },
         "en": {
-          "description": "An introductory VEMONTES Experience Kit. The available listing does not identify its contents, so the routine needs confirmation.",
+          "description": "The Experience Kit introduces VEMONTES skincare. Ask the store for the product list and individual sizes before ordering so you can choose a suitable set.",
           "benefits": [],
           "steps": [
             "Check the product list on the box and leaflet.",
@@ -2816,7 +3674,7 @@
           ]
         },
         "tm": {
-          "description": "VEMONTES Experience Kit tanyşdyryjy toplumy. Elýeterli katalogda içindäki serişdeler görkezilmeýär, şonuň üçin ideg anyklanýar.",
+          "description": "Experience Kit toplumy VEMONTES deri idegi bilen tanyşdyrýar. Özüňize laýyk toplumy saýlamak üçin sargyt etmezden öň önümleriň sanawyny we her biriniň göwrümini dükandan anyklaň.",
           "benefits": [],
           "steps": [
             "Gutudaky we goşmaça kagyzdaky sanawy barlaň.",
@@ -2843,7 +3701,7 @@
       "verification": "partial",
       "locales": {
         "ru": {
-          "description": "Аксессуар Sanitary Hi-Tech Stick из каталога VEMONTES. Назначение и характеристики требуют подтверждения по оригинальной упаковке.",
+          "description": "Палочки VEMONTES Sanitary Hi-Tech Stick для косметического ухода. Количество в упаковке и совместимость с вашей процедурой можно уточнить у магазина.",
           "benefits": [],
           "steps": [
             "Проверьте назначение и правила обработки на упаковке.",
@@ -2854,7 +3712,7 @@
           ]
         },
         "en": {
-          "description": "Sanitary Hi-Tech Stick is an accessory listed in the VEMONTES catalog. Its purpose and specifications need the original packaging for confirmation.",
+          "description": "VEMONTES Sanitary Hi-Tech Sticks for cosmetic care. Ask the store about pack size and suitability for your treatment.",
           "benefits": [],
           "steps": [
             "Check the packaging for intended use and handling instructions.",
@@ -2865,7 +3723,7 @@
           ]
         },
         "tm": {
-          "description": "Sanitary Hi-Tech Stick VEMONTES katalogyndaky aksessuardyr. Maksady we aýratynlyklary asyl gaplama boýunça tassyklanmaly.",
+          "description": "Kosmetiki ideg üçin VEMONTES Sanitary Hi-Tech Stick taýajyklary. Gapdaky sanyny we amalyňyza laýyklygyny dükandan anyklap bilersiňiz.",
           "benefits": [],
           "steps": [
             "Maksadyny we arassalama düzgünini gaplamadan barlaň.",
@@ -2891,7 +3749,7 @@
       "verification": "partial",
       "locales": {
         "ru": {
-          "description": "Liftra Bandage — аксессуар, упоминаемый в профессиональном уходе HyCCINE. Точный материал и способ наложения нужно подтвердить по инструкции к изделию.",
+          "description": "Пэды Liftra Bandage предназначены для локального ухода с тонером. Специалист пропитывает пэд подходящим средством и прикладывает к выбранному участку лица.",
           "benefits": [],
           "steps": [
             "Покажите упаковку специалисту перед процедурой.",
@@ -2902,7 +3760,7 @@
           ]
         },
         "en": {
-          "description": "Liftra Bandage is an accessory mentioned in professional HyCCINE care. Its exact material and placement method need confirmation from its own instructions.",
+          "description": "Liftra Bandage pads are designed for targeted toner treatments. A practitioner moistens a pad with a suitable formula and places it on the chosen area of the face.",
           "benefits": [],
           "steps": [
             "Show the packaging to your practitioner before treatment.",
@@ -2913,7 +3771,7 @@
           ]
         },
         "tm": {
-          "description": "Liftra Bandage professional HyCCINE ideginde agzalýan aksessuardyr. Takyk materialy we goýluş usuly öz görkezmesi boýunça anyklanmalydyr.",
+          "description": "Liftra Bandage diskleri ýüzüň belli ýerlerine toner bilen ideg etmek üçin niýetlenendir. Hünärmen diske degişli serişdäni siňdirip, ýüzüň saýlanan ýerine goýýar.",
           "benefits": [],
           "steps": [
             "Proseduradan öň gaplamany hünärmene görkeziň.",
@@ -3083,7 +3941,7 @@
       "verification": "partial",
       "locales": {
         "ru": {
-          "description": "Nexara Feeler Kit — набор для профессионального пилинга Nexara. Подбор процедуры зависит от состояния кожи и версии системы.",
+          "description": "Nexara Feeler Kit — профессиональный набор для пилинга. Специалист подбирает протокол с учётом состояния кожи и сверяет компоненты с инструкцией к конкретному набору.",
           "benefits": [
             "Профессиональное отшелушивание"
           ],
@@ -3096,7 +3954,7 @@
           ]
         },
         "en": {
-          "description": "Nexara Feeler Kit is a professional Nexara peeling set. Treatment selection depends on skin condition and the system version.",
+          "description": "Nexara Feeler Kit is a professional peeling system. A practitioner selects the protocol according to the skin’s condition and checks each component against the kit instructions.",
           "benefits": [
             "Professional exfoliation"
           ],
@@ -3109,7 +3967,7 @@
           ]
         },
         "tm": {
-          "description": "Nexara Feeler Kit professional Nexara piling toplumydyr. Prosedura deriniň ýagdaýyna we ulgamyň görnüşine görä saýlanýar.",
+          "description": "Nexara Feeler Kit hünärmenleriň ulanýan piling toplumydyr. Hünärmen deriniň ýagdaýyna görä amalyň tertibini saýlaýar we düzüm böleklerini toplumyň görkezmesi bilen deňeşdirýär.",
           "benefits": [
             "Professional öýjük aýyrma idegi"
           ],
@@ -3144,7 +4002,7 @@
       "verification": "partial",
       "locales": {
         "ru": {
-          "description": "Nexara Neutralizer — нейтрализующее средство профессиональной системы пилинга. Используется на предусмотренном этапе процедуры Nexara.",
+          "description": "Nexara Neutralizer предназначен для этапа нейтрализации в профессиональной системе пилинга Nexara. Специалист использует его в соответствии с протоколом выбранной процедуры.",
           "benefits": [],
           "steps": [
             "Косметолог проверяет совместимость с конкретным пилингом.",
@@ -3155,7 +4013,7 @@
           ]
         },
         "en": {
-          "description": "Nexara Neutralizer is the neutralizing product in a professional peeling system. It is used at the specified stage of a Nexara treatment.",
+          "description": "Nexara Neutralizer is designed for the neutralisation step in the professional Nexara peel system. The practitioner uses it according to the selected treatment protocol.",
           "benefits": [],
           "steps": [
             "The practitioner checks compatibility with the particular peel.",
@@ -3166,7 +4024,7 @@
           ]
         },
         "tm": {
-          "description": "Nexara Neutralizer professional piling ulgamynyň neýtrallaşdyryjy serişdesidir. Nexara prosedurasynyň görkezilen tapgyrynda ulanylýar.",
+          "description": "Nexara Neutralizer professional Nexara pilinginiň neýtrallaşdyrma tapgyry üçin niýetlenendir. Hünärmen ony saýlanan amalyň düzgünine görä ulanýar.",
           "benefits": [],
           "steps": [
             "Kosmetolog belli piling bilen laýyklygyny barlaýar.",

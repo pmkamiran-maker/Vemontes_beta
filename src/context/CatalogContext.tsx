@@ -1,6 +1,6 @@
 import { createContext, useContext, useEffect, useMemo, useState, type ReactNode } from "react";
 import { products as fallbackProducts, type Product } from "@/data/products";
-import { isRemoteCatalogImage } from "@/data/catalogImages";
+import { isCatalogImage } from "@/data/catalogImages";
 import { supabase } from "@/integrations/supabase/client";
 import { careForSave, getStaticProductCare, parseProductCare } from "@/data/productCare";
 import type { Json } from "@/integrations/supabase/types";
@@ -61,7 +61,7 @@ function mapRow(row: CatalogRow): Product {
     descriptionRu: row.description_ru,
     descriptionEn: row.description_en,
     category: row.category,
-    image: isRemoteCatalogImage(row.image_key) ? row.image_key : (fallback?.image ?? ""),
+    image: isCatalogImage(row.image_key) ? row.image_key : (fallback?.image ?? ""),
     gallery: cleanGalleryUrls(row.image_gallery),
     price: Number(row.price),
     originalPrice: row.original_price === null ? undefined : Number(row.original_price),
@@ -94,7 +94,7 @@ function toRow(product: Product): CatalogRow {
     availability_ru: product.availabilityRu ?? null,
     availability_en: product.availabilityEn ?? null,
     sort_order: product.sortOrder ?? fallbackProducts.findIndex(candidate => candidate.slug === product.slug),
-    image_key: isRemoteCatalogImage(product.image) ? product.image : product.slug,
+    image_key: isCatalogImage(product.image) ? product.image : product.slug,
     image_gallery: cleanGalleryUrls(product.gallery) as Json,
   };
 }

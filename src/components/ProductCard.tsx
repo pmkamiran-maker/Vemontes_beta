@@ -1,3 +1,4 @@
+import { photoNote } from "@/data/galleryCaption";
 import { money, priceLabel, textFor } from "@/lib/commerce";
 import { Link } from "react-router-dom";
 import { getProductAvailability, getProductName, type Product } from "@/data/products";
@@ -8,6 +9,7 @@ import { productImageSrcSet } from "@/data/imageDelivery";
 export default function ProductCard({ product }: { product: Product; index?: number }) {
   const { language, t } = useLanguage();
 
+  const note = photoNote(product, product.image);
   return (
     <Link to={`/product/${product.slug}`} className="group block">
       <div className="relative aspect-square overflow-hidden bg-warm-bg">
@@ -23,8 +25,11 @@ export default function ProductCard({ product }: { product: Product; index?: num
           fetchPriority="low"
         />
         {(product.isFamilyPhoto || product.imageKind === "pending") && (
-          <span className="absolute bottom-3 left-3 bg-white/95 px-2 py-1 text-xs text-foreground">
-            {product.imageKind === "pending" ? textFor(language,"Фото уточняется","Photo pending","Surat anyklanýar") : textFor(language,"Фото линейки","Product line photo","Önüm tapgyrynyň suraty")}
+          <span className="absolute bottom-3 left-3 max-w-[85%] bg-white/95 px-2 py-1 text-xs text-foreground">
+            {product.imageKind === "pending" ? textFor(language,"Фото уточняется","Photo pending","Surat anyklanýar")
+              : note === "sample" ? textFor(language, "Пробник · фото полной версии", "Sample · full size shown", "Synag nusgasy · doly ölçegiň suraty")
+              : note === "illustration" ? textFor(language, "Иллюстрация", "Illustration", "Şekil")
+              : textFor(language,"Фото линейки","Product line photo","Önüm tapgyrynyň suraty")}
           </span>
         )}
         <div className="absolute left-4 top-4 flex items-center gap-2">

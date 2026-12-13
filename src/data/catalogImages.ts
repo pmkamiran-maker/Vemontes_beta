@@ -43,6 +43,6 @@ export function getCatalogImage(name: string, fallback: string) {
   return catalogImageRules.find(([pattern]) => pattern.test(normalizedName))?.[1] ?? fallback;
 }
 
-export function isRemoteCatalogImage(image: string) {
-  return /^https?:\/\//i.test(image);
+export function isCatalogImage(image: string) {
+  return /^\/media\/(?:catalog-gallery|catalog-202612)\/[a-z0-9-]+\.(?:jpg|webp)$/i.test(image) || /^https?:\/\//i.test(image);
 }
