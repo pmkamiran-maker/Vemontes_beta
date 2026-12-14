@@ -936,55 +936,69 @@
     ],
     "care": {
       "schemaVersion": 1,
-      "skinTypes": [],
-      "concerns": [],
-      "careType": "unconfirmed",
-      "verification": "partial",
+      "skinTypes": [
+        "oily"
+      ],
+      "concerns": [
+        "blemishes",
+        "oil-control"
+      ],
+      "careType": "home",
+      "verification": "verified",
       "locales": {
         "ru": {
-          "description": "Гель HUBISLAB в компактном формате. Если вы подбираете гель из конкретной серии, уточните её у магазина перед заказом. Объём — 15 мл.",
+          "description": "Лёгкий гель для точечного ухода за жирной кожей, склонной к высыпаниям. Ниацинамид и цинк PCA помогают контролировать жирный блеск, а бетаин поддерживает увлажнённость кожи.",
           "benefits": [
-            "Компактный формат",
-            "Точный продукт уточняется"
+            "Локальный уход за участками с несовершенствами",
+            "Контроль жирного блеска"
           ],
           "steps": [
-            "Сверьте полное название на упаковке.",
-            "Используйте только по инструкции именно этого геля."
+            "В конце ухода наберите немного геля.",
+            "Точечно нанесите на нужные участки и дайте впитаться."
           ],
           "precautions": [
-            "Не применяйте как умывание или точечный уход до уточнения продукта."
+            "Это несмываемый гель. Для умывания в этой серии есть отдельное средство Purifying Cleansing Gel."
           ]
         },
         "en": {
-          "description": "HUBISLAB gel in a compact size. If you need a particular product line, check the exact version with the store before ordering. Pack size — 15 ml.",
+          "description": "A lightweight spot care gel for oily, blemish-prone skin. Niacinamide and zinc PCA help manage shine, while betaine helps the skin retain moisture.",
           "benefits": [
-            "Compact format",
-            "Exact product awaiting confirmation"
+            "Targeted care for blemish-prone areas",
+            "Shine control"
           ],
           "steps": [
-            "Check the full name on the pack.",
-            "Follow the instructions for that exact gel."
+            "Use a small amount as the last step of your skincare routine.",
+            "Apply to the areas that need care and let it absorb."
           ],
           "precautions": [
-            "Do not assume it is a wash or spot treatment until identified."
+            "This is a leave-on gel. The face wash in this range is called Purifying Cleansing Gel."
           ]
         },
         "tm": {
-          "description": "Kiçi gaplamadaky HUBISLAB geli. Belli bir tapgyrdaky geli gözleýän bolsaňyz, sargyt etmezden öň görnüşini dükandan anyklaň. Göwrümi 15 ml.",
+          "description": "Ýagly we düwürtik çykmaga meýilli deriniň aýry-aýry ýerlerine çalynýan ýeňil gel. Niasinamid we sink PCA ýagly ýalpyldyny azaltmaga, betain bolsa deriniň çyglylygyny saklamaga kömek edýär.",
           "benefits": [
-            "Ykjam görnüş",
-            "Takyk önüm anyklanylýar"
+            "Düwürtikli ýerlere ideg",
+            "Ýagly ýalpyldyny azaltmak"
           ],
           "steps": [
-            "Gapdaky doly adyny barlaň.",
-            "Diňe şol geliň görkezmesine eýeriň."
+            "Derä idegiň soňky tapgyrynda az mukdarda gel alyň.",
+            "Geli diňe ideg gerek bolan ýerlere çalyň we siňmegine garaşyň."
           ],
           "precautions": [
-            "Önüm anyklanýança ony ýuwujy ýa-da nokatlaýyn ideg diýip hasaplamaň."
+            "Bu gel deride galdyrylýar. Bu tapgyryň ýüz ýuwujy serişdesiniň ady Purifying Cleansing Gel."
           ]
         }
       },
-      "sources": []
+      "sources": [
+        {
+          "url": "https://www.hubislab.com/bbs/page.php?category=ac_clearing_line&hid=en_item&it_id=AC",
+          "title": "HUBISLAB — A.C Clearing Purifying Gel 15 ml"
+        },
+        {
+          "url": "https://hubislab.com/file/2025-HUBISLAB-Catalog-ENG.pdf#page=17",
+          "title": "HUBISLAB — A.C Clearing Line, p. 33"
+        }
+      ]
     }
   },
   {
@@ -4459,7 +4473,7 @@
       "verification": "partial",
       "locales": {
         "ru": {
-          "description": "Post Rays UV Protect — солнцезащитное средство для дневного ухода. Проверьте обозначения SPF и PA на упаковке выбранной версии перед покупкой. Масса — 50 г.",
+          "description": "Солнцезащитный крем HUBISLAB Post Rays UV Protect в тубе 50 г завершает утренний уход. На представленной упаковке указана защита SPF 50+ PA+++.",
           "benefits": [
             "Завершающий солнцезащитный этап",
             "Применение перед макияжем"
@@ -4473,7 +4487,7 @@
           ]
         },
         "en": {
-          "description": "Post Rays UV Protect is a sunscreen for daytime use. Check the SPF and PA ratings on the pack of the version you are buying. Pack size — 50 g.",
+          "description": "A 50 g tube of HUBISLAB Post Rays UV Protect Sun Block for the final step of your morning routine. The pack shown is labelled SPF 50+ PA+++.",
           "benefits": [
             "Final sun-protection step",
             "Use before makeup"
@@ -4487,7 +4501,7 @@
           ]
         },
         "tm": {
-          "description": "Post Rays UV Protect gündizki ideg üçin gün şöhlelerinden goraýjy serişdedir. Satyn almazdan öň saýlan görnüşiňiziň gaplamasyndaky SPF we PA görkezijilerini barlaň. Agramy 50 g.",
+          "description": "HUBISLAB Post Rays UV Protect günden goraýjy kremi ertirki idegiň soňky tapgyrynda ulanylýar. Görkezilen 50 gramlyk gapda SPF 50+ PA+++ diýlip bellenen.",
           "benefits": [
             "Soňky gün gorag tapgyry",
             "Makiýaždan öň ulanmak"

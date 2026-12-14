@@ -58,7 +58,8 @@
     "/media/catalog-202612/rcg-03.webp": "group"
   },
   "imported-ochischayuschiy-gel-dlya-ochischeniya-konditsionera-15-ml-19": {
-    "/media/catalog-gallery/019.jpg": "illustration"
+    "/media/catalog-gallery/019.jpg": "illustration",
+    "/media/catalog-202612/ac-05-group.webp": "group"
   },
   "imported-osvezhayuschiy-ochischayuschiy-gel-pure-balance-1000-ml-20": {
     "/media/catalog-202612/rcg-01.webp": "family",
@@ -102,7 +103,8 @@
     "/media/catalog-202612/z13-3.webp": "family"
   },
   "imported-sanitary-hi-tech-stick-32": {
-    "/media/catalog-gallery/032.jpg": "illustration"
+    "/media/catalog-gallery/032.jpg": "illustration",
+    "/media/catalog-202612/pack-32.webp": "pack"
   },
   "imported-phypolvo-line-sample-35": {
     "/media/catalog-202612/d7-0.webp": "kit",
@@ -356,7 +358,8 @@
     "/media/catalog-202612/k5.webp": "kit"
   },
   "imported-experience-kit-110": {
-    "/media/catalog-gallery/110.jpg": "illustration"
+    "/media/catalog-gallery/110.jpg": "illustration",
+    "/media/catalog-202612/pack-110.webp": "pack"
   },
   "imported-axcne-surfynex-gel-111": {
     "https://asauigcrqgwixrjaebqc.supabase.co/storage/v1/object/public/catalog-media/7dfff2c435c29cd6e156856b56ece8cbe12fc3c48ea5e10155bad5bd09ddc5e0.webp": "group",
@@ -421,5 +424,20 @@
     "https://asauigcrqgwixrjaebqc.supabase.co/storage/v1/object/public/catalog-media/5b82e0a30a1fcdc4c0c0943281e94ba62b4cf4f5be62b933049e4a87ab5b2663.webp": "sample",
     "/media/catalog-202612/pare-01.webp": "sample",
     "/media/catalog-202612/pare-02.webp": "sample"
+  },
+  "imported-liftra-bandage-34": {
+    "/media/catalog-202612/pack-34.webp": "pack"
+  },
+  "imported-collamelt-kids-99": {
+    "/media/catalog-202612/pack-99.webp": "pack"
+  },
+  "imported-axcne-solavid-117": {
+    "/media/catalog-202612/pack-117.webp": "pack"
+  },
+  "imported-solntsezaschitnyy-krem-post-rays-uv-protect-50-g-123": {
+    "/media/catalog-202612/post-rays-uv-50g-still.webp": "generated"
+  },
+  "imported-hyonic-aero-film-131": {
+    "/media/catalog-202612/pack-131.webp": "pack"
   }
 }

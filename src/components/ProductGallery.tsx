@@ -2,11 +2,27 @@ import { useEffect, useRef, useState } from "react";
 import { ChevronLeft, ChevronRight, Expand, ListOrdered, X } from "lucide-react";
 import GalleryGuide from "./GalleryGuide";
 import { getProductImages } from "@/data/imageGallery";
-import { galleryCaption } from "@/data/galleryCaption";
+import { galleryCaption, photoNote } from "@/data/galleryCaption";
 import { productImageSrcSet } from "@/data/imageDelivery";
 import { getProductName, type Product } from "@/data/products";
 import { textFor } from "@/lib/commerce";
 import { useLanguage } from "@/i18n";
+
+// The supplier provided small pack shots. Keep them at their native size,
+// including in the lightbox. Read the quantity from the current localized title.
+function PackSlide({ src, name, label }: { src: string; name: string; label: string }) {
+  const split = name.lastIndexOf(" · ");
+  const title = split < 0 ? name : name.slice(0, split);
+  const amount = split < 0 ? "" : name.slice(split + 3);
+  return <div className="flex h-full flex-col items-center justify-center gap-[4%] bg-white px-[17%] text-center text-neutral-900 [container-type:inline-size]">
+    <p className="text-[10px] font-medium uppercase tracking-[.16em] text-neutral-500">{label}</p>
+    <img alt={name} src={src} className="max-h-[34%] w-auto shrink-0 object-contain" />
+    <div className="w-full border-t border-neutral-200 pt-[5%]">
+      <p className="text-balance text-[clamp(12px,5cqw,20px)] leading-tight">{title}</p>
+      {amount && <p className="mt-2 text-balance text-[clamp(15px,8cqw,32px)] font-medium leading-tight tracking-tight">{amount}</p>}
+    </div>
+  </div>;
+}
 
 export default function ProductGallery({ product }: { product: Product }) {
   const { language, t } = useLanguage();
@@ -22,6 +38,9 @@ export default function ProductGallery({ product }: { product: Product }) {
   const caption = isGuide ? undefined : galleryCaption(product, current, name, language);
   const move = (difference: number) => setIndex(i => (i + difference + count) % count);
   const label = (ru: string, en: string, tm: string) => textFor(language, ru, en, tm);
+  const packLabel = label("Упаковка", "Packaging", "Gaplama");
+  const isPack = !isGuide && photoNote(product, current) === "pack";
+  const packSlide = isPack ? <PackSlide src={current} name={name} label={packLabel} /> : null;
   const guideLabel = label("Памятка", "Guide", "Görkezme");
   const previousLabel = withGuide ? label("Назад", "Back", "Yza") : label("Предыдущее фото", "Previous photo", "Öňki surat");
   const nextLabel = withGuide ? label("Далее", "Next", "Indiki") : label("Следующее фото", "Next photo", "Indiki surat");
@@ -58,14 +77,14 @@ export default function ProductGallery({ product }: { product: Product }) {
   return <div className="min-w-0">
     <div className="relative aspect-square overflow-hidden border border-border bg-white"
       {...swipe}>
-      {isGuide ? <GalleryGuide product={product} /> : <img key={current} src={current} srcSet={productImageSrcSet(current)}
+      {isGuide ? <GalleryGuide product={product} /> : packSlide ?? <img key={current} src={current} srcSet={productImageSrcSet(current)}
         sizes="(max-width: 1024px) 100vw, 55vw"
-        loading="eager" fetchPriority="high" decoding="async" alt={name}
+        loading="eager" {...{ fetchpriority: "high" }} decoding="async" alt={name}
         className="absolute inset-0 h-full w-full object-contain"
         onError={event => { event.currentTarget.srcset = ""; event.currentTarget.src = "/placeholder.svg"; event.currentTarget.onerror = null; }} />}
       {!isGuide && product.badge === "sale" && <span className="absolute left-4 top-4 bg-primary px-4 py-2 text-xs uppercase text-primary-foreground">{t("sale")}</span>}
       <button type="button" className="absolute right-3 top-3 grid h-11 w-11 place-items-center border border-border bg-white/90 text-foreground"
-        aria-label={isGuide ? guideLabel : label("Увеличить фотографию", "Enlarge photo", "Suraty ulaltmak")} onClick={() => setZoom(true)}>
+        aria-label={isGuide ? guideLabel : isPack ? packLabel : label("Увеличить фотографию", "Enlarge photo", "Suraty ulaltmak")} onClick={() => setZoom(true)}>
         <Expand size={18} />
       </button>
       {count > 1 && <>
@@ -83,7 +102,7 @@ export default function ProductGallery({ product }: { product: Product }) {
     {caption && <p className="mt-3 text-sm leading-relaxed text-muted-foreground" aria-live="polite">{caption}</p>}
     {count > 1 && <div className="mt-3 flex max-w-full gap-2 overflow-x-auto pb-2" role="group" aria-label={withGuide ? label("Фото и памятка", "Photo and guide", "Surat we görkezme") : label("Все фотографии", "All photos", "Ähli suratlar")}>
       {photos.map((photo, i) => <button key={photo} type="button" onClick={() => setIndex(i)} aria-pressed={i === index}
-        aria-label={label("Фото", "Photo", "Surat") + " " + (i + 1)}
+        aria-label={(photoNote(product, photo) === "pack" ? packLabel : label("Фото", "Photo", "Surat")) + " " + (i + 1)}
         className={"h-20 w-20 shrink-0 overflow-hidden border bg-white p-1 transition-colors sm:h-24 sm:w-24 " + (i === index ? "border-foreground" : "border-border")}>
         <img src={photo} alt="" loading="lazy" decoding="async" className="h-full w-full object-contain"
           onError={event => { event.currentTarget.src = "/placeholder.svg"; event.currentTarget.onerror = null; }} />
@@ -101,7 +120,7 @@ export default function ProductGallery({ product }: { product: Product }) {
       {count > 1 && <button type="button" className="absolute left-3 top-1/2 z-10 grid h-12 w-12 -translate-y-1/2 place-items-center border border-white/40 bg-black/55"
         onClick={event => {event.stopPropagation(); move(-1);}} aria-label={previousLabel}><ChevronLeft /></button>}
       <figure {...swipe} className="flex max-h-[90vh] max-w-[88vw] flex-col items-center gap-3" onClick={event => event.stopPropagation()}>
-        {isGuide ? <div className="aspect-square w-[min(86vw,78vh,38rem)]"><GalleryGuide product={product} /></div>
+        {isGuide || isPack ? <div className="aspect-square w-[min(86vw,78vh,38rem)]">{packSlide ?? <GalleryGuide product={product} />}</div>
           : <img src={current} alt={name} className="min-h-0 max-h-[86vh] max-w-full object-contain" />}
         {caption && <figcaption className="max-w-2xl shrink-0 px-4 text-center text-sm leading-relaxed" aria-live="polite">{caption}</figcaption>}
       </figure>

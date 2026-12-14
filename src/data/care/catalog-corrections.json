@@ -200,13 +200,15 @@
   },
   {
     "slug": "imported-ochischayuschiy-gel-dlya-ochischeniya-konditsionera-15-ml-19",
-    "nameRu": "Гель · 15 мл",
-    "nameEn": "Gel · 15 ml",
-    "name": "Gel · 15 ml",
-    "image": "/media/catalog-gallery/019.jpg",
-    "gallery": [],
-    "imageKind": "product_family",
-    "isFamilyPhoto": true
+    "nameRu": "Гель для точечного ухода A.C Clearing Purifying Gel · 15 мл",
+    "nameEn": "A.C Clearing Purifying Gel · 15 ml",
+    "name": "A.C Clearing Purifying Gel nokatlaýyn ideg geli · 15 ml",
+    "image": "/media/catalog-202612/ac-05-1.webp",
+    "gallery": [
+      "/media/catalog-202612/ac-05-group.webp"
+    ],
+    "imageKind": "product",
+    "isFamilyPhoto": false
   },
   {
     "slug": "imported-osvezhayuschiy-ochischayuschiy-gel-pure-balance-1000-ml-20",
@@ -343,9 +345,14 @@
   {
     "slug": "imported-sanitary-hi-tech-stick-32",
     "image": "/media/catalog-gallery/032.jpg",
-    "gallery": [],
+    "gallery": [
+      "/media/catalog-202612/pack-32.webp"
+    ],
     "imageKind": "product_family",
-    "isFamilyPhoto": true
+    "isFamilyPhoto": true,
+    "nameRu": "Палочки Sanitary Hi-Tech Stick · 50 шт.",
+    "nameEn": "Sanitary Hi-Tech Stick · 50 pcs",
+    "name": "Sanitary Hi-Tech Stick taýajyklary · 50 sany"
   },
   {
     "slug": "imported-orthomin-c-vitaplant-33",
@@ -361,9 +368,14 @@
   {
     "slug": "imported-liftra-bandage-34",
     "image": "/media/catalog-gallery/034.jpg",
-    "gallery": [],
+    "gallery": [
+      "/media/catalog-202612/pack-34.webp"
+    ],
     "imageKind": "product",
-    "isFamilyPhoto": false
+    "isFamilyPhoto": false,
+    "nameRu": "Сухие пэды Liftra Bandage · 100 шт.",
+    "nameEn": "Liftra Bandage dry pads · 100 pcs",
+    "name": "Liftra Bandage gury padlary · 100 sany"
   },
   {
     "slug": "imported-phypolvo-line-sample-35",
@@ -1102,9 +1114,14 @@
   {
     "slug": "imported-collamelt-kids-99",
     "image": "https://asauigcrqgwixrjaebqc.supabase.co/storage/v1/object/public/catalog-media/51237acf3189ab9338f8447a63dfae6455c9ce74447b179178afbf6bd61ae653.webp",
-    "gallery": [],
+    "gallery": [
+      "/media/catalog-202612/pack-99.webp"
+    ],
     "imageKind": "product",
-    "isFamilyPhoto": false
+    "isFamilyPhoto": false,
+    "nameRu": "Детские маски Collamelt Kids · 5 шт.",
+    "nameEn": "Collamelt Kids hydrogel masks · 5 pcs",
+    "name": "Collamelt Kids çagalar üçin gidrogel maskalary · 5 sany"
   },
   {
     "slug": "imported-exogar-modeling-pack-100",
@@ -1222,9 +1239,14 @@
   {
     "slug": "imported-experience-kit-110",
     "image": "/media/catalog-gallery/110.jpg",
-    "gallery": [],
+    "gallery": [
+      "/media/catalog-202612/pack-110.webp"
+    ],
     "imageKind": "product_family",
-    "isFamilyPhoto": true
+    "isFamilyPhoto": true,
+    "nameRu": "Ознакомительный набор Experience Kit · 2 × 30 г + 28 × 2 мл",
+    "nameEn": "Experience Kit · 2 × 30 g + 28 × 2 ml",
+    "name": "Experience Kit tanyşlyk toplumy · 2 × 30 g + 28 × 2 ml"
   },
   {
     "slug": "imported-axcne-surfynex-gel-111",
@@ -1301,10 +1323,15 @@
   },
   {
     "slug": "imported-axcne-solavid-117",
-    "gallery": [],
+    "gallery": [
+      "/media/catalog-202612/pack-117.webp"
+    ],
     "image": "https://asauigcrqgwixrjaebqc.supabase.co/storage/v1/object/public/catalog-media/17c90b66b1f5878fcc4d6fe354a54be582d874de72ff712a6a06425a873e04c5.webp",
     "imageKind": "product",
-    "isFamilyPhoto": false
+    "isFamilyPhoto": false,
+    "nameRu": "Крем-праймер AXCNE Solavid SPF 50+ PA++++ · 50 мл",
+    "nameEn": "AXCNE Solavid primer SPF 50+ PA++++ · 50 ml",
+    "name": "AXCNE Solavid krem-praýmer SPF 50+ PA++++ · 50 ml"
   },
   {
     "slug": "imported-dermaton-uv-sun-shield-118",
@@ -1367,9 +1394,14 @@
   {
     "slug": "imported-solntsezaschitnyy-krem-post-rays-uv-protect-50-g-123",
     "image": "/media/catalog-gallery/123.jpg",
-    "gallery": [],
+    "gallery": [
+      "/media/catalog-202612/post-rays-uv-50g-still.webp"
+    ],
     "imageKind": "product",
-    "isFamilyPhoto": false
+    "isFamilyPhoto": false,
+    "nameRu": "Солнцезащитный крем Post Rays UV Protect · 50 г",
+    "nameEn": "Post Rays UV Protect Sun Block · 50 g",
+    "name": "Post Rays UV Protect günden goraýjy krem · 50 g"
   },
   {
     "slug": "imported-solntsezaschitnyy-krem-post-rays-derma-perfect-1-ml-124",
@@ -1456,9 +1488,14 @@
   {
     "slug": "imported-hyonic-aero-film-131",
     "image": "https://asauigcrqgwixrjaebqc.supabase.co/storage/v1/object/public/catalog-media/6b94b0a7bd98ce6daae373dcc04de7a72b98afbd5403fe05fe37c68ee8228711.webp",
-    "gallery": [],
+    "gallery": [
+      "/media/catalog-202612/pack-131.webp"
+    ],
     "imageKind": "product",
-    "isFamilyPhoto": false
+    "isFamilyPhoto": false,
+    "nameRu": "Пенный тонер Hyonic Aero Film · 100 мл",
+    "nameEn": "Hyonic Aero Film foam toner · 100 ml",
+    "name": "Hyonic Aero Film köpürjikli toner · 100 ml"
   },
   {
     "slug": "imported-normalizing-booster-132",

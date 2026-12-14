@@ -2661,7 +2661,7 @@
       "verification": "partial",
       "locales": {
         "ru": {
-          "description": "Collamelt Kids — детская гидрогелевая маска с охлаждающим эффектом для увлажнения кожи. Перед применением взрослому следует проверить возрастные указания на упаковке.",
+          "description": "В коробке 5 детских гидрогелевых масок Collamelt Kids. Маска мягко прилегает к коже, увлажняет и даёт ощущение прохлады.",
           "benefits": [
             "Увлажнение",
             "Ощущение прохлады"
@@ -2671,11 +2671,11 @@
             "Используйте под наблюдением взрослого, по инструкции именно Kids."
           ],
           "precautions": [
-            "Возраст и время выдержки этой версии пока не подтверждены; не используйте режим взрослой маски."
+            "Возраст и время применения проверьте на упаковке Kids. Используйте под присмотром взрослого."
           ]
         },
         "en": {
-          "description": "Collamelt Kids is a cooling, moisturising hydrogel mask for children. An adult should check the age guidance on the pack before use.",
+          "description": "Five Collamelt Kids hydrogel masks in one box. Each mask fits gently against the skin and provides a cool, hydrating feel.",
           "benefits": [
             "Hydration",
             "Cooling feel"
@@ -2685,11 +2685,11 @@
             "Use with adult supervision and the specific Kids instructions."
           ],
           "precautions": [
-            "The age range and exposure time remain unconfirmed; do not use the adult mask schedule."
+            "Check the Kids pack for age guidance and wear time. Use under adult supervision."
           ]
         },
         "tm": {
-          "description": "Collamelt Kids çagalar üçin derini çyglandyrýan we salkynlyk berýän gidrogel maskasydyr. Ulanmazdan öň ulular gaplamada görkezilen ýaş çägini barlamalydyr.",
+          "description": "Gutuda çagalar üçin 5 sany Collamelt Kids gidrogel maskasy bar. Maska derä ýumşak ýapyşyp, ony çyglandyrýar we salkynlyk duýgusyny berýär.",
           "benefits": [
             "Çyglandyrmak",
             "Salkynlyk duýgusy"
@@ -2699,7 +2699,7 @@
             "Ulularyň gözegçiliginde, diňe Kids görkezmesi boýunça ulanyň."
           ],
           "precautions": [
-            "Ýaş çägi we saklama wagty anyklanýar; ulular maskasynyň wagtyny ulanmaň."
+            "Ýaş çägini we ulanyş wagtyny Kids gaplamasyndan barlaň. Ulularyň gözegçiliginde ulanyň."
           ]
         }
       },
@@ -3243,7 +3243,7 @@
       "verification": "verified",
       "locales": {
         "ru": {
-          "description": "Тонер Hyonic Aero Film ложится лёгкой пеной, которая превращается в тонкий увлажняющий слой. Его наносят после очищения и оставляют на коже.",
+          "description": "Hyonic Aero Film — увлажняющий тонер с помпой. Лёгкая пена тает при касании и оставляет на коже тонкий слой влаги. Наносите после умывания и оставляйте на коже. Объём — 100 мл.",
           "benefits": [
             "Увлажнение",
             "Уход за гладкостью кожи"
@@ -3259,7 +3259,7 @@
           ]
         },
         "en": {
-          "description": "Hyonic Aero Film toner dispenses as a light foam that settles into a thin layer of moisture. Apply after cleansing and leave it on the skin.",
+          "description": "Hyonic Aero Film is a 100 ml hydrating toner with a foam pump. The airy foam melts on contact into a fine layer of moisture. Smooth it over cleansed skin and leave it on.",
           "benefits": [
             "Hydration",
             "Skin-smoothing care"
@@ -3275,7 +3275,7 @@
           ]
         },
         "tm": {
-          "description": "Hyonic Aero Film toneri ýeňil köpürjik görnüşinde çykýar we deride ýuka çyglandyryjy gatlak döredýär. Arassalanandan soň çalynýar we ýuwulmaýar.",
+          "description": "Hyonic Aero Film — pompaly gapdaky 100 ml çyglandyryjy toner. Ýeňil köpürjik derä degende eräp, ýuka çygly gatlak emele getirýär. Ýüzüňizi ýuwanyňyzdan soň çalyň we ýuwup aýyrmaň.",
           "benefits": [
             "Çyglandyrmak",
             "Derini tekizleýji ideg"
@@ -3650,39 +3650,45 @@
       "verification": "partial",
       "locales": {
         "ru": {
-          "description": "Набор Experience Kit для знакомства с уходом VEMONTES. Перед покупкой уточните у магазина перечень средств и объём каждого из них, чтобы подобрать подходящий комплект.",
-          "benefits": [],
+          "description": "Набор для знакомства с уходом VEMONTES. Внутри 30 порций двух форматов — 2 по 30 г и 28 по 2 мл. Названия средств указаны на индивидуальных упаковках.",
+          "benefits": [
+            "Два формата в одном наборе",
+            "Удобно знакомиться со средствами по одному"
+          ],
           "steps": [
-            "Проверьте список средств на коробке и вкладыше.",
-            "Если инструкции нет, пришлите магазину фото названий и оборотной стороны упаковки.",
-            "Пользуйтесь каждым средством только по его собственной инструкции."
+            "Сверьте название на выбранной упаковке со вкладышем.",
+            "Следуйте инструкции к каждому средству отдельно."
           ],
           "precautions": [
-            "Не смешивайте содержимое до уточнения состава и порядка применения."
+            "Проверьте состав каждого средства перед применением."
           ]
         },
         "en": {
-          "description": "The Experience Kit introduces VEMONTES skincare. Ask the store for the product list and individual sizes before ordering so you can choose a suitable set.",
-          "benefits": [],
+          "description": "Explore VEMONTES skincare with 30 portions in two sizes. The kit includes two 30 g packs and twenty-eight 2 ml packs. Check each label for the product name.",
+          "benefits": [
+            "Two sizes in one kit",
+            "Try products one at a time"
+          ],
           "steps": [
-            "Check the product list on the box and leaflet.",
-            "If instructions are missing, send the store photos of the names and back labels.",
-            "Use each product only according to its own directions."
+            "Match the name on each pack with the enclosed guide.",
+            "Follow the individual instructions for each product."
           ],
           "precautions": [
-            "Do not mix the contents until the components and sequence are confirmed."
+            "Check the ingredients of each product before use."
           ]
         },
         "tm": {
-          "description": "Experience Kit toplumy VEMONTES deri idegi bilen tanyşdyrýar. Özüňize laýyk toplumy saýlamak üçin sargyt etmezden öň önümleriň sanawyny we her biriniň göwrümini dükandan anyklaň.",
-          "benefits": [],
+          "description": "VEMONTES önümleri bilen tanyşmak üçin toplum. Içinde iki ölçegde 30 gap bar — 2 sany 30 gramlyk we 28 sany 2 millilitrlik. Her önümiň ady öz gabynda görkezilýär.",
+          "benefits": [
+            "Bir toplumda iki ölçeg",
+            "Önümleri birin-birin synap görmek amatly"
+          ],
           "steps": [
-            "Gutudaky we goşmaça kagyzdaky sanawy barlaň.",
-            "Görkezme ýok bolsa atlaryň we yzky etiketkalaryň suratlaryny dükana iberiň.",
-            "Her serişdäni diňe öz görkezmesi boýunça ulanyň."
+            "Gapdaky ady içindäki görkezme bilen deňeşdiriň.",
+            "Her önümi öz görkezmesine laýyklykda ulanyň."
           ],
           "precautions": [
-            "Düzümi we tertibi anyklanýança içindäkileri garyşdyrmaň."
+            "Ulanmazdan öň her önümiň düzümini barlaň."
           ]
         }
       },
@@ -3701,36 +3707,45 @@
       "verification": "partial",
       "locales": {
         "ru": {
-          "description": "Палочки VEMONTES Sanitary Hi-Tech Stick для косметического ухода. Количество в упаковке и совместимость с вашей процедурой можно уточнить у магазина.",
-          "benefits": [],
+          "description": "В упаковке 50 одноразовых гигиенических палочек VEMONTES для косметических процедур. Для каждого применения берите новую палочку.",
+          "benefits": [
+            "Для косметических процедур",
+            "50 одноразовых палочек"
+          ],
           "steps": [
-            "Проверьте назначение и правила обработки на упаковке.",
-            "Если этикетки нет, уточните применение у магазина до использования."
+            "Сверьтесь с инструкцией к вашей процедуре.",
+            "После использования выбросьте палочку."
           ],
           "precautions": [
-            "Материал, стерильность и одноразовость не подтверждены. Не используйте для проколов или повреждения кожи."
+            "Стерильность не подтверждена. Не используйте на повреждённой коже."
           ]
         },
         "en": {
-          "description": "VEMONTES Sanitary Hi-Tech Sticks for cosmetic care. Ask the store about pack size and suitability for your treatment.",
-          "benefits": [],
+          "description": "A pack of 50 single-use VEMONTES hygiene sticks for cosmetic treatments. Use a fresh stick for each application.",
+          "benefits": [
+            "For cosmetic treatments",
+            "50 single-use sticks"
+          ],
           "steps": [
-            "Check the packaging for intended use and handling instructions.",
-            "If the label is missing, ask the store before using it."
+            "Check the directions for your treatment.",
+            "Discard the stick after use."
           ],
           "precautions": [
-            "Material, sterility and single-use status are unconfirmed. Do not use to puncture or damage skin."
+            "Sterility has not been confirmed. Avoid use on broken skin."
           ]
         },
         "tm": {
-          "description": "Kosmetiki ideg üçin VEMONTES Sanitary Hi-Tech Stick taýajyklary. Gapdaky sanyny we amalyňyza laýyklygyny dükandan anyklap bilersiňiz.",
-          "benefits": [],
+          "description": "Kosmetiki amallar üçin bir gezek ulanylýan 50 sany VEMONTES arassaçylyk taýajygy. Her gezek täze taýajyk alyň.",
+          "benefits": [
+            "Kosmetiki amallar üçin",
+            "Bir gezek ulanylýan 50 taýajyk"
+          ],
           "steps": [
-            "Maksadyny we arassalama düzgünini gaplamadan barlaň.",
-            "Etiketka ýok bolsa ulanmazdan öň dükandan soraň."
+            "Amalyň görkezmesini barlaň.",
+            "Ulanylandan soň taýajygy taşlaň."
           ],
           "precautions": [
-            "Materialy, sterilligi we bir gezeklikdigi tassyklanmady. Derini deşmek ýa-da zeperlemek üçin ulanmaň."
+            "Sterilligi tassyklanmady. Zeper ýeten deride ulanmaň."
           ]
         }
       },
@@ -3746,50 +3761,62 @@
       "skinTypes": [],
       "concerns": [],
       "careType": "accessory",
-      "verification": "partial",
+      "verification": "verified",
       "locales": {
         "ru": {
-          "description": "Пэды Liftra Bandage предназначены для локального ухода с тонером. Специалист пропитывает пэд подходящим средством и прикладывает к выбранному участку лица.",
-          "benefits": [],
+          "description": "В коробке 100 сухих пэдов. Смочите пэд своим тонером или эссенцией и приложите к участку лица, которому нужен дополнительный уход. Средство для пропитки приобретается отдельно.",
+          "benefits": [
+            "Локальный уход с тонером",
+            "Можно выбрать средство для пропитки"
+          ],
           "steps": [
-            "Покажите упаковку специалисту перед процедурой.",
-            "Используйте только в совместимом протоколе после уточнения назначения."
+            "Хорошо смочите один пэд тонером или эссенцией.",
+            "Мягко приложите к коже без натяжения. Следуйте инструкции выбранного средства.",
+            "Снимите пэд и лёгкими похлопываниями распределите остатки средства."
           ],
           "precautions": [
-            "Не применяйте как компрессионную или медицинскую повязку без соответствующей инструкции. Время фиксации не подтверждено."
+            "Каждый пэд используют один раз. После использования плотно закройте коробку."
           ]
         },
         "en": {
-          "description": "Liftra Bandage pads are designed for targeted toner treatments. A practitioner moistens a pad with a suitable formula and places it on the chosen area of the face.",
-          "benefits": [],
+          "description": "A box of 100 dry pads to use with your own toner or essence. Soak a pad and place it where your skin needs extra care. Toner and essence are sold separately.",
+          "benefits": [
+            "Targeted toner application",
+            "Use with your choice of toner or essence"
+          ],
           "steps": [
-            "Show the packaging to your practitioner before treatment.",
-            "Use only within a compatible protocol after its purpose is confirmed."
+            "Saturate one pad with toner or essence.",
+            "Smooth gently onto the skin without stretching. Follow the directions for your chosen product.",
+            "Remove the pad and gently pat in the remaining product."
           ],
           "precautions": [
-            "Do not treat it as a compression or medical bandage without relevant instructions. Wear time is unconfirmed."
+            "Use each pad once. Close the box tightly after use."
           ]
         },
         "tm": {
-          "description": "Liftra Bandage diskleri ýüzüň belli ýerlerine toner bilen ideg etmek üçin niýetlenendir. Hünärmen diske degişli serişdäni siňdirip, ýüzüň saýlanan ýerine goýýar.",
-          "benefits": [],
+          "description": "Gutuda 100 sany gury pad bar. Pady öz toneriňiz ýa-da essensiýaňyz bilen çyglandyryp, ýüzüň goşmaça ideg gerek bolan ýerine goýuň. Toner we essensiýa aýratyn satylýar.",
+          "benefits": [
+            "Deriniň aýry-aýry ýerlerine ideg",
+            "Özüňize laýyk toneri ýa-da essensiýany saýlap bilersiňiz"
+          ],
           "steps": [
-            "Proseduradan öň gaplamany hünärmene görkeziň.",
-            "Maksady anyklanandan soň diňe laýyk düzgün boýunça ulanyň."
+            "Bir pady toner ýa-da essensiýa bilen gowy çyglandyryň.",
+            "Pady çekmän, derä ýuwaşlyk bilen goýuň. Saýlan serişdäňiziň görkezmesine eýeriň.",
+            "Pady aýryň we galan serişdäni barmaklaryňyz bilen ýeňil kakyp siňdiriň."
           ],
           "precautions": [
-            "Degişli görkezmesiz basyşly ýa-da lukmançylyk sargysy hökmünde ulanmaň. Saklama wagty tassyklanmady."
+            "Her pady diňe bir gezek ulanyň. Soňra gutyny pugta ýapyň."
           ]
         }
       },
       "sources": [
         {
-          "url": "https://vemontes.com/product/하이신-모델링-팩-1제2제/248/category/125/display/1/",
-          "title": "VEMONTES — HyCCINE Modeling Pack — professional routine"
+          "url": "https://vemontes.com/product/리프트라-밴디지-패드-100pads/294/",
+          "title": "VEMONTES — Liftra Bandage Pad 100 pads"
         },
         {
-          "url": "https://vemontes.com/product/수세미-인스타툰x최대-40-할인-하이신-부스터-앰플-하이신-크림/364/",
-          "title": "VEMONTES — HyCCINE care routine"
+          "url": "https://hayancosmetic.cafe24.com/product/%EB%B2%A0%EB%AA%BD%ED%85%8C%EC%8A%A4-%EB%A6%AC%ED%94%84%ED%8A%B8%EB%9D%BC-%EB%B0%B4%EB%94%94%EC%A7%80-%ED%8C%A8%EB%93%9C-100pads/3168/category/27/display/1/",
+          "title": "Hayan Cosmetic — Liftra Bandage Pad, 100 pads"
         }
       ]
     }

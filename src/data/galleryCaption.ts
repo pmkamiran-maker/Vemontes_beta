@@ -21,6 +21,12 @@ export function galleryCaption(product: Photo, url: string, name: string, langua
   const label = (ru: string, en: string, tm: string) => ({ ru, en, tm })[language];
   const note = photoNote(product, url);
   switch (note) {
+    case "pack":
+      return label("Упаковка из каталога поставщика.", "Packaging from the supplier’s catalogue.", "Üpjün edijiniň katalogyndaky gaplama.");
+    case "generated":
+      return label("Иллюстрация создана с помощью ИИ. Маркировку смотрите на оригинальном фото.",
+        "AI-generated illustration. See the original photo for the product label.",
+        "Şekil emeli aň arkaly döredildi. Bellikleri asyl suratdan barlaň.");
     case "group":
       return label(
         `На фото несколько средств или вариантов упаковки. Вы выбрали «${name}».`,
