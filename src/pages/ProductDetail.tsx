@@ -13,6 +13,7 @@ import ProductCard from "@/components/ProductCard";
 import ProductCareDetails from "@/components/ProductCareDetails";
 import { getCareTypeLabel, getConcernLabel } from "@/data/productCare";
 import ProductGallery from "@/components/ProductGallery";
+import FavoriteButton from "@/components/FavoriteButton";
 import CustomerReviews from "@/components/CustomerReviews";
 
 export default function ProductDetail() {
@@ -75,7 +76,10 @@ function ProductPage({ slug }: { slug?: string }) {
             <ProductGallery product={product} />
             <div className="lg:sticky lg:top-[104px] lg:border-t lg:border-foreground lg:pt-6">
               <p className="mb-5 text-[10px] font-medium uppercase tracking-[0.22em] text-accent">{[(productTypeLabel(product.productType, language) ?? getCategoryLabel(product.category, language)), product.brand].filter(Boolean).join(" · ")}</p>
-              <h1 className="text-balance font-display text-3xl font-medium leading-tight tracking-tight text-foreground md:text-4xl">{getProductName(product, language)}</h1>
+              <div className="vm-item-title">
+                <h1 className="text-balance font-display text-3xl font-medium leading-tight tracking-tight text-foreground md:text-4xl">{getProductName(product, language)}</h1>
+                <FavoriteButton product={product} />
+              </div>
               <div className="mt-7 flex items-center gap-4">
                 <p className="text-lg font-medium text-foreground">{priceLabel(product, language)}</p>
                 {product.originalPrice && <p className="text-sm text-muted-foreground line-through">{money(product.originalPrice)}</p>}

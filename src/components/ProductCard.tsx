@@ -5,12 +5,14 @@ import { getProductAvailability, getProductName, type Product } from "@/data/pro
 import { useLanguage } from "@/i18n";
 import { getConcernLabel } from "@/data/productCare";
 import ProductPhoto from "./ProductPhoto";
+import FavoriteButton from "./FavoriteButton";
 
 export default function ProductCard({ product }: { product: Product; index?: number }) {
   const { language, t } = useLanguage();
 
   const note = photoNote(product, product.image);
   return (
+    <div className="vm-item">
     <Link to={`/product/${product.slug}`} className="group block">
       <div className="relative aspect-square overflow-hidden bg-warm-bg">
         <ProductPhoto
@@ -47,5 +49,7 @@ export default function ProductCard({ product }: { product: Product; index?: num
         </div>
       </div>
     </Link>
+    <FavoriteButton product={product} />
+    </div>
   );
 }

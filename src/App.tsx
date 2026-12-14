@@ -13,6 +13,8 @@ import { LanguageProvider } from "@/i18n";
 import { CatalogProvider } from "@/context/CatalogContext";
 
 const Shop = lazy(() => import("./pages/Shop"));
+const Favorites = lazy(() => import("./pages/Favorites"));
+const BeautyRecommender = lazy(() => import("./components/BeautyRecommender"));
 const StoreBoard = lazy(() => import("./pages/StoreBoard"));
 const About = lazy(() => import("./pages/About"));
 const Contact = lazy(() => import("./pages/Contact"));
@@ -45,6 +47,8 @@ const App = () => (
                 <Route element={<Layout />}>
                   <Route path="/" element={<Index />} />
                   <Route path="/shop" element={<Shop />} />
+                  <Route path="/favorites" element={<Favorites />} />
+                  <Route path="/care" element={<div className="catalog-advisor"><BeautyRecommender /></div>} />
                   <Route path="/promotion" element={<StoreBoard page="promotion" />} />
                   <Route path="/reviews" element={<StoreBoard page="reviews" />} />
                   <Route path="/events" element={<StoreBoard page="events" />} />

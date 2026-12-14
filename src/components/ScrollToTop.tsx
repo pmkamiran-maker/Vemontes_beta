@@ -2,7 +2,8 @@ import { useEffect } from "react";
 import { useLocation } from "react-router-dom";
 
 export default function ScrollToTop() {
-  const { pathname, hash } = useLocation();
+  const { pathname, hash, search } = useLocation();
+  const query = new URLSearchParams(search).get("q");
 
   useEffect(() => {
     if (hash) {
@@ -12,7 +13,7 @@ export default function ScrollToTop() {
       return () => window.clearTimeout(timer);
     }
     window.scrollTo(0, 0);
-  }, [pathname, hash]);
+  }, [pathname, hash, query]);
 
   return null;
 }
