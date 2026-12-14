@@ -3,6 +3,7 @@ import { useEffect, useRef, useState } from "react";
 import { Link } from "react-router-dom";
 import { ChevronLeft, ChevronRight, Pause, Play } from "lucide-react";
 import { useCatalog } from "@/context/CatalogContext";
+import ProductPhoto from "@/components/ProductPhoto";
 import { getProductName, type Product } from "@/data/products";
 import { useLanguage } from "@/i18n";
 import { brandShopUrl, getBrandPhotos, getCatalogBrands } from "@/data/catalogBrands";
@@ -89,7 +90,7 @@ export default function Index() {
   }, [paused]);
   const find = (ids: number[]) => ids.flatMap(id => products.find(p => p.slug.endsWith("-" + id)) ?? []);
   const tile = (p: Product) => <Link key={p.slug} to={"/product/" + p.slug} className="home-tile">
-    <img src={p.image} loading="lazy" decoding="async" fetchPriority="low" alt={getProductName(p, language)}/><strong>{getProductName(p, language)}</strong><span>{priceLabel(p, language)}</span>
+    <ProductPhoto product={p} loading="lazy" decoding="async" fetchPriority="low" alt={getProductName(p, language)}/><strong>{getProductName(p, language)}</strong><span>{priceLabel(p, language)}</span>
   </Link>;
   return <div className="vem-home">
     <Film/>
@@ -98,17 +99,20 @@ export default function Index() {
       <div className="home-promos home-brands" aria-busy={isLoading}>
         {brands.map(brand => {
           const photos = getBrandPhotos(brand.products, brand.key);
-          return <Link className="home-brand" to={brandShopUrl(brand.key)} key={brand.key}>
+          return <div className="home-brand" key={brand.key}>
             <div className="home-brand-banner" data-brand={brand.key}>
-              <span className="home-brand-mark">{brand.name}</span>
+              <Link className="home-brand-mark" to={brandShopUrl(brand.key)}>{brand.name}</Link>
               <div className="home-brand-photos" data-count={photos.length}>
-                {photos.map(product => <img key={product.slug} src={product.image} alt="" loading="lazy" decoding="async" fetchPriority="low"
-                  onError={event => { event.currentTarget.hidden = true; }} />)}
+                {photos.map(product => <Link key={product.slug} to={"/product/" + product.slug}>
+                  <ProductPhoto product={product} alt={getProductName(product, language)} loading="lazy" decoding="async" fetchPriority="low" />
+                </Link>)}
               </div>
             </div>
-            <strong>{brand.name}</strong>
-            <span className="home-brand-count">{brand.count} {textFor(language, "товаров", "products", "önüm")}</span>
-          </Link>;
+            <Link className="block" to={brandShopUrl(brand.key)}>
+              <strong>{brand.name}</strong>
+              <span className="home-brand-count">{brand.count} {textFor(language, "товаров", "products", "önüm")}</span>
+            </Link>
+          </div>;
         })}
       </div>
       {!isLoading && !brands.length && <p>{error ? textFor(language, "Не удалось загрузить бренды.", "Could not load brands.", "Brendleri ýükläp bolmady.") : textFor(language, "Бренды пока не указаны.", "No brands yet.", "Brendler entek görkezilmedi.")}</p>}
@@ -128,6 +132,6 @@ export default function Index() {
       onWheel={() => { lastInteraction.current = Date.now(); }}>
       {find([116,97,94,61,1,95,83,93]).map(tile)}
     </div></section>
-    {lines.map(line => <section className="home-line" key={line.name}><img className="line-banner" src={line.photo} alt={line.name} loading="lazy" decoding="async" fetchPriority="low"/><div className="line-detail"><h2>{line.name}</h2><div className="line-products">{find(line.ids).map(tile)}</div><Link to="/shop">{labels[5]}</Link></div></section>)}
+    {lines.map(line => <section className="home-line" key={line.name}><img className="line-banner" src={line.photo} alt={line.name} loading="lazy" decoding="async" {...{ fetchpriority: "low" }}/><div className="line-detail"><h2>{line.name}</h2><div className="line-products">{find(line.ids).map(tile)}</div><Link to="/shop">{labels[5]}</Link></div></section>)}
   </div>;
 }

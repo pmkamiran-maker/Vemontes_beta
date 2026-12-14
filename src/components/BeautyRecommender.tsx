@@ -7,6 +7,8 @@ import { useCart } from "@/context/CartContext";
 import { useToast } from "@/hooks/use-toast";
 import { useLanguage } from "@/i18n";
 import { useCatalog } from "@/context/CatalogContext";
+import { Link } from "react-router-dom";
+import ProductPhoto from "./ProductPhoto";
 
 const skinTypeOptions = ["dry", "oily", "combination", "normal", "sensitive"] as const;
 
@@ -124,10 +126,14 @@ export default function BeautyRecommender() {
           <div className="grid grid-cols-1 gap-6 md:grid-cols-3">
             {recommendations.map(({ product, reason }, index) => (
               <article key={product.slug} className="flex flex-col border border-border bg-background">
-                <img src={product.image} alt={getProductName(product, language)} className="aspect-square w-full bg-white object-contain" />
+                <Link to={"/product/" + product.slug}>
+                  <ProductPhoto product={product} alt={getProductName(product, language)} className="aspect-square w-full bg-white object-contain" />
+                </Link>
                 <div className="flex flex-1 flex-col p-6">
                   <p className="mb-4 text-[10px] tracking-[0.18em] text-accent">{String(index + 1).padStart(2, "0")}</p>
-                  <h4 className="font-display text-2xl leading-tight text-foreground">{getProductName(product, language)}</h4>
+                  <h4 className="font-display text-2xl leading-tight text-foreground">
+                    <Link className="hover:underline" to={"/product/" + product.slug}>{getProductName(product, language)}</Link>
+                  </h4>
                   <p className="mb-5 mt-3 text-xs font-medium text-foreground">{priceLabel(product, language)}</p>
                   <p className="mb-7 flex-1 text-sm leading-6 text-muted-foreground">{reason}</p>
                   <button type="button" disabled={product.priceNeedsReview || product.badge === "sold-out"} onClick={() => handleAdd(product)} className="w-full border border-primary py-3.5 text-[10px] font-medium uppercase tracking-[0.15em] text-primary transition-colors hover:bg-primary hover:text-primary-foreground">{t("addToCart")}</button>

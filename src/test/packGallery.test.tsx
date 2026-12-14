@@ -34,7 +34,8 @@ describe("Catalogue packaging and gallery provenance", () => {
     expect(gel.care?.concerns).toContain("blemishes");
     expect(gel.care?.concerns).not.toContain("cleansing");
     expect(photoNote(gel, gel.gallery![0])).toBe("group");
-    expect(photoNote(byId(123), byId(123).gallery![0])).toBe("generated");
+    expect(photoNote(byId(123), byId(123).gallery![0])).toBe("archive");
+    expect(photoNote(byId(123), byId(123).gallery![1])).toBe("generated");
     expect(byId(123).image).toBe("/media/catalog-gallery/123.jpg");
     expect(byId(117).descriptionRu).toContain("PA++++");
   });
@@ -54,7 +55,7 @@ describe("Catalogue packaging and gallery provenance", () => {
       fireEvent.keyDown(document, {key:"Escape"});
       expect(screen.queryByRole("dialog")).toBeNull();
       const uv = byId(123);
-      expect(galleryCaption(uv, uv.gallery![0], getProductName(uv, lang), lang)).toMatch(/ИИ|AI-generated|emeli aň/);
+      expect(galleryCaption(uv, uv.gallery![1], getProductName(uv, lang), lang)).toMatch(/ИИ|AI-generated|emeli aň/);
     });
   }
 });

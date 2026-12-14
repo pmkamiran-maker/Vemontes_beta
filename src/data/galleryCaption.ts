@@ -21,6 +21,10 @@ export function galleryCaption(product: Photo, url: string, name: string, langua
   const label = (ru: string, en: string, tm: string) => ({ ru, en, tm })[language];
   const note = photoNote(product, url);
   switch (note) {
+    case "archive":
+      return label("Упаковка из архивного каталога HUBISLAB. Оформление может отличаться.",
+        "Packaging from the HUBISLAB archive. The current design may differ.",
+        "HUBISLAB-yň arhiw katalogyndaky gaplama. Häzirki görnüşi tapawutlanyp biler.");
     case "pack":
       return label("Упаковка из каталога поставщика.", "Packaging from the supplier’s catalogue.", "Üpjün edijiniň katalogyndaky gaplama.");
     case "generated":

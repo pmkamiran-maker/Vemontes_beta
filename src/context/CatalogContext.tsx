@@ -106,14 +106,20 @@ export function CatalogProvider({ children }: { children: ReactNode }) {
 
   const reload = async () => {
     setIsLoading(true);
-    const { data, error: requestError } = await supabase.from("catalog_products").select("*").order("sort_order");
-    if (requestError) {
-      setError(requestError.message);
-    } else {
-      setError("");
+    setError("");
+    const controller = new AbortController();
+    const timeout = window.setTimeout(() => controller.abort(), 20000);
+    try {
+      const { data, error: requestError } = await supabase.from("catalog_products")
+        .select("*").order("sort_order").abortSignal(controller.signal);
+      if (requestError) throw new Error(requestError.message);
       setProducts(((data ?? []) as CatalogRow[]).map(mapRow));
+    } catch (cause) {
+      setError((cause instanceof Error && cause.message) || "Catalog unavailable");
+    } finally {
+      window.clearTimeout(timeout);
+      setIsLoading(false);
     }
-    setIsLoading(false);
   };
 
   useEffect(() => { void reload(); }, []);

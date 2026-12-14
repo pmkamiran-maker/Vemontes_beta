@@ -8,22 +8,7 @@ import { AuthProvider } from "@/context/AuthContext";
 import { CartProvider } from "@/context/CartContext";
 import Layout from "@/components/Layout";
 import Index from "./pages/Index";
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+import ProductDetail from "./pages/ProductDetail";
 import { LanguageProvider } from "@/i18n";
 import { CatalogProvider } from "@/context/CatalogContext";
 
@@ -34,7 +19,6 @@ const Contact = lazy(() => import("./pages/Contact"));
 const Checkout = lazy(() => import("./pages/Checkout"));
 const Orders = lazy(() => import("./pages/Orders"));
 const Cart = lazy(() => import("./pages/Cart"));
-const ProductDetail = lazy(() => import("./pages/ProductDetail"));
 const CoreCollection = lazy(() => import("./pages/CoreCollection"));
 const SetsAndPairs = lazy(() => import("./pages/SetsAndPairs"));
 const AuthPage = lazy(() => import("./pages/AuthPage"));

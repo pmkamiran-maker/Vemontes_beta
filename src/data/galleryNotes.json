@@ -15,16 +15,20 @@
     "/media/catalog-202612/paba-03.webp": "group"
   },
   "imported-ampula-post-rays-chamomile-complex-70-50-ml-7": {
-    "/media/catalog-202612/cc7a-03.webp": "group"
+    "/media/catalog-202612/cc7a-03.webp": "group",
+    "/media/catalog-202612/series-ampoules-50.webp": "group"
   },
   "imported-moisture-max-hyaluron-complex-65-ampula-50-ml-8": {
-    "/media/catalog-202612/cc7a-03.webp": "group"
+    "/media/catalog-202612/cc7a-03.webp": "group",
+    "/media/catalog-202612/series-ampoules-50.webp": "group"
   },
   "imported-a-c-clearing-tea-tree-complex-60-ampula-50-ml-9": {
-    "/media/catalog-202612/cc7a-03.webp": "group"
+    "/media/catalog-202612/cc7a-03.webp": "group",
+    "/media/catalog-202612/series-ampoules-50.webp": "group"
   },
   "imported-derma-max-vitamin-c-complex-50-ampula-50-ml-10": {
-    "/media/catalog-202612/cc7a-03.webp": "group"
+    "/media/catalog-202612/cc7a-03.webp": "group",
+    "/media/catalog-202612/series-ampoules-50.webp": "group"
   },
   "imported-peptidnaya-ampula-premium-active-mineexo-50-ml-11": {
     "/media/catalog-202612/cc7a-03.webp": "group"
@@ -55,7 +59,8 @@
     "/media/catalog-202612/cc7a-03.webp": "group"
   },
   "imported-osvezhayuschiy-ochischayuschiy-gel-pure-balance-200-ml-18": {
-    "/media/catalog-202612/rcg-03.webp": "group"
+    "/media/catalog-202612/rcg-03.webp": "group",
+    "/media/catalog-202612/series-pure-balance.webp": "group"
   },
   "imported-ochischayuschiy-gel-dlya-ochischeniya-konditsionera-15-ml-19": {
     "/media/catalog-gallery/019.jpg": "illustration",
@@ -63,11 +68,13 @@
   },
   "imported-osvezhayuschiy-ochischayuschiy-gel-pure-balance-1000-ml-20": {
     "/media/catalog-202612/rcg-01.webp": "family",
-    "/media/catalog-202612/rcg-03.webp": "group"
+    "/media/catalog-202612/rcg-03.webp": "group",
+    "/media/catalog-202612/series-pure-balance.webp": "group"
   },
   "imported-ochischayuschiy-ochischayuschiy-gel-a-c-clearing-500-ml-21": {
     "/media/catalog-202612/pcg-03.webp": "group",
-    "/media/catalog-202612/pcg-01.webp": "group"
+    "/media/catalog-202612/pcg-01.webp": "group",
+    "/media/catalog-202612/ac-05-group.webp": "group"
   },
   "imported-flyuid-s-70-kompleksom-romashki-post-rays-2-ml-22": {
     "/media/catalog-gallery/022.jpg": "illustration",
@@ -116,73 +123,92 @@
     "/media/catalog-202612/rcg-03.webp": "group"
   },
   "imported-chistoe-osvezhayuschee-ochischayuschee-moloko-balansa-200ml-37": {
-    "/media/catalog-202612/rcg-03.webp": "group"
+    "/media/catalog-202612/rcg-03.webp": "group",
+    "/media/catalog-202612/series-pure-balance.webp": "group"
   },
   "imported-ochischayuschaya-pena-moisture-max-150-ml-38": {
-    "/media/catalog-202612/mmhm-03.webp": "group"
+    "/media/catalog-202612/mmhm-03.webp": "group",
+    "/media/catalog-202612/series-moisture-max.webp": "group"
   },
   "imported-vlaga-maks-aqua-mist-120-ml-39": {
-    "/media/catalog-202612/mmhm-03.webp": "group"
+    "/media/catalog-202612/mmhm-03.webp": "group",
+    "/media/catalog-202612/series-moisture-max.webp": "group"
   },
   "imported-moisture-max-hydro-moisturizer-120-ml-40": {
-    "/media/catalog-202612/mmhm-03.webp": "group"
+    "/media/catalog-202612/mmhm-03.webp": "group",
+    "/media/catalog-202612/series-moisture-max.webp": "group"
   },
   "imported-uvlazhnyayuschiy-gidro-uvlazhnitel-moisture-max-120-ml-41": {
-    "/media/catalog-202612/mmhm-03.webp": "group"
+    "/media/catalog-202612/mmhm-03.webp": "group",
+    "/media/catalog-202612/series-moisture-max.webp": "group"
   },
   "imported-reshenie-dlya-aktivnogo-kontrolya-ac-clearing-120-ml-42": {
-    "/media/catalog-202612/acs-02.webp": "group"
+    "/media/catalog-202612/acs-02.webp": "group",
+    "/media/catalog-202612/ac-05-group.webp": "group"
   },
   "imported-klinika-derma-max-brightening-50-g-43": {
-    "/media/catalog-202612/dmbc2-03.webp": "group"
+    "/media/catalog-202612/dmbc2-03.webp": "group",
+    "/media/catalog-202612/series-derma-max.webp": "group"
   },
   "imported-uvlazhnyayuschaya-zhidkost-dlya-biokletok-2-ml-12e-44": {
-    "/media/catalog-202612/bcmf-03.webp": "group"
+    "/media/catalog-202612/bcmf-03.webp": "group",
+    "/media/catalog-202612/series-bio-cell.webp": "group"
   },
   "imported-zhidkost-dlya-ochistki-biokletok-2-ml-12e-45": {
-    "/media/catalog-202612/bcmf-03.webp": "group"
+    "/media/catalog-202612/bcmf-03.webp": "group",
+    "/media/catalog-202612/series-bio-cell.webp": "group"
   },
   "imported-zhidkost-dlya-osvetleniya-biokletok-2-ml-12e-46": {
-    "/media/catalog-202612/bcmf-03.webp": "group"
+    "/media/catalog-202612/bcmf-03.webp": "group",
+    "/media/catalog-202612/series-bio-cell.webp": "group"
   },
   "imported-biokletochnaya-peptidnaya-zhidkost-2ml-12ea-47": {
-    "/media/catalog-202612/bcmf-03.webp": "group"
+    "/media/catalog-202612/bcmf-03.webp": "group",
+    "/media/catalog-202612/series-bio-cell.webp": "group"
   },
   "imported-uspokaivayuschiy-balzam-herb-8-50-g-48": {
     "/media/catalog-202612/prbbsp-03.webp": "group"
   },
   "imported-chistyaschee-moloko-pure-balance-refreshing-1000-ml-49": {
     "/media/catalog-202612/rcm-01.webp": "family",
-    "/media/catalog-202612/rcg-03.webp": "group"
+    "/media/catalog-202612/rcg-03.webp": "group",
+    "/media/catalog-202612/series-pure-balance.webp": "group"
   },
   "imported-posle-rays-chamomy-calming-gel-500-ml-50": {
     "/media/catalog-202612/csg-01.webp": "group",
     "/media/catalog-202612/csg-02.webp": "group",
-    "/media/catalog-202612/drks-03.webp": "group"
+    "/media/catalog-202612/drks-03.webp": "group",
+    "/media/catalog-202612/series-post-rays.webp": "group"
   },
   "imported-rastvor-derma-regener-k-posle-rays-1000-ml-51": {
     "/media/catalog-202612/drks-01.webp": "group",
-    "/media/catalog-202612/drks-03.webp": "group"
+    "/media/catalog-202612/drks-03.webp": "group",
+    "/media/catalog-202612/series-post-rays.webp": "group"
   },
   "imported-reshenie-dlya-aktivnogo-kontrolya-ac-clearing-500-ml-52": {
     "/media/catalog-202612/pcg-03.webp": "group",
-    "/media/catalog-202612/acs-02.webp": "group"
+    "/media/catalog-202612/acs-02.webp": "group",
+    "/media/catalog-202612/ac-05-group.webp": "group"
   },
   "imported-dr-lacto-peel-alpha-50-ml-53": {
     "/media/catalog-202612/dlpa-01.webp": "group",
-    "/media/catalog-202612/dlpa-03.webp": "group"
+    "/media/catalog-202612/dlpa-03.webp": "group",
+    "/media/catalog-202612/series-lacto-peel.webp": "group"
   },
   "imported-dr-lacto-peel-beta-50-ml-54": {
     "/media/catalog-202612/dlpb-01.webp": "group",
-    "/media/catalog-202612/dlpa-03.webp": "group"
+    "/media/catalog-202612/dlpa-03.webp": "group",
+    "/media/catalog-202612/series-lacto-peel.webp": "group"
   },
   "imported-neytralizator-ph-dr-lacto-peel-200-ml-55": {
     "/media/catalog-202612/dlpn-01.webp": "group",
     "/media/catalog-202612/dlpn-02.webp": "group",
-    "/media/catalog-202612/dlpa-03.webp": "group"
+    "/media/catalog-202612/dlpa-03.webp": "group",
+    "/media/catalog-202612/series-lacto-peel.webp": "group"
   },
   "imported-e-epiderma-a-c-control-control-modeling-mask-1-kg-56": {
-    "/media/catalog-202612/eacmm-03.webp": "group"
+    "/media/catalog-202612/eacmm-03.webp": "group",
+    "/media/catalog-202612/series-epiderma.webp": "group"
   },
   "imported-regeneriruyuschiy-rastvor-k-post-rays-derma-2-ml-57": {
     "https://asauigcrqgwixrjaebqc.supabase.co/storage/v1/object/public/catalog-media/b49a15f6bba3173bb59d7c552634a244f943730a724ede42c3387cd2ed5e8fed.webp": "sample",
@@ -214,19 +240,23 @@
     "/media/catalog-202612/d1-0.webp": "sample"
   },
   "imported-vlaga-maks-gidro-krem-40-g-67": {
-    "/media/catalog-202612/mmhm-03.webp": "group"
+    "/media/catalog-202612/mmhm-03.webp": "group",
+    "/media/catalog-202612/series-moisture-max.webp": "group"
   },
   "imported-uvlazhnyayuschiy-krem-a-c-clearing-active-control-120-ml-68": {
     "/media/catalog-202612/acm-01.webp": "group",
-    "/media/catalog-202612/acs-02.webp": "group"
+    "/media/catalog-202612/acs-02.webp": "group",
+    "/media/catalog-202612/ac-05-group.webp": "group"
   },
   "imported-krem-dlya-aktivnogo-kontrolya-a-c-clearing-40-g-69": {
     "/media/catalog-202612/acc-01.webp": "group",
-    "/media/catalog-202612/acs-02.webp": "group"
+    "/media/catalog-202612/acs-02.webp": "group",
+    "/media/catalog-202612/ac-05-group.webp": "group"
   },
   "imported-krem-derma-max-brilliance-40-g-70": {
     "/media/catalog-202612/dmbc-02.webp": "group",
-    "/media/catalog-202612/dmbc2-03.webp": "group"
+    "/media/catalog-202612/dmbc2-03.webp": "group",
+    "/media/catalog-202612/series-derma-max.webp": "group"
   },
   "imported-premialnyy-krem-dlya-glaz-i-litsa-active-eternal-40-g-71": {
     "/media/catalog-202612/paeefc-02.webp": "group",
@@ -235,29 +265,35 @@
   "imported-uvlazhnyayuschiy-krem-derma-regener-post-rays-500-ml-72": {
     "/media/catalog-202612/drm-01.webp": "group",
     "/media/catalog-202612/drm-02.webp": "group",
-    "/media/catalog-202612/drks-03.webp": "group"
+    "/media/catalog-202612/drks-03.webp": "group",
+    "/media/catalog-202612/series-post-rays.webp": "group"
   },
   "imported-krem-derma-regener-k-cream-post-rays-500-ml-73": {
     "/media/catalog-202612/drkc-01.webp": "group",
     "/media/catalog-202612/drkc-02.webp": "group",
-    "/media/catalog-202612/drks-03.webp": "group"
+    "/media/catalog-202612/drks-03.webp": "group",
+    "/media/catalog-202612/series-post-rays.webp": "group"
   },
   "imported-krem-derma-regener-cell-post-rays-500-ml-74": {
     "/media/catalog-202612/drcc-01.webp": "group",
     "/media/catalog-202612/drcc-02.webp": "group",
-    "/media/catalog-202612/drks-03.webp": "group"
+    "/media/catalog-202612/drks-03.webp": "group",
+    "/media/catalog-202612/series-post-rays.webp": "group"
   },
   "imported-uvlazhnyayuschiy-krem-a-c-clearing-active-control-300-ml-75": {
     "/media/catalog-202612/acm-01.webp": "group",
-    "/media/catalog-202612/pcg-03.webp": "group"
+    "/media/catalog-202612/pcg-03.webp": "group",
+    "/media/catalog-202612/ac-05-group.webp": "group"
   },
   "imported-krem-dlya-aktivnogo-kontrolya-a-c-clearing-300-ml-76": {
     "/media/catalog-202612/acc-01.webp": "group",
-    "/media/catalog-202612/pcg-03.webp": "group"
+    "/media/catalog-202612/pcg-03.webp": "group",
+    "/media/catalog-202612/ac-05-group.webp": "group"
   },
   "imported-krem-derma-max-brilliance-300-g-77": {
     "/media/catalog-202612/dmbc-02.webp": "group",
-    "/media/catalog-202612/dmbc2-03.webp": "group"
+    "/media/catalog-202612/dmbc2-03.webp": "group",
+    "/media/catalog-202612/series-derma-max.webp": "group"
   },
   "imported-premialnyy-krem-dlya-glaz-i-litsa-active-eternal-300-g-78": {
     "/media/catalog-202612/paeefc-02.webp": "group",
@@ -334,13 +370,16 @@
   },
   "imported-posle-luchey-derma-regener-k-rastvor-120-ml-102": {
     "/media/catalog-202612/drks-01.webp": "group",
-    "/media/catalog-202612/drks-03.webp": "group"
+    "/media/catalog-202612/drks-03.webp": "group",
+    "/media/catalog-202612/series-post-rays.webp": "group"
   },
   "imported-maska-dlya-modelirovaniya-ohlazhdeniya-epidermy-e-1-kg-103": {
-    "/media/catalog-202612/eacmm-03.webp": "group"
+    "/media/catalog-202612/eacmm-03.webp": "group",
+    "/media/catalog-202612/series-epiderma.webp": "group"
   },
   "imported-maska-dlya-modelirovaniya-osvetleniya-epidermy-e-1-kg-104": {
-    "/media/catalog-202612/eacmm-03.webp": "group"
+    "/media/catalog-202612/eacmm-03.webp": "group",
+    "/media/catalog-202612/series-epiderma.webp": "group"
   },
   "imported-uvlazhnenie-s-uspokaivayuschey-maskoy-230-ml-105": {
     "/media/catalog-202612/mmsm-03.webp": "group"
@@ -372,7 +411,8 @@
     "/media/catalog-202612/z0-1.webp": "group"
   },
   "imported-chistyy-balans-ferment-papayi-piling-70-g-115": {
-    "/media/catalog-202612/rcg-03.webp": "group"
+    "/media/catalog-202612/rcg-03.webp": "group",
+    "/media/catalog-202612/series-pure-balance.webp": "group"
   },
   "imported-dermaton-uv-sun-shield-118": {
     "/media/catalog-202612/s34-0.webp": "family",
@@ -380,17 +420,20 @@
   },
   "imported-uvlazhnyayuschiy-krem-posle-oblucheniya-derma-regener-120-ml-119": {
     "/media/catalog-202612/drm-01.webp": "group",
-    "/media/catalog-202612/drks-03.webp": "group"
+    "/media/catalog-202612/drks-03.webp": "group",
+    "/media/catalog-202612/series-post-rays.webp": "group"
   },
   "imported-posle-luchey-derma-regener-k-krem-40-g-120": {
     "/media/catalog-202612/drkc-01.webp": "group",
     "/media/catalog-202612/drkc-02.webp": "group",
-    "/media/catalog-202612/drks-03.webp": "group"
+    "/media/catalog-202612/drks-03.webp": "group",
+    "/media/catalog-202612/series-post-rays.webp": "group"
   },
   "imported-posle-luchey-derma-regener-kletochnyy-krem-40-g-121": {
     "/media/catalog-202612/drcc-01.webp": "group",
     "/media/catalog-202612/drcc-02.webp": "group",
-    "/media/catalog-202612/drks-03.webp": "group"
+    "/media/catalog-202612/drks-03.webp": "group",
+    "/media/catalog-202612/series-post-rays.webp": "group"
   },
   "imported-idealnyy-solntsezaschitnyy-krem-post-rays-derma-50-g-122": {
     "/media/catalog-202612/prupsbsp-02.webp": "group",
@@ -403,11 +446,13 @@
   },
   "imported-syvorotka-derma-max-brilliance-50-ml-126": {
     "/media/catalog-202612/dmbs-02.webp": "group",
-    "/media/catalog-202612/dmbs-03.webp": "group"
+    "/media/catalog-202612/dmbs-03.webp": "group",
+    "/media/catalog-202612/series-derma-max.webp": "group"
   },
   "imported-syvorotka-derma-max-brilliance-300-ml-127": {
     "/media/catalog-202612/dmbs-03.webp": "group",
-    "/media/catalog-202612/dmbs-02.webp": "group"
+    "/media/catalog-202612/dmbs-02.webp": "group",
+    "/media/catalog-202612/series-derma-max.webp": "group"
   },
   "imported-normalizing-pad-128": {
     "/media/catalog-202612/s17-2.webp": "pad"
@@ -435,7 +480,8 @@
     "/media/catalog-202612/pack-117.webp": "pack"
   },
   "imported-solntsezaschitnyy-krem-post-rays-uv-protect-50-g-123": {
-    "/media/catalog-202612/post-rays-uv-50g-still.webp": "generated"
+    "/media/catalog-202612/post-rays-uv-50g-still.webp": "generated",
+    "/media/catalog-202612/post-rays-uv-archive.webp": "archive"
   },
   "imported-hyonic-aero-film-131": {
     "/media/catalog-202612/pack-131.webp": "pack"

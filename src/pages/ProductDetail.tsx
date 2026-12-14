@@ -1,7 +1,7 @@
 import { money, priceLabel, textFor } from "@/lib/commerce";
 import { productTypeLabel } from "@/data/productTypes";
 import { useState } from "react";
-import { Link, Navigate, useParams } from "react-router-dom";
+import { Link, useParams } from "react-router-dom";
 import { ArrowLeft, ArrowRight, Plus } from "lucide-react";
 import { getCategoryLabel, getProductDescription, getProductName, getProductAvailability } from "@/data/products";
 import { useLanguage } from "@/i18n";
@@ -17,15 +17,34 @@ import CustomerReviews from "@/components/CustomerReviews";
 
 export default function ProductDetail() {
   const { slug } = useParams<{ slug: string }>();
-  const { products, isLoading } = useCatalog();
+  return <ProductPage key={slug} slug={slug} />;
+}
+
+function ProductPage({ slug }: { slug?: string }) {
+  const { products, isLoading, error, reload } = useCatalog();
   const product = products.find(candidate => candidate.slug === slug);
   const { addItem } = useCart();
   const { toast } = useToast();
   const { language, t } = useLanguage();
   const [quantity, setQuantity] = useState(1);
 
-  if (isLoading && !product) return <main aria-busy="true" className="min-h-screen" />;
-  if (!product) return <Navigate to="/shop" replace />;
+  if (!product) {
+    const failed = Boolean(error) || products.length === 0;
+    const message = isLoading
+      ? textFor(language, "Загружаем товар…", "Loading product…", "Önüm ýüklenýär…")
+      : failed
+        ? textFor(language, "Не удалось загрузить товар", "Couldn’t load this product", "Önümi ýükläp bolmady")
+        : textFor(language, "Товар не найден", "Product not found", "Önüm tapylmady");
+    return <section className="mx-auto max-w-xl px-6 py-24 text-center" aria-busy={isLoading}>
+      <h1 role="status" className="font-display text-3xl">{message}</h1>
+      {!isLoading && <div className="mt-8 flex flex-wrap items-center justify-center gap-6">
+        {failed && <button type="button" onClick={() => void reload()} className="bg-primary px-6 py-3 text-primary-foreground">
+          {textFor(language, "Попробовать снова", "Try again", "Täzeden synanyş")}
+        </button>}
+        <Link to="/shop" className="underline underline-offset-4">{t("shop")}</Link>
+      </div>}
+    </section>;
+  }
 
   const related = products.filter(candidate => candidate.slug !== product.slug && candidate.badge !== "sold-out" && candidate.care?.careType !== "professional")
     .sort((a, b) => {
