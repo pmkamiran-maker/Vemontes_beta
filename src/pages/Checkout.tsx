@@ -5,6 +5,7 @@ import { useAuth } from "@/context/AuthContext";
 import { useCart } from "@/context/CartContext";
 import { useCatalog } from "@/context/CatalogContext";
 import { useLanguage } from "@/i18n";
+import { confirmedPhone } from "@/lib/phoneAuth";
 import { getProductName } from "@/data/products";
 import { supabase } from "@/integrations/supabase/client";
 import { money, priceLabel, reconcileCart, textFor, validCustomer, validPhone, type Customer, type OrderReceipt } from "@/lib/commerce";
@@ -21,7 +22,9 @@ export default function Checkout() {
   const [error, setError] = useState("");
   const [receipt, setReceipt] = useState<OrderReceipt | null>(null);
   const request = useRef<{ key: string; fingerprint: string } | null>(null);
-  useEffect(() => { if (user?.email) setCustomer(c => ({ ...c, email: c.email || user.email || "" })); }, [user?.email]);
+  useEffect(() => {
+    if (user) setCustomer(c => ({ ...c, email: c.email || user.email || "", phone: c.phone || confirmedPhone(user) }));
+  }, [user]);
   const lines = reconcileCart(items, products);
   const invalid = lines.some(line => line.unavailable);
   const subtotal = lines.reduce((sum, line) => sum + Math.round((line.product?.price ?? 0) * 100) * line.quantity, 0) / 100;

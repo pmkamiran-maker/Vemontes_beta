@@ -8,3 +8,7 @@ enable_confirmations = false
 [functions.order-email-worker]
 # Worker authenticates a dedicated server-only random secret before accessing the queue.
 verify_jwt = false
+
+[functions.vemontes-sms]
+# Signed Supabase Auth Send SMS hook. Standard Webhooks verification in handler.ts.
+verify_jwt = false

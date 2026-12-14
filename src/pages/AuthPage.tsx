@@ -2,6 +2,8 @@ import { useEffect, useState, type FormEvent } from "react";
 import { ArrowRight, Check } from "lucide-react";
 import { Link, Navigate, useLocation, useNavigate } from "react-router-dom";
 import SocialSignInButtons from "@/components/SocialSignInButtons";
+import PhoneAuthForm from "@/components/PhoneAuthForm";
+import { smsAvailable } from "@/lib/phoneAuth";
 import { Checkbox } from "@/components/ui/checkbox";
 import { useAuth } from "@/context/AuthContext";
 import { supabase } from "@/integrations/supabase/client";
@@ -23,12 +25,28 @@ export default function AuthPage({ mode }: { mode: AuthMode }) {
   const [error, setError] = useState("");
   const [complete, setComplete] = useState(false);
   const [notice, setNotice] = useState("");
+  const [hasSms, setHasSms] = useState(false);
+  const [byPhone, setByPhone] = useState(false);
+  const [retryAt, setRetryAt] = useState(0);
   const returnPath = sanitizeReturnPath((location.state as { from?: string; message?: string } | null)?.from);
 
   useEffect(() => {
     const message = (location.state as { message?: string } | null)?.message;
     if (message) setNotice(message);
   }, [location.state]);
+
+  useEffect(() => {
+    setByPhone(false);
+    setHasSms(false);
+    if (mode === "forgot" || user) return;
+    const controller = new AbortController();
+    const timeout = window.setTimeout(() => controller.abort(), 6000);
+    void smsAvailable(controller.signal).then(available => {
+      window.clearTimeout(timeout);
+      if (!controller.signal.aborted) setHasSms(available);
+    });
+    return () => { controller.abort(); window.clearTimeout(timeout); };
+  }, [mode, user]);
 
   if (!isLoading && user && mode !== "forgot") return <Navigate to={returnPath} replace />;
 
@@ -111,13 +129,29 @@ export default function AuthPage({ mode }: { mode: AuthMode }) {
               <h1 className="mt-5 font-display text-3xl leading-[0.92] tracking-[-0.04em] md:text-5xl">{copy.title}</h1>
               <p className="mt-6 text-sm leading-7 text-muted-foreground">{copy.intro}</p>
 
-              {mode !== "forgot" && import.meta.env.VITE_AUTH_MODE !== "email" && (
+              {mode !== "forgot" && hasSms && (
+                <div className="mb-7 mt-6 flex rounded-full bg-secondary p-1 text-sm">
+                  {[false, true].map(sms => (
+                    <button key={String(sms)} type="button" aria-pressed={byPhone === sms} disabled={isSubmitting}
+                      className={"min-h-10 flex-1 rounded-full transition-colors " + (byPhone === sms ? "bg-background text-foreground shadow-sm" : "text-muted-foreground")}
+                      onClick={() => { setByPhone(sms); setError(""); }}>
+                      {sms ? tr("По SMS", "By SMS", "SMS bilen") : t("email")}
+                    </button>
+                  ))}
+                </div>
+              )}
+
+              {mode !== "forgot" && !byPhone && import.meta.env.VITE_AUTH_MODE !== "email" && (
                 <div className="mt-9">
                   <SocialSignInButtons returnPath={returnPath} />
                   <div className="my-7 flex items-center gap-4"><span className="h-px flex-1 bg-border" /><span className="text-[10px] uppercase tracking-[0.15em] text-muted-foreground">ýa-da e-poçta bilen</span><span className="h-px flex-1 bg-border" /></div>
                 </div>
               )}
 
+              {mode !== "forgot" && byPhone && hasSms ? (
+                <PhoneAuthForm key={mode} mode={mode} labelClass={labelClass} inputClass={inputClass}
+                  busy={isSubmitting} setBusy={setIsSubmitting} retryAt={retryAt} setRetryAt={setRetryAt} />
+              ) : (
               <form onSubmit={handleSubmit} className={mode === "forgot" ? "mt-9 space-y-6" : "space-y-6"} noValidate>
                 {mode === "register" && (
                   <div><label htmlFor="fullName" className={labelClass}>{t("name")}</label><input id="fullName" name="name" autoComplete="name" maxLength={80} value={fullName} onChange={event => setFullName(event.target.value)} className={inputClass} placeholder={t("name")} /></div>
@@ -140,6 +174,7 @@ export default function AuthPage({ mode }: { mode: AuthMode }) {
                 {error && <p role="alert" className="border-l-2 border-destructive pl-4 text-sm leading-6 text-destructive">{error}</p>}
                 <button type="submit" disabled={isSubmitting} className="inline-flex h-12 w-full items-center justify-center gap-3 bg-primary px-7 text-[10px] font-medium uppercase tracking-[0.16em] text-primary-foreground transition-opacity hover:opacity-85 disabled:cursor-not-allowed disabled:opacity-50">{isSubmitting ? t("wait") : copy.submit}<ArrowRight className="h-4 w-4" /></button>
               </form>
+              )}
 
               <p className="mt-8 text-center text-xs leading-6 text-muted-foreground">
                 {mode === "login" ? <>{t("noAccount")} <Link to="/register" state={{ from: returnPath }} className="text-foreground underline underline-offset-4">{t("registerLink")}</Link></> : mode === "register" ? <>{t("haveAccount")} <Link to="/login" state={{ from: returnPath }} className="text-foreground underline underline-offset-4">{t("loginLink")}</Link></> : <>{t("forgotRemembered")} <Link to="/login" className="text-foreground underline underline-offset-4">{t("backToLogin")}</Link></>}

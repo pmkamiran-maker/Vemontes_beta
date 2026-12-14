@@ -6,6 +6,8 @@ import { Switch } from "@/components/ui/switch";
 import { useAuth } from "@/context/AuthContext";
 import { supabase } from "@/integrations/supabase/client";
 import { useLanguage } from "@/i18n";
+import { confirmedPhone } from "@/lib/phoneAuth";
+import { textFor } from "@/lib/commerce";
 
 const skinTypes = [
   { value: "dry", label: "dry" as const },
@@ -61,6 +63,7 @@ export default function Account() {
 
   if (isLoading) return <div className="flex min-h-[60vh] items-center justify-center text-sm text-muted-foreground">{t("accountLoading")}</div>;
   if (!user) return <Navigate to="/login" replace state={{ from: location.pathname }} />;
+  const contact = user.email || confirmedPhone(user);
 
   const handleSave = async (event: FormEvent) => {
     event.preventDefault();
@@ -94,7 +97,7 @@ export default function Account() {
       <div className="mx-auto max-w-[1200px]">
         <p className="text-[10px] font-medium uppercase tracking-[0.24em] text-accent">{t("accountCommunity")}</p>
         <div className="mt-5 flex flex-col justify-between gap-7 border-b border-border pb-10 md:flex-row md:items-end">
-          <div><h1 className="font-display text-3xl leading-tight tracking-[-0.04em] md:text-5xl">{t("accountTitle")}</h1><p className="mt-6 text-sm text-muted-foreground">{user.email}</p></div>
+          <div><h1 className="font-display text-3xl leading-tight tracking-[-0.04em] md:text-5xl">{t("accountTitle")}</h1><p className="mt-6 text-sm text-muted-foreground">{contact}</p></div>
           <button type="button" onClick={() => void handleSignOut()} className="inline-flex w-fit items-center gap-3 border-b border-foreground pb-1 text-[10px] font-medium uppercase tracking-[0.15em]"><LogOut className="h-4 w-4" /> {t("logout")}</button>
         </div>
 
@@ -104,7 +107,7 @@ export default function Account() {
             {isProfileLoading ? <p className="mt-10 text-sm text-muted-foreground">{t("settingsLoading")}</p> : (
               <div className="mt-9 space-y-8">
                 <div><label htmlFor="profileName" className="mb-2 block text-[10px] uppercase tracking-[0.15em]">{t("name")}</label><input id="profileName" autoComplete="name" maxLength={80} value={fullName} onChange={event => setFullName(event.target.value)} className="h-12 w-full border-0 border-b border-border bg-transparent px-0 py-3 text-sm outline-none focus:border-accent focus:ring-0" /></div>
-                <div><p className="mb-2 text-[10px] uppercase tracking-[0.15em] text-muted-foreground">{t("email")}</p><p className="border-b border-border py-3 text-sm">{user.email}</p></div>
+                <div><p className="mb-2 text-[10px] uppercase tracking-[0.15em] text-muted-foreground">{user.email ? t("email") : textFor(language, "Телефон", "Phone", "Telefon")}</p><p className="border-b border-border py-3 text-sm">{contact}</p></div>
                 <div>
                   <label htmlFor="skinType" className="mb-2 block text-[10px] uppercase tracking-[0.15em]">{t("skinTypeLabel")}</label>
                   <select id="skinType" value={skinType} onChange={event => setSkinType(event.target.value)} className="h-12 w-full border-0 border-b border-border bg-transparent px-0 py-3 text-sm text-foreground outline-none focus:border-accent focus:ring-0">
@@ -129,10 +132,10 @@ export default function Account() {
                     ))}
                   </div>
                 </fieldset>
-                <div className="flex items-start justify-between gap-6 border-t border-border pt-7">
+                {user.email && <div className="flex items-start justify-between gap-6 border-t border-border pt-7">
                   <div><label htmlFor="emailNotifications" className="text-sm font-medium">{t("updatesAndOffers")}</label><p className="mt-2 max-w-sm text-xs leading-5 text-muted-foreground">{t("updatesAndOffersHelp")}</p></div>
                   <Switch id="emailNotifications" checked={emailNotifications} onCheckedChange={setEmailNotifications} aria-label="Täzelikler we teklip e-poçtalary" />
-                </div>
+                </div>}
                 {error && <p role="alert" className="border-l-2 border-destructive pl-4 text-sm leading-6 text-destructive">{error}</p>}
                 {saved && <p role="status" className="border-l-2 border-accent pl-4 text-sm leading-6 text-muted-foreground">Sazlamalaryňyz saklandy.</p>}
                 <button type="submit" disabled={isSaving} className="inline-flex h-12 items-center gap-3 bg-primary px-7 text-[10px] uppercase tracking-[0.16em] text-primary-foreground disabled:opacity-50">{isSaving ? t("saving") : t("saveChanges")}<ArrowRight className="h-4 w-4" /></button>
