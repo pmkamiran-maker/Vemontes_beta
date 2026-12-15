@@ -41,10 +41,16 @@
         $sim = Read-Host 'С какой SIM отправлять коды? Введите 1 или 2'
         if ($sim -notmatch '^[12]$') { throw 'SIM' }
         $stage = 'выдача токена с правом отправки SMS'
-        $body = @{scopes = @('messages:send'); ttl = 2592000} | ConvertTo-Json -Compress
+        $body = @{scopes = @('messages:send'); ttl = 900} | ConvertTo-Json -Compress
         $result = Invoke-RestMethod -Method Post -Uri "$root/auth/token" -Headers $headers -Body $body -ContentType 'application/json' -MaximumRedirection 0 -TimeoutSec 20
         if ($result.access_token -notmatch '^[\w-]+\.[\w-]+\.[\w-]+$') { throw 'token' }
+        if ([string]::IsNullOrWhiteSpace($result.refresh_token)) { throw 'refresh' }
+        $bytes = New-Object byte[] 32
+        $rng = [Security.Cryptography.RandomNumberGenerator]::Create()
+        try { $rng.GetBytes($bytes) } finally { $rng.Dispose() }
         $json = @{
+            refreshToken = [string]$result.refresh_token
+            storageKey = [Convert]::ToBase64String($bytes)
             id = [string]$device.id
             keyVersion = [int]$device.keyVersion
             publicKey = [string]$device.publicKey
@@ -52,7 +58,7 @@
             token = [string]$result.access_token
         } | ConvertTo-Json -Compress
         $stage = 'копирование конфигурации'
-        Write-Host 'Дата окончания действия токена' $result.expires_at
+        Write-Host 'Первый токен действует до (далее автоматическое обновление)' $result.expires_at
         Write-Host 'Откройте Supabase > Edge Functions > Secrets и добавьте VEMONTES_SMSGATE.'
         [void](Read-Host 'Нажмите Enter, чтобы скопировать значение в буфер')
         Set-Clipboard -Value $json

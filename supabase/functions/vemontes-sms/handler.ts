@@ -11,6 +11,8 @@ type Gateway = {
   publicKey: string;
   keyVersion: number;
   token: string;
+  refreshToken?: string;
+  storageKey?: string;
   simNumber?: number;
 };
 type AuthEvent = {
@@ -78,17 +80,25 @@ async function readBody(req: Request) {
   }
 }
 
-export function createHandler(secret?: string, device?: string, send: Transport = fetch) {
+export function createHandler(secret?: string, device?: string, send: Transport = fetch, resolve?: (seed: {token:string;refreshToken:string;storageKey:string}) => Promise<string|null>) {
   const cfg = configure(secret, device);
+  async function current() {
+    if (!cfg) return null;
+    const {token, refreshToken, storageKey} = cfg.gw;
+    if (!refreshToken && !storageKey) return cfg.expires>Date.now() ? token : null;
+    if (!refreshToken || !storageKey || !resolve) return null;
+    try { return await resolve({token,refreshToken,storageKey}); }
+    catch { console.warn("SMS session unavailable"); return null; }
+  }
   return async (req: Request): Promise<Response> => {
-    const ready = cfg !== null && cfg.expires > Date.now();
+
     if (req.method === "GET" && new URL(req.url).pathname.endsWith("/status")) {
-      return Response.json({ available: ready }, {
+      return Response.json({ available: !!(await current()) }, {
         headers: { "Access-Control-Allow-Origin": "*", "Cache-Control": "no-store" },
       });
     }
     if (req.method !== "POST") return reject(405);
-    if (!cfg || !ready) return reject(503);
+    if (!cfg || (!cfg.gw.refreshToken && cfg.expires <= Date.now())) return reject(503);
     const id = req.headers.get("webhook-id");
     if (!id || id.length > 200 || !req.headers.get("webhook-signature")) return reject(401);
     let event: AuthEvent;
@@ -105,6 +115,8 @@ export function createHandler(secret?: string, device?: string, send: Transport 
     if (event?.user?.phone_change || typeof phone !== "string" || !/^\+?993\d{8}$/.test(phone) ||
         typeof otp !== "string" || !/^\d{6}$/.test(otp)) return reject(400);
     try {
+      const token = await current();
+      if (!token) return reject(503);
       const [recipient, text, digest] = await Promise.all([
         seal("+" + phone.replace(/^\+/, ""), cfg),
         seal("VEMONTES: " + otp + ". Do not share this code.", cfg),
@@ -116,7 +128,7 @@ export function createHandler(secret?: string, device?: string, send: Transport 
         method: "POST",
         redirect: "error",
         signal: AbortSignal.timeout(3500),
-        headers: { Authorization: "Bearer " + cfg.gw.token, "Content-Type": "application/json" },
+        headers: { Authorization: "Bearer " + token, "Content-Type": "application/json" },
         body: JSON.stringify({
           id: messageId, deviceId: cfg.gw.id, simNumber: cfg.gw.simNumber,
           textMessage: { text }, phoneNumbers: [recipient], isEncrypted: true, ttl: 120,
